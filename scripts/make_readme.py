@@ -22,8 +22,13 @@ def url(s):
     return "https://" + x.group(1).rstrip(".") if x else ""
 def rea(m):
     r = m["reasoning"]
-    return "" if r == "none" else esc(r[7:] if r.startswith("other: ") else r).capitalize()
+    if r == "none": return ""
+    r = esc(r[7:] if r.startswith("other: ") else r)
+    return r[0].upper() + r[1:]
 def esc(s): return str(s).replace("|", "/")
+RSEC = "Datasets with a stated reasoning objective"
+TAG = " [`reasoning`](#" + RSEC.lower().replace(" ", "-") + ")"
+RNAME = {"PT": "Pre-training", "IT": "Instruction tuning", "TS": "Task-specific training", "EB": "Evaluation benchmark"}
 out = []
 A = out.append
 A("# MSA Datasets")
@@ -32,13 +37,14 @@ A("A curated list of **Modern Standard Arabic (MSA) datasets** from the foundati
 A("")
 A('This repository accompanies the systematic review **"Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"** by Serry Sibaee, Hasan Akhras, Adel Ammar, and Wadii Boulila (Robotics and Internet of Things Laboratory, Prince Sultan University), 2026. Paper link: to be added.')
 A("")
-A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. The Reasoning column is filled only when the paper explicitly states that the dataset assesses or trains reasoning (rule R3 of the codebook); it is a capability flag, not a task family.")
+A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. Datasets whose paper explicitly states a reasoning objective carry the tag `reasoning` and are listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).")
 A("")
 A("## Contents")
 A("")
 for k, lab in ROLE:
     n = sum(1 for m in cat if k in m["role"].split("/"))
     A(f"- [{lab}](#{lab.lower().replace(' ', '-')}) ({n})")
+A(f"- [{RSEC}](#{RSEC.lower().replace(' ', '-')}) ({sum(1 for m in cat if rea(m))})")
 A("- [Data, code, and reproduction](#data-code-and-reproduction)")
 A("- [Licence and citation](#licence-and-citation)")
 A("")
@@ -46,14 +52,26 @@ for k, lab in ROLE:
     rows = sorted([m for m in cat if k in m["role"].split("/")], key=lambda m: (int(m["year"]), m["name"].lower()))
     A(f"## {lab}")
     A("")
-    A("| Dataset | Year | Task | Domain | Reasoning | Access | Licence | Paper | Data |")
-    A("|---|---|---|---|---|---|---|---|---|")
+    A("| Dataset | Year | Task | Domain | Access | Licence | Paper | Data |")
+    A("|---|---|---|---|---|---|---|---|")
     for m in rows:
         p = m["link"] if str(m["link"]).startswith("http") else PL.get(str(m["ref"]), "")
         d = url(m["access_stated"]) if m["access"] in ("Repo", "Proj", "Restr") else ""
         dom = ", ".join(DOM.get(x.strip(), x.strip()) for x in m["domain"].split(","))
-        A(f"| {esc(m['name'])} | {m['year']} | {TASK[m['task']]} | {dom} | {rea(m)} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
+        A(f"| {esc(m['name'])}{TAG if rea(m) else ''} | {m['year']} | {TASK[m['task']]} | {dom} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
     A("")
+A(f"## {RSEC}")
+A("")
+A("Reasoning is recorded as a capability flag, not as a task family (rule R3 of the codebook): it is set only when the paper explicitly states that the dataset assesses or trains reasoning. Each dataset below also appears in the role sections above.")
+A("")
+A("| Dataset | Year | Role | Task | Reasoning type | Paper | Data |")
+A("|---|---|---|---|---|---|---|")
+for m in sorted([m for m in cat if rea(m)], key=lambda m: (int(m["year"]), m["name"].lower())):
+    p = m["link"] if str(m["link"]).startswith("http") else PL.get(str(m["ref"]), "")
+    d = url(m["access_stated"]) if m["access"] in ("Repo", "Proj", "Restr") else ""
+    role = ", ".join(RNAME[x] for x in m["role"].split("/"))
+    A(f"| {esc(m['name'])} | {m['year']} | {role} | {TASK[m['task']]} | {rea(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
+A("")
 A("## Data, code, and reproduction")
 A("")
 A("Everything reported in the paper (numbers, tables, figures) is generated from the files in this repository.")
