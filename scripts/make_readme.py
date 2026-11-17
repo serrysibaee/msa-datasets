@@ -20,6 +20,9 @@ def url(s):
     if x: return x.group(0).rstrip(".")
     x = re.search(r"\b((?:github\.com|hf\.co|huggingface\.co|kaggle\.com)/[^\s;,)\]]+)", s)
     return "https://" + x.group(1).rstrip(".") if x else ""
+def rea(m):
+    r = m["reasoning"]
+    return "" if r == "none" else esc(r[7:] if r.startswith("other: ") else r).capitalize()
 def esc(s): return str(s).replace("|", "/")
 out = []
 A = out.append
@@ -29,7 +32,7 @@ A("A curated list of **Modern Standard Arabic (MSA) datasets** from the foundati
 A("")
 A('This repository accompanies the systematic review **"Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"** by Serry Sibaee, Hasan Akhras, Adel Ammar, and Wadii Boulila (Robotics and Internet of Things Laboratory, Prince Sultan University), 2026. Paper link: to be added.')
 A("")
-A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both.")
+A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. The Reasoning column is filled only when the paper explicitly states that the dataset assesses or trains reasoning (rule R3 of the codebook); it is a capability flag, not a task family.")
 A("")
 A("## Contents")
 A("")
@@ -43,13 +46,13 @@ for k, lab in ROLE:
     rows = sorted([m for m in cat if k in m["role"].split("/")], key=lambda m: (int(m["year"]), m["name"].lower()))
     A(f"## {lab}")
     A("")
-    A("| Dataset | Year | Task | Domain | Access | Licence | Paper | Data |")
-    A("|---|---|---|---|---|---|---|---|")
+    A("| Dataset | Year | Task | Domain | Reasoning | Access | Licence | Paper | Data |")
+    A("|---|---|---|---|---|---|---|---|---|")
     for m in rows:
         p = m["link"] if str(m["link"]).startswith("http") else PL.get(str(m["ref"]), "")
         d = url(m["access_stated"]) if m["access"] in ("Repo", "Proj", "Restr") else ""
         dom = ", ".join(DOM.get(x.strip(), x.strip()) for x in m["domain"].split(","))
-        A(f"| {esc(m['name'])} | {m['year']} | {TASK[m['task']]} | {dom} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
+        A(f"| {esc(m['name'])} | {m['year']} | {TASK[m['task']]} | {dom} | {rea(m)} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
     A("")
 A("## Data, code, and reproduction")
 A("")
