@@ -4,7 +4,7 @@ import json, re
 cat = json.load(open("data/catalogue.json"))
 PL = json.load(open("data/paper_links.json"))  # arXiv or preprint links from the bibliography, for records whose link field is not a URL
 ROLE = [("PT", "Pre-training corpora"), ("IT", "Instruction-tuning data"), ("TS", "Task-specific training data"), ("EB", "Evaluation benchmarks")]
-TASK = {"QA": "Question answering", "TC": "Text classification", "GP": "General-purpose", "SL": "Sequence labelling / IE", "SEM": "Semantic analysis", "MT": "Machine translation", "SUM": "Summarization"}
+TASK = {"QA": "Question answering", "TC": "Text classification", "GP": "General-purpose", "SL": "Sequence labelling and information extraction", "SEM": "Semantic analysis", "MT": "Machine translation", "SUM": "Summarization"}
 DOM = {"Gen": "General", "Web": "Web", "News": "News", "Soc": "Social media", "Lit": "Literature", "Rel": "Religious", "Edu": "Educational", "Sci": "Scientific", "Leg": "Legal", "Bio": "Biomedical", "Fin": "Finance", "Cult": "Culture", "Wiki": "Wikipedia", "Oth": "Other"}
 ACC = {"Repo": "Repository", "Proj": "Project site", "Restr": "Restricted", "Claim": "Stated, no location", "Paper": "Paper page only", "NR": "Not reported"}
 LIC = re.compile(r"(CC[ -]?BY(?:[ -](?:NC|SA|ND))*(?:[ -]?\d\.\d)?|CC0(?:[ -]?\d\.\d)?|MIT|Apache[ -]?2\.0|GPL[- ]?v?\d(?:\.\d)?|ODC-BY|ODbL|CDLA[\w .-]*\d\.\d|BSD[- ]?\d?)", re.I)
@@ -27,7 +27,6 @@ def rea(m):
     return r[0].upper() + r[1:]
 def esc(s): return str(s).replace("|", "/")
 RSEC = "Datasets with a stated reasoning objective"
-TAG = " [`reasoning`](#" + RSEC.lower().replace(" ", "-") + ")"
 RNAME = {"PT": "Pre-training", "IT": "Instruction tuning", "TS": "Task-specific training", "EB": "Evaluation benchmark"}
 out = []
 A = out.append
@@ -37,7 +36,7 @@ A("A curated list of **Modern Standard Arabic (MSA) datasets** from the foundati
 A("")
 A('This repository accompanies the systematic review **"Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"** by Serry Sibaee, Hasan Akhras, Adel Ammar, and Wadii Boulila (Robotics and Internet of Things Laboratory, Prince Sultan University), 2026. Paper link: to be added.')
 A("")
-A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. Datasets whose paper explicitly states a reasoning objective carry the tag `reasoning` and are listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).")
+A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. Datasets whose paper explicitly states a reasoning objective are also listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).")
 A("")
 A("## Contents")
 A("")
@@ -58,7 +57,7 @@ for k, lab in ROLE:
         p = m["link"] if str(m["link"]).startswith("http") else PL.get(str(m["ref"]), "")
         d = url(m["access_stated"]) if m["access"] in ("Repo", "Proj", "Restr") else ""
         dom = ", ".join(DOM.get(x.strip(), x.strip()) for x in m["domain"].split(","))
-        A(f"| {esc(m['name'])}{TAG if rea(m) else ''} | {m['year']} | {TASK[m['task']]} | {dom} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
+        A(f"| {esc(m['name'])} | {m['year']} | {TASK[m['task']]} | {dom} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
     A("")
 A(f"## {RSEC}")
 A("")
