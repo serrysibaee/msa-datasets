@@ -1,0 +1,1367 @@
+[
+ {
+  "name": "1.5 Billion Words Arabic Corpus (Abu El-Khair, 2016)",
+  "canonical": "Abu El-Khair Corpus (1.5 Billion Words Arabic Corpus)",
+  "paper_url": "https://arxiv.org/abs/1611.04033",
+  "data_url": "https://huggingface.co/datasets/arabic_billion_words",
+  "note": "arXiv preprint (Abu El-Khair 2016). Original host abuelkhair.net is defunct (domain now serves unrelated spam content; verified by fetch) - HuggingFace card 'Arabic Billion Words Corpus' verified as the accessible copy."
+ },
+ {
+  "name": "101 Billion Arabic Words Dataset",
+  "canonical": "101 Billion Arabic Words Dataset",
+  "paper_url": "https://arxiv.org/abs/2405.01590",
+  "data_url": "https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset",
+  "note": "arXiv preprint (Aloui et al., 2024); HF dataset under ClusterlabAi."
+ },
+ {
+  "name": "ABMC Arabic corpus",
+  "canonical": "Arabic in Business and Management Corpora (ABMC)",
+  "paper_url": "not found",
+  "data_url": "https://sourceforge.net/projects/arabic-business-copora/",
+  "note": "Three sub-corpora of Arabic business/management text (El-Haj), listed on the Lancaster 'Arabic Corpora' page (lancaster.ac.uk/staff/elhaj/corpora.html). No standalone publication found; SourceForge project name is spelled 'arabic-business-copora' (sic)."
+ },
+ {
+  "name": "APCD",
+  "canonical": "Arabic Poem Comprehensive Dataset (APCD)",
+  "paper_url": "https://arxiv.org/abs/1905.05700",
+  "data_url": "https://hci-lab.github.io/LearningMetersPoems/",
+  "note": "Introduced with Yousef et al., 'Learning Meters of Arabic and English Poems with RNNs' (arXiv 1905.05700); hosted on the HCI-Lab 'LearningMetersPoems' project page. HF mirror: huggingface.co/datasets/Abdelrahman-Rezk/Arabic_Poem_Comprehensive_Dataset_APCD."
+ },
+ {
+  "name": "ARCD",
+  "canonical": "Arabic Reading Comprehension Dataset (ARCD)",
+  "paper_url": "https://aclanthology.org/W19-4612/",
+  "data_url": "https://huggingface.co/datasets/hsseinmz/arcd",
+  "note": "Paper 'Neural Arabic Question Answering' (Mozannar et al., WANLP 2019) - title/authors verified by fetch. Code/data also at github.com/husseinmozannar/SOQAL."
+ },
+ {
+  "name": "AraFacts",
+  "canonical": "AraFacts",
+  "paper_url": "https://aclanthology.org/2021.wanlp-1.26/",
+  "data_url": "https://gitlab.com/bigirqu/AraFacts",
+  "note": "'AraFacts: The First Large Arabic Dataset of Naturally Occurring Claims' (Sheikh Ali et al., WANLP/EACL 2021). GitLab project under bigIR group verified by fetch (CC BY-NC 4.0)."
+ },
+ {
+  "name": "Arabic Billion Words (Abu El-Khair 2016)",
+  "canonical": "Abu El-Khair Corpus (1.5 Billion Words Arabic Corpus)",
+  "paper_url": "https://arxiv.org/abs/1611.04033",
+  "data_url": "https://huggingface.co/datasets/arabic_billion_words",
+  "note": "Same resource as '1.5 Billion Words Arabic Corpus (Abu El-Khair, 2016)' - alternate spelling."
+ },
+ {
+  "name": "Arabic Learner Corpus",
+  "canonical": "Arabic Learner Corpus (ALC)",
+  "paper_url": "https://eprints.whiterose.ac.uk/83968",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2015S10",
+  "note": "Alfaifi & Atwell (2014), 'Arabic learner corpus and its potential role in teaching Arabic to non-native speakers' (AACL 2014 proceedings; verified by fetch). Distributed by LDC as LDC2015S10 'Arabic Learner Corpus'. Original site arabiclearnercorpus.com not verified."
+ },
+ {
+  "name": "Arabic Ontology (Birzeit)",
+  "canonical": "The Arabic Ontology (Birzeit University)",
+  "paper_url": "https://content.iospress.com/articles/applied-ontology/ao200241",
+  "data_url": "https://ontology.birzeit.edu/",
+  "note": "Jarrar (2021), 'The Arabic Ontology – An Arabic Wordnet with Ontologically Clean Content', Applied Ontology 16(1). arXiv copy: arxiv.org/abs/2205.09664. Browsable portal at ontology.birzeit.edu (fetch returned a client error from here, so the page title could not be confirmed; URL is the official Birzeit/SinaLab portal)."
+ },
+ {
+  "name": "Arabic travel-domain dependency treebank (Taji et al., 2018)",
+  "canonical": "An Arabic Dependency Treebank in the Travel Domain",
+  "paper_url": "https://arxiv.org/abs/1901.10188",
+  "data_url": "not found",
+  "note": "Taji, Habash et al. (arXiv 1901.10188). No public data page found in two attempts; availability likely via the authors/CAMeL Lab."
+ },
+ {
+  "name": "ArabicWeb24",
+  "canonical": "ArabicWeb24",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/lightonai/ArabicWeb24",
+  "note": "No peer-reviewed paper or arXiv preprint found; documented in a Hugging Face blog post: huggingface.co/blog/MayFarhat/arabicweb24 (LightOn)."
+ },
+ {
+  "name": "Arramooz",
+  "canonical": "Arramooz (Arabic Dictionary for Morphological Analysis)",
+  "paper_url": "not found",
+  "data_url": "https://github.com/linuxscout/arramooz",
+  "note": "Open-source dictionary by Taha Zerrouki (linuxscout). No dedicated primary publication found."
+ },
+ {
+  "name": "Aya Collection",
+  "canonical": "Aya Collection",
+  "paper_url": "https://arxiv.org/abs/2402.06619",
+  "data_url": "https://huggingface.co/datasets/CohereForAI/aya_collection",
+  "note": "Described in 'Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning' (Singh et al.; published ACL 2024, aclanthology.org/2024.acl-long.845)."
+ },
+ {
+  "name": "BRAD",
+  "canonical": "BRAD 1.0: Books Reviews in Arabic Dataset",
+  "paper_url": "https://doi.org/10.1109/AICCSA.2016.7945800",
+  "data_url": "https://github.com/elnagara/BRAD-Arabic-Dataset",
+  "note": "Elnagar & Einea (2016), IEEE/ACS AICCSA 2016, pp. 1-8; DOI verified via researchr bibtex. GitHub path taken from repository mirrors citing elnagara/BRAD-Arabic-Dataset."
+ },
+ {
+  "name": "Basic Traveling Expression Corpus, MSA translation",
+  "canonical": "Basic Travel Expression Corpus (BTEC)",
+  "paper_url": "https://aclanthology.org/L02-1305/",
+  "data_url": "not found",
+  "note": "Takezawa et al. (LREC 2002), 'Toward a Broad-coverage Bilingual Corpus for Speech Translation of Travel Conversations in the Real World'. ATR corpus; not publicly downloadable - Arabic (MSA) translations were distributed only through IWSLT evaluation campaigns."
+ },
+ {
+  "name": "BorderLines",
+  "canonical": "BorderLines",
+  "paper_url": "https://arxiv.org/abs/2305.14610",
+  "data_url": "https://github.com/manestay/borderlines",
+  "note": "'This Land is {Your, My} Land: Evaluating Geopolitical Bias in Language Models through Territorial Disputes' (Li et al., NAACL 2024). GitHub repo verified by fetch."
+ },
+ {
+  "name": "CC-100",
+  "canonical": "CC-100 (CC-Net processed CommonCrawl corpus)",
+  "paper_url": "https://aclanthology.org/2020.acl-main.747/",
+  "data_url": "https://data.statmt.org/cc-100/",
+  "note": "Paper: Conneau et al. 2020 (XLM-R, ACL 2020); companion pipeline paper Wenzek et al., CCNet (LREC 2020). data.statmt.org/cc-100 is the official host (robots blocked fetch verification); HF mirror: huggingface.co/datasets/statmt/cc100."
+ },
+ {
+  "name": "Chinese Do-Not-Answer (CDNA; Wang et al., 2024b)",
+  "canonical": "Chinese Do-Not-Answer (CDNA)",
+  "paper_url": "https://aclanthology.org/2024.findings-acl.184/",
+  "data_url": "https://github.com/Libr-AI/do-not-answer",
+  "note": "'A Chinese Dataset for Evaluating the Safeguards in Large Language Models' (Wang et al., Findings of ACL 2024; arXiv 2402.12193). Data released in the Libr-AI do-not-answer repo; HF mirror huggingface.co/datasets/walledai/CDNA."
+ },
+ {
+  "name": "Conflict/neutral requirement pairs of Malik et al. (2023)",
+  "canonical": "Software requirement conflict/duplicate pairs (Malik et al., 2023)",
+  "paper_url": "https://arxiv.org/abs/2301.03709",
+  "data_url": "not found",
+  "note": "'Transfer learning for conflict and duplicate detection in software requirement pairs' (Malik, Cevik et al.). No public standalone dataset page found in two attempts; pairs derived from requirement datasets (CDC, OPENCOSS, UAV/Dronology, etc.)."
+ },
+ {
+  "name": "CulturalBench",
+  "canonical": "CulturalBench",
+  "paper_url": "https://arxiv.org/abs/2410.02677",
+  "data_url": "https://huggingface.co/datasets/kellycyy/CulturalBench",
+  "note": "Chiu et al.; later published at ACL 2025 (2025.acl-long.1247)."
+ },
+ {
+  "name": "DAWQAS",
+  "canonical": "DAWQAS: A Dataset for Arabic Why Question Answering System",
+  "paper_url": "not found",
+  "data_url": "https://github.com/masun/DAWQAS",
+  "note": "Paper: Ismail & Nabhan Homsi (ACLing 2018), Procedia Computer Science vol. 142, pp. 123-131 - no stable open URL/DOI could be verified (dblp blocked, search budget exhausted). GitHub repo verified by fetch ('A Dataset for Arabic Why Question Answering System')."
+ },
+ {
+  "name": "ECQA: Explanations for CommonsenseQA (Aggarwal et al., 2021)",
+  "canonical": "ECQA (Explanations for CommonsenseQA)",
+  "paper_url": "https://aclanthology.org/2021.acl-long.238/",
+  "data_url": "https://github.com/dair-iitd/ECQA-Dataset",
+  "note": "ACL 2021 paper; dataset release repo verified by fetch (CDLA-Sharing 1.0)."
+ },
+ {
+  "name": "FAVA (Mishra et al., 2024)",
+  "canonical": "FAVA / FavaBench (Fine-grained Hallucination Detection and Editing)",
+  "paper_url": "https://arxiv.org/abs/2401.06855",
+  "data_url": "https://fine-grained-hallucination.github.io/",
+  "note": "'Fine-grained Hallucination Detection and Editing for Language Models' (Mishra et al., 2024; COLM). Official project page links model, training data and benchmark (HF fava-uw)."
+ },
+ {
+  "name": "FLORES-200",
+  "canonical": "FLORES-200",
+  "paper_url": "https://arxiv.org/abs/2207.04672",
+  "data_url": "https://github.com/facebookresearch/flores",
+  "note": "Introduced in the NLLB paper 'No Language Left Behind: Scaling Human-Centered Machine Translation'. HF copy: huggingface.co/datasets/facebook/flores."
+ },
+ {
+  "name": "FigNews 2024 shared-task data (15k Facebook posts provided by organisers)",
+  "canonical": "FIGNEWS 2024 Shared Task corpus (News Media Narratives / Israel War on Gaza)",
+  "paper_url": "https://aclanthology.org/2024.arabicnlp-1.56/",
+  "data_url": "https://sites.google.com/view/fignews/",
+  "note": "Overview paper: 'The FIGNEWS Shared Task on News Media Narratives' (Zaghouani et al., ArabicNLP 2024; arXiv 2407.18147). Official shared-task site hosts the data; team-annotated subsets also at github.com/SinaLab/BiasFignews."
+ },
+ {
+  "name": "FineWeb-Edu (dedup)",
+  "canonical": "FineWeb-Edu",
+  "paper_url": "https://arxiv.org/abs/2406.17557",
+  "data_url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+  "note": "'The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale' (Penedo et al., NeurIPS 2024 D&B)."
+ },
+ {
+  "name": "GPQA",
+  "canonical": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+  "paper_url": "https://arxiv.org/abs/2311.12022",
+  "data_url": "https://github.com/idavidrein/gpqa",
+  "note": "Rein et al. (COLM 2024)."
+ },
+ {
+  "name": "HARD",
+  "canonical": "HARD (Hotel Arabic-Reviews Dataset)",
+  "paper_url": "https://link.springer.com/chapter/10.1007/978-3-319-67056-0_3",
+  "data_url": "https://github.com/elnagara/HARD-Arabic-Dataset",
+  "note": "Elnagar, Khalifa & Einea (2018), 'Hotel Arabic-Reviews Dataset Construction for Sentiment Analysis Applications', in Intelligent Natural Language Processing (Springer). Springer chapter URL from search results (10.1007/978-3-319-67056-0_3); GitHub path from repo mirrors of elnagara/HARD-Arabic-Dataset. HF mirror: huggingface.co/datasets/Elnagara/hard."
+ },
+ {
+  "name": "HTL (ElSahar & El-Beltagy 2015 multi-domain sentiment)",
+  "canonical": "HTL - hotel reviews dataset from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis'",
+  "paper_url": "https://link.springer.com/chapter/10.1007/978-3-319-18117-2_2",
+  "data_url": "https://github.com/hadyelsahar/large-arabic-sentiment-analysis-resouces",
+  "note": "Same source paper and repository as RES: ElSahar & El-Beltagy (CICLing 2015, LNCS 9042) - chapter title/authors verified by fetch. HTL is the hotel-reviews subset of the multi-domain resources; repo name intentionally spelled 'resouces' (sic)."
+ },
+ {
+  "name": "Hermes-3 Dataset",
+  "canonical": "Hermes-3 Dataset (Nous Research)",
+  "paper_url": "https://arxiv.org/abs/2408.11857",
+  "data_url": "https://huggingface.co/datasets/NousResearch/Hermes-3-Dataset",
+  "note": "'Hermes 3 Technical Report' (Teknium et al., 2024)."
+ },
+ {
+  "name": "IFEval",
+  "canonical": "IFEval (Instruction-Following Evaluation for Large Language Models)",
+  "paper_url": "https://arxiv.org/abs/2311.07911",
+  "data_url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+  "note": "Zhou et al. (2023). HF copy: huggingface.co/datasets/google/IFEval."
+ },
+ {
+  "name": "LK Hadith Corpus (Altammami et al., 2019)",
+  "canonical": "LK Hadith Corpus (Leeds University and King Saud University Hadith Corpus)",
+  "paper_url": "https://aclanthology.org/2020.lrec-1.415/",
+  "data_url": "https://github.com/ShathaTm/LK-Hadith-Corpus",
+  "note": "Paper 'Constructing a Bilingual Hadith Corpus Using a Segmentation Tool' (Altammami, Atwell & Alsalka, LREC 2020) - title verified by fetch; an earlier 2019 arXiv/eprint version exists (eprints.whiterose.ac.uk/160497). GitHub repo verified: 39,038 bilingual hadiths from the six canonical books."
+ },
+ {
+  "name": "LiveQA Medical",
+  "canonical": "TREC 2017 LiveQA Medical Task dataset (LiveQA-Med)",
+  "paper_url": "https://lhncbc.nlm.nih.gov/LHC-publications/pubs/OverviewoftheMedicalQATaskTREC2017LiveQATrack.html",
+  "data_url": "https://github.com/abachaa/LiveQA_MedicalTask_TREC2017",
+  "note": "Ben Abacha et al., 'Overview of the Medical Question Answering Task at TREC 2017 LiveQA' (NLM/LHNCBC publication page)."
+ },
+ {
+  "name": "MBPP+ (EvalPlus)",
+  "canonical": "MBPP+ (EvalPlus)",
+  "paper_url": "https://arxiv.org/abs/2305.01210",
+  "data_url": "https://github.com/evalplus/evalplus",
+  "note": "'Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation' (Liu et al., NeurIPS 2023). HF copy: huggingface.co/datasets/evalplus/mbppplus."
+ },
+ {
+  "name": "MMLU (Hendrycks et al., 2021)",
+  "canonical": "MMLU (Measuring Massive Multitask Language Understanding)",
+  "paper_url": "https://arxiv.org/abs/2009.03300",
+  "data_url": "https://github.com/hendrycks/test",
+  "note": "Hendrycks et al. (ICLR 2021). HF copy: huggingface.co/datasets/cais/mmlu."
+ },
+ {
+  "name": "MT-Bench",
+  "canonical": "MT-Bench",
+  "paper_url": "https://arxiv.org/abs/2306.05685",
+  "data_url": "https://huggingface.co/datasets/lmsys/mt_bench_human_judgments",
+  "note": "'Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena' (Zheng et al., NeurIPS 2023 D&B). Questions/code in github.com/lm-sys/FastChat (llm_judge)."
+ },
+ {
+  "name": "Math23K (Wang et al., 2017)",
+  "canonical": "Math23K",
+  "paper_url": "https://aclanthology.org/D17-1088/",
+  "data_url": "not found",
+  "note": "'Deep Neural Solver for Math Word Problems' (Wang, Liu & Shi, EMNLP 2017) - title verified by fetch. No official standalone data page (Tencent AI Lab release link in paper is dead); copies circulate via research repos/paperswithcode."
+ },
+ {
+  "name": "Medical Meadow (MedAlpaca)",
+  "canonical": "Medical Meadow (MedAlpaca training data collection)",
+  "paper_url": "https://arxiv.org/abs/2304.08247",
+  "data_url": "https://github.com/kbressem/medAlpaca",
+  "note": "'MedAlpaca - An Open-Source Collection of Medical Conversational AI Models and Training Data' (Han et al., 2023). Datasets also on HF under the medalpaca org (e.g. medalpaca/medical_meadow_medqa)."
+ },
+ {
+  "name": "Multilingual Corpus of World's Constitutions (El-Haj & Ezzini, 2024)",
+  "canonical": "The Multilingual Corpus of World's Constitutions (MCWC)",
+  "paper_url": "https://aclanthology.org/2024.osact-1.7/",
+  "data_url": "https://eprints.lancs.ac.uk/id/eprint/219131",
+  "note": "El-Haj & Ezzini, OSACT 2024 (LREC-COLING workshop). Lancaster eprints dataset record; a github.com/drelhaj/MCWC mirror is referenced by third parties but could not be fetched for verification."
+ },
+ {
+  "name": "OPENCOSS requirements",
+  "canonical": "OPENCOSS requirements set",
+  "paper_url": "not found",
+  "data_url": "not found",
+  "note": "Safety-certification platform requirements originating from the EU OPENCOSS project (opencoss-project.eu), used as a requirements-conflict dataset by Malik et al. (arXiv 2301.03709) and related work. No public standalone dataset page or primary dataset publication found after two attempts."
+ },
+ {
+  "name": "OSIAN (Open Source International Arabic News Corpus)",
+  "canonical": "OSIAN: Open Source International Arabic News Corpus",
+  "paper_url": "https://aclanthology.org/W19-4619/",
+  "data_url": "not found",
+  "note": "Zeroual, Goldhahn, Eckart & Lakhouaja (WANLP 2019). Paper states preparation and integration into the CLARIN infrastructure (Leipzig Corpora Collection); no single stable public download page found."
+ },
+ {
+  "name": "Open Mind Common Sense",
+  "canonical": "Open Mind Common Sense (OMCS)",
+  "paper_url": "https://link.springer.com/chapter/10.1007/3-540-36124-3_77",
+  "data_url": "not found",
+  "note": "Singh et al. (2002), 'Open Mind Common Sense: Knowledge Acquisition from the General Public' (ODBASE/CoopIS 2002, Springer) - title verified by fetch. The original openmind website is defunct; OMCS contributions live on in ConceptNet (conceptnet.io, github.com/commonsense/conceptnet5)."
+ },
+ {
+  "name": "OpenSubtitles (OPUS) en-ar",
+  "canonical": "OpenSubtitles2018 (OPUS), English-Arabic",
+  "paper_url": "https://aclanthology.org/L16-1147/",
+  "data_url": "https://opus.nlpl.eu/legacy/OpenSubtitles-v2018.php",
+  "note": "Lison & Tiedemann (LREC 2016), 'OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles'. OPUS legacy corpus page (robots blocked fetch verification; sibling legacy pages verified). New-style OPUS pages are rendered client-side at opus.nlpl.eu."
+ },
+ {
+  "name": "PARSEME Arabic VMWE corpus (Hadj Mohamed et al., 2022)",
+  "canonical": "PARSEME corpus AR (Arabic verbal multiword expressions)",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.196/",
+  "data_url": "https://gitlab.com/parseme/parseme_corpus_ar",
+  "note": "'Annotating Verbal Multiword Expressions in Arabic: Assessing the Validity of a Multilingual Annotation Procedure' (Hadj Mohamed et al., LREC 2022). GitLab repo existence verified by fetch; also distributed in PARSEME 1.3 via LINDAT."
+ },
+ {
+  "name": "Palm",
+  "canonical": "Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs",
+  "paper_url": "https://aclanthology.org/2025.acl-long.1579/",
+  "data_url": "https://github.com/UBC-NLP/palm",
+  "note": "Alwajih et al. (ACL 2025, Best Resource Paper Award; arXiv 2503.00151). GitHub repo verified by fetch (CC-BY-NC-ND-4.0)."
+ },
+ {
+  "name": "Prague Arabic Dependency Treebank",
+  "canonical": "Prague Arabic Dependency Treebank (PADT)",
+  "paper_url": "not found",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2004T23",
+  "note": "Primary publication is Hajič, Smrž et al. (NEMLAR 2004), with no stable open URL found. Distribution: LDC2004T23 (PADT 1.0, verified title); project page ufal.mff.cuni.cz/padt; later versions on LINDAT (UD Arabic-PADT)."
+ },
+ {
+  "name": "Qabas (Arabic lexicographic database)",
+  "canonical": "Qabas: An Open-Source Arabic Lexicographic Database",
+  "paper_url": "https://aclanthology.org/2024.lrec-main.1170/",
+  "data_url": "https://sina.birzeit.edu/qabas",
+  "note": "Jarrar & Hammouda (LREC-COLING 2024; arXiv 2406.06598). Official SinaLab page per release announcement (sigarab/corpora lists); page is robots-blocked to automated fetch so title could not be confirmed directly."
+ },
+ {
+  "name": "RES (ElSahar & El-Beltagy 2015)",
+  "canonical": "RES - restaurant reviews dataset from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis'",
+  "paper_url": "https://link.springer.com/chapter/10.1007/978-3-319-18117-2_2",
+  "data_url": "https://github.com/hadyelsahar/large-arabic-sentiment-analysis-resouces",
+  "note": "ElSahar & El-Beltagy (CICLing 2015, LNCS 9042) - chapter title/authors verified by fetch. GitHub repo name intentionally spelled 'resouces' (sic), confirmed via repository mirrors."
+ },
+ {
+  "name": "ReadMe++ (Naous et al., 2024)",
+  "canonical": "ReadMe++",
+  "paper_url": "https://arxiv.org/abs/2305.14463",
+  "data_url": "https://github.com/tareknaous/readme",
+  "note": "'ReadMe++: Benchmarking Multilingual Language Models for Multi-Domain Readability Assessment' (Naous et al., EMNLP 2024; aclanthology.org/2024.emnlp-main.682)."
+ },
+ {
+  "name": "SAMER Arabic readability lexicon",
+  "canonical": "SAMER Readability Lexicon (large-scale leveled readability lexicon for Standard Arabic)",
+  "paper_url": "https://aclanthology.org/2020.lrec-1.373/",
+  "data_url": "https://camel.abudhabi.nyu.edu/samer-readability-lexicon/",
+  "note": "'A Large-Scale Leveled Readability Lexicon for Standard Arabic' (Al Khalil, Habash & Jiang, LREC 2020) - title/authors verified by fetch. Download page at CAMeL Lab (NYUAD)."
+ },
+ {
+  "name": "SCP-116K",
+  "canonical": "SCP-116K",
+  "paper_url": "https://arxiv.org/abs/2501.15587",
+  "data_url": "https://huggingface.co/datasets/EricLu/SCP-116K",
+  "note": "'SCP-116K: A High-Quality Problem-Solution Dataset ... in Higher Education Scientific Domains' (Lu et al., 2025)."
+ },
+ {
+  "name": "SREDFM (Huguet Cabot et al., 2023)",
+  "canonical": "SREDFM (silver REDFM relation-extraction dataset)",
+  "paper_url": "https://aclanthology.org/2023.acl-long.237/",
+  "data_url": "https://huggingface.co/datasets/Babelscape/SREDFM",
+  "note": "'REDFM: a Filtered and Multilingual Relation Extraction Dataset' (Huguet Cabot et al., ACL 2023); SREDFM is the automatically-annotated (silver) portion."
+ },
+ {
+  "name": "Saudi Arabia Used Cars Dataset (Kaggle)",
+  "canonical": "Saudi Arabia Used Cars Dataset (scraped from syarah.com)",
+  "paper_url": "not found",
+  "data_url": "https://www.kaggle.com/datasets/turkibintalib/saudi-arabia-used-cars-dataset",
+  "note": "Kaggle page title verified by fetch. No associated publication."
+ },
+ {
+  "name": "SlideVQA",
+  "canonical": "SlideVQA",
+  "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/26598",
+  "data_url": "https://github.com/nttmdlab-nlp/SlideVQA",
+  "note": "'SlideVQA: A Dataset for Document Visual Question Answering on Multiple Images' (Tanaka et al., AAAI 2023; arXiv 2301.04883)."
+ },
+ {
+  "name": "Tashkeela (Zerrouki & Balla, 2017)",
+  "canonical": "Tashkeela: Novel corpus of Arabic vocalized texts",
+  "paper_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5310197/",
+  "data_url": "https://sourceforge.net/projects/tashkeela/",
+  "note": "Zerrouki & Balla (2017), Data in Brief 11:147-151 (PMC open-access copy). SourceForge project verified via search ('Tashkeela: Arabic diacritization corpus')."
+ },
+ {
+  "name": "TruthfulQA",
+  "canonical": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+  "paper_url": "https://aclanthology.org/2022.acl-long.229/",
+  "data_url": "https://github.com/sylinrl/TruthfulQA",
+  "note": "Lin, Hilton & Evans (ACL 2022; arXiv 2109.07958). GitHub repo verified by fetch."
+ },
+ {
+  "name": "UAV requirements (University of Notre Dame)",
+  "canonical": "Dronology requirements dataset (University of Notre Dame)",
+  "paper_url": "not found",
+  "data_url": "https://dronology.info/datasets/",
+  "note": "Dronology homepage (verified by fetch) links 'Requirements (ver001)' under Research Datasets. Associated paper is Cleland-Huang et al., 'Dronology: An Incubator for Cyber-Physical Systems Research' (ICSE-NIER 2018), but no stable open URL was verified. HF mirror of the requirements: huggingface.co/datasets/thearod5/dronology."
+ },
+ {
+  "name": "WMT-News (OPUS)",
+  "canonical": "WMT-News (OPUS parallel corpus of WMT news test sets)",
+  "paper_url": "https://aclanthology.org/L12-1246/",
+  "data_url": "https://opus.nlpl.eu/legacy/WMT-News.php",
+  "note": "OPUS citation paper: Tiedemann (2012), 'Parallel Data, Tools and Interfaces in OPUS' (LREC). OPUS legacy corpus page verified by fetch (WMT news test sets, 18 languages)."
+ },
+ {
+  "name": "WikiNews diacritized test set (Darwish, Mubarak, Abdelali 2017)",
+  "canonical": "WikiNews Arabic diacritization test set",
+  "paper_url": "https://aclanthology.org/W17-1302/",
+  "data_url": "https://github.com/kdarwish/Farasa",
+  "note": "'Arabic Diacritization: Stats, Rules, and Hacks' (Darwish, Mubarak & Abdelali, WANLP 2017). The WikiNews test set is distributed in Darwish's Farasa GitHub repo (per diacritization literature); corrected versions also in github.com/CAMeL-Lab/wild_diacritics."
+ },
+ {
+  "name": "Wojood (Jarrar et al., 2022)",
+  "canonical": "Wojood: Nested Arabic Named Entity Corpus",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.387/",
+  "data_url": "https://sina.birzeit.edu/wojood/",
+  "note": "'Wojood: Nested Arabic Named Entity Corpus and Recognition using BERT' (Jarrar, Khalilia & Ghanem, LREC 2022; arXiv 2205.09651). Corpus available upon request from the SinaLab Wojood page (confirmed via the SinaLab/ArabicNER README, fetched); code at github.com/SinaLab/ArabicNER."
+ },
+ {
+  "name": "XL-Sum (Arabic)",
+  "canonical": "XL-Sum (Arabic subset)",
+  "paper_url": "https://aclanthology.org/2021.findings-acl.413/",
+  "data_url": "https://github.com/csebuetnlp/xl-sum",
+  "note": "'XL-Sum: Large-Scale Multilingual Abstractive Summarization for 44 Languages' (Hasan et al., Findings of ACL 2021). HF: huggingface.co/datasets/csebuetnlp/xlsum."
+ },
+ {
+  "name": "XTREME",
+  "canonical": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization",
+  "paper_url": "https://arxiv.org/abs/2003.11080",
+  "data_url": "https://github.com/google-research/xtreme",
+  "note": "Hu et al. (ICML 2020)."
+ },
+ {
+  "name": "databricks-dolly-15k (Conover et al., 2023)",
+  "canonical": "databricks-dolly-15k",
+  "paper_url": "https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm",
+  "data_url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+  "note": "No peer-reviewed paper; the canonical reference is the Databricks blog post 'Free Dolly: Introducing the World's First Truly Open Instruction-Tuned LLM' (verified by fetch)."
+ },
+ {
+  "name": "m-ArenaHard",
+  "canonical": "m-ArenaHard (multilingual Arena-Hard-Auto)",
+  "paper_url": "https://arxiv.org/abs/2412.04261",
+  "data_url": "https://huggingface.co/datasets/CohereLabs/m-ArenaHard",
+  "note": "Introduced with the Aya Expanse report (Dang et al., 2024), which created m-ArenaHard by translating Arena-Hard-Auto prompts into 22 languages. HF dataset also reachable under the former org name CohereForAI/m-ArenaHard."
+ },
+ {
+  "name": "xP3 (Muennighoff et al., 2023)",
+  "canonical": "xP3 (Crosslingual Public Pool of Prompts)",
+  "paper_url": "https://arxiv.org/abs/2211.01786",
+  "data_url": "https://huggingface.co/datasets/bigscience/xP3",
+  "note": "'Crosslingual Generalization through Multitask Finetuning' (Muennighoff et al., ACL 2023; aclanthology.org/2023.acl-long.891)."
+ },
+ {
+  "name": "1.5 Billion Words Arabic Corpus (El-Khair, 2016)",
+  "canonical": "1.5 Billion Words Arabic Corpus (Abu El-Khair Corpus)",
+  "paper_url": "https://arxiv.org/abs/1611.04033",
+  "data_url": "https://huggingface.co/datasets/arabic_billion_words",
+  "note": "arXiv paper verified; HF mirror 'arabic_billion_words' confirmed via search; author's own site (abuelkhair.net) not verified."
+ },
+ {
+  "name": "A Leveled Reading Corpus of Modern Standard Arabic (Al Khalil et al., 2018)",
+  "canonical": "A Leveled Reading Corpus of Modern Standard Arabic",
+  "paper_url": "https://aclanthology.org/L18-1366/",
+  "data_url": "not found",
+  "note": "LREC 2018 paper verified; no public data page found."
+ },
+ {
+  "name": "ANAD",
+  "canonical": "ANAD: Arabic News Article Dataset",
+  "paper_url": "https://doi.org/10.1016/j.dib.2023.109460",
+  "data_url": "https://github.com/alaybaa/ArabicArticlesDataset",
+  "note": "Data in Brief 2023 (PMC10415830) verified; article lists GitHub repo and Zenodo archive DOI 10.5281/zenodo.8173006. Caution: 'ANAD' is also used elsewhere for the 'Arabic Natural Audio Dataset' (emotion/audio) - confirm which the paper means."
+ },
+ {
+  "name": "APGC v1.0",
+  "canonical": "Arabic Parallel Gender Corpus v1.0",
+  "paper_url": "https://aclanthology.org/W19-3822/",
+  "data_url": "https://camel.abudhabi.nyu.edu/arabic-parallel-gender-corpus/",
+  "note": "v1.0 paper = Habash, Bouamor & Chung, GeBNLP 2019 (verified title); CAMeL Lab download page found via search. APGC 2.0 is a separate LREC 2022 paper."
+ },
+ {
+  "name": "ArMATH",
+  "canonical": "ArMATH: a Dataset for Solving Arabic Math Word Problems",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.37/",
+  "data_url": "https://github.com/reem-codes/armath",
+  "note": "LREC 2022; GitHub repo confirmed via search."
+ },
+ {
+  "name": "AraMed",
+  "canonical": "AraMed: Arabic Medical Question Answering corpus",
+  "paper_url": "https://aclanthology.org/2024.osact-1.6/",
+  "data_url": "not found",
+  "note": "OSACT 2024 (LREC-COLING workshop) paper verified; no verified public data repository found."
+ },
+ {
+  "name": "Arabic Gigaword (LDC)",
+  "canonical": "Arabic Gigaword Fifth Edition (LDC2011T11)",
+  "paper_url": "not found",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2011T11",
+  "note": "LDC corpus (Parker et al., 2011), no companion paper; earlier editions: LDC2003T12 (1st), LDC2009T30 (4th)."
+ },
+ {
+  "name": "Arabic Learner Corpus (ALC; Alfaifi, 2015)",
+  "canonical": "Arabic Learner Corpus (ALC)",
+  "paper_url": "https://eprints.whiterose.ac.uk/79563/",
+  "data_url": "https://www.arabiclearnercorpus.com/",
+  "note": "Official site verified (title 'Arabic Learner Corpus'). Eprint = Alfaifi & Atwell 2013 'Arabic Learner Corpus v1'; the 2015 citation is usually Alfaifi's Leeds PhD thesis / ALC v2."
+ },
+ {
+  "name": "Arabic medical data (Pieri et al. 2024; BiMediX)",
+  "canonical": "BiMediX / BiMed1.3M bilingual medical instruction set",
+  "paper_url": "https://arxiv.org/abs/2402.13253",
+  "data_url": "https://github.com/mbzuai-oryx/BiMediX",
+  "note": "BiMediX: Bilingual Medical Mixture of Experts LLM (also Findings of EMNLP 2024, 2024.findings-emnlp.989); GitHub repo confirmed via search."
+ },
+ {
+  "name": "ArabicMMLU (Koto et al., 2024)",
+  "canonical": "ArabicMMLU",
+  "paper_url": "https://arxiv.org/abs/2402.12840",
+  "data_url": "https://github.com/mbzuai-nlp/ArabicMMLU",
+  "note": "Also Findings of ACL 2024; dataset also on HuggingFace (MBZUAI/ArabicMMLU)."
+ },
+ {
+  "name": "Arabic_Text_Summarization",
+  "canonical": "not found",
+  "paper_url": "not found",
+  "data_url": "not found",
+  "note": "Ambiguous name; no HF dataset with this exact id found (HF API search). Closest candidates: abdalrahmanshahrour/ArabicTextSummarization, Abdelkareem/arabic_summarization_text - could not confirm which the paper means."
+ },
+ {
+  "name": "AuFIN",
+  "canonical": "AuFIN: Authority FINding in Arabic Twitter test collection",
+  "paper_url": "https://doi.org/10.1016/j.ipm.2023.103366",
+  "data_url": "not found",
+  "note": "Paper: Haouari, Elsayed & Mansour, 'Who can verify this? Finding authorities for rumor verification in Twitter', IP&M 60(4), 2023 (DOI verified via Crossref). bigIR GitLab repo (gitlab.com/bigirqu/AuFIN) could not be reached for verification."
+ },
+ {
+  "name": "Aya Dataset",
+  "canonical": "Aya Dataset",
+  "paper_url": "https://arxiv.org/abs/2402.06619",
+  "data_url": "https://huggingface.co/datasets/CohereLabs/aya_dataset",
+  "note": "HF org renamed from CohereForAI to CohereLabs; paper also at ACL 2024."
+ },
+ {
+  "name": "BTEC (Eck and Hori 2005; Takezawa et al. 2007)",
+  "canonical": "BTEC: Basic Travel Expression Corpus",
+  "paper_url": "https://aclanthology.org/www.mt-archive.info/LREC-2002-Takezawa.pdf",
+  "data_url": "not found",
+  "note": "Foundational paper: Takezawa et al., LREC 2002 (mt-archive copy hosted on ACL Anthology). Corpus distributed via ATR/IWSLT evaluations, not publicly downloadable."
+ },
+ {
+  "name": "Belebele",
+  "canonical": "The Belebele Benchmark",
+  "paper_url": "https://arxiv.org/abs/2308.16884",
+  "data_url": "https://huggingface.co/datasets/facebook/belebele",
+  "note": "arXiv title verified ('...122 Language Variants'); also ACL 2024."
+ },
+ {
+  "name": "Buckwalter Arabic Morphological Analyzer lexicon",
+  "canonical": "Buckwalter Arabic Morphological Analyzer Version 2.0 (LDC2004L02)",
+  "paper_url": "not found",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2004L02",
+  "note": "LDC release (Buckwalter 2004); v1.0 is LDC2002L49; successor is SAMA 3.1 (LDC2010L01)."
+ },
+ {
+  "name": "CIDAR",
+  "canonical": "CIDAR: Culturally Relevant Instruction Dataset for Arabic",
+  "paper_url": "https://arxiv.org/abs/2402.03177",
+  "data_url": "https://github.com/ARBML/CIDAR",
+  "note": "Dataset also on HuggingFace (arbml/CIDAR)."
+ },
+ {
+  "name": "Classical Arabic poetry dataset (Orabi et al. 2020)",
+  "canonical": "Classical Arabic Poetry: Classification based on Era (Orabi, El Rifai & Elnagar, 2020)",
+  "paper_url": "https://doi.org/10.1109/AICCSA50499.2020.9316520",
+  "data_url": "not found",
+  "note": "IEEE/ACS AICCSA 2020; DOI verified via Crossref; no public data page found."
+ },
+ {
+  "name": "Coptic SCRIPTORIUM (Sahidic Corpus Research: Internet Platform for Interdisciplinary multilayer Methods)",
+  "canonical": "Coptic SCRIPTORIUM",
+  "paper_url": "not found",
+  "data_url": "https://copticscriptorium.org/",
+  "note": "Official site verified. Project papers exist (e.g., Schroeder & Zeldes) but no single canonical dataset paper confirmed."
+ },
+ {
+  "name": "CultureBank",
+  "canonical": "CultureBank",
+  "paper_url": "https://arxiv.org/abs/2404.15238",
+  "data_url": "https://github.com/SALT-NLP/CultureBank",
+  "note": "'An Online Community-Driven Knowledge Base Towards Culturally Aware Language Technologies'."
+ },
+ {
+  "name": "DocVQA",
+  "canonical": "DocVQA: A Dataset for VQA on Document Images",
+  "paper_url": "https://arxiv.org/abs/2007.00398",
+  "data_url": "https://www.docvqa.org/",
+  "note": "WACV 2021; official site verified (hosted challenges on rrc.cvc.uab.es)."
+ },
+ {
+  "name": "ELI5-Category",
+  "canonical": "ELI5-Category",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/eli5_category",
+  "note": "Community HF dataset derived from ELI5 (Fan et al., ACL 2019, P19-1346); no dedicated paper."
+ },
+ {
+  "name": "FEVER (Thorne et al., 2018)",
+  "canonical": "FEVER: Fact Extraction and VERification",
+  "paper_url": "https://aclanthology.org/N18-1074/",
+  "data_url": "https://fever.ai/dataset/fever.html",
+  "note": "NAACL 2018; dataset download page verified."
+ },
+ {
+  "name": "FLORES-200 (paper writes 'Flores'; intro describes 'over 200 languages')",
+  "canonical": "FLORES-200 (NLLB)",
+  "paper_url": "https://arxiv.org/abs/2207.04672",
+  "data_url": "https://huggingface.co/datasets/facebook/flores",
+  "note": "'No Language Left Behind' paper; HF facebook/flores hosts FLORES-200; code/data also at github.com/facebookresearch/flores. Earlier FLORES-101 paper is Goyal et al. 2022."
+ },
+ {
+  "name": "FinePDFs",
+  "canonical": "FinePDFs",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/HuggingFaceFW/finepdfs",
+  "note": "No paper; release blog: https://huggingfacefw-finepdfsblog.hf.space/."
+ },
+ {
+  "name": "Flan Collection (Longpre et al., 2023)",
+  "canonical": "The Flan Collection",
+  "paper_url": "https://arxiv.org/abs/2301.13688",
+  "data_url": "https://github.com/google-research/FLAN",
+  "note": "ICML 2023; repo verified, Flan Collection generation code under flan/v2."
+ },
+ {
+  "name": "GRE closest-opposite (antonym) questions dataset (Mohammad et al.)",
+  "canonical": "GRE closest-opposite questions (Mohammad, Dorr & Hirst)",
+  "paper_url": "https://aclanthology.org/D08-1103/",
+  "data_url": "http://saifmohammad.com/WebPages/ResearchInterests.html#lexicalcontrast",
+  "note": "Introduced in 'Computing Word-Pair Antonymy' (EMNLP 2008); extended in 'Computing Lexical Contrast' (CL 2013, J13-3004). Data listed under 'lexical contrast' on Saif Mohammad's site (verified mentions closest-opposite questions)."
+ },
+ {
+  "name": "HPLT",
+  "canonical": "HPLT (High Performance Language Technologies) datasets",
+  "paper_url": "https://arxiv.org/abs/2403.14009",
+  "data_url": "https://hplt-project.org/datasets",
+  "note": "'A New Massive Multilingual Dataset for High-Performance Language Technologies' (LREC-COLING 2024, 2024.lrec-main.100); download page verified (now serving v2.0)."
+ },
+ {
+  "name": "Habibi Arabic lyrics corpus",
+  "canonical": "Habibi - a multi Dialect multi National Arabic Song Lyrics Corpus",
+  "paper_url": "https://aclanthology.org/2020.lrec-1.165/",
+  "data_url": "https://www.lancaster.ac.uk/staff/elhaj/corpora.html",
+  "note": "LREC 2020 (El-Haj); corpus distributed from the author's Lancaster corpora page."
+ },
+ {
+  "name": "HumanEval+",
+  "canonical": "HumanEval+ (EvalPlus)",
+  "paper_url": "https://arxiv.org/abs/2305.01210",
+  "data_url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+  "note": "'Is Your Code Generated by ChatGPT Really Correct?' NeurIPS 2023; framework at github.com/evalplus/evalplus."
+ },
+ {
+  "name": "Jamalon Arabic Books Dataset (Kaggle)",
+  "canonical": "Jamalon Arabic Books Dataset (Kaggle)",
+  "paper_url": "not found",
+  "data_url": "not found",
+  "note": "Kaggle-hosted dataset of books from the Jamalon online bookstore; exact Kaggle URL could not be verified before the search budget ran out (Kaggle search page is JS-only); no companion paper."
+ },
+ {
+  "name": "LaMini-instruction",
+  "canonical": "LaMini-instruction",
+  "paper_url": "https://arxiv.org/abs/2304.14402",
+  "data_url": "https://huggingface.co/datasets/MBZUAI/LaMini-instruction",
+  "note": "'LaMini-LM: A Diverse Herd of Distilled Models from Large-Scale Instructions' (EACL 2024)."
+ },
+ {
+  "name": "MAFAND-MT",
+  "canonical": "MAFAND-MT (Masakhane Anglo & Franco African News Dataset)",
+  "paper_url": "https://arxiv.org/abs/2205.02022",
+  "data_url": "https://huggingface.co/datasets/masakhane/mafand",
+  "note": "'A Few Thousand Translations Go a Long Way!' NAACL 2022; repo also at github.com/masakhane-io/lafand-mt."
+ },
+ {
+  "name": "MGSM",
+  "canonical": "MGSM: Multilingual Grade School Math",
+  "paper_url": "https://arxiv.org/abs/2210.03057",
+  "data_url": "https://huggingface.co/datasets/juletxara/mgsm",
+  "note": "'Language Models are Multilingual Chain-of-Thought Reasoners' (ICLR 2023)."
+ },
+ {
+  "name": "MMLongBench-Doc",
+  "canonical": "MMLongBench-Doc",
+  "paper_url": "https://arxiv.org/abs/2407.01523",
+  "data_url": "https://huggingface.co/datasets/yubo2333/MMLongBench-Doc",
+  "note": "NeurIPS 2024 Datasets & Benchmarks; HF dataset id verified via HF API."
+ },
+ {
+  "name": "MUC-4",
+  "canonical": "MUC-4 (Fourth Message Understanding Conference) corpus",
+  "paper_url": "https://aclanthology.org/M92-1001/",
+  "data_url": "https://www-nlpir.nist.gov/related_projects/muc/",
+  "note": "Paper = Sundheim 1992 overview in MUC-4 proceedings (verified). NIST legacy MUC page verified reachable (title 'SAIC Information Extraction') and historically hosts the MUC data."
+ },
+ {
+  "name": "MedMCQA",
+  "canonical": "MedMCQA",
+  "paper_url": "https://proceedings.mlr.press/v174/pal22a.html",
+  "data_url": "https://github.com/medmcqa/medmcqa",
+  "note": "CHIL 2022 (PMLR v174); also arXiv:2203.14371."
+ },
+ {
+  "name": "MedicationQA",
+  "canonical": "MedicationQA (MedInfo 2019)",
+  "paper_url": "https://pubmed.ncbi.nlm.nih.gov/31437878/",
+  "data_url": "https://github.com/abachaa/Medication_QA_MedInfo2019",
+  "note": "'Bridging the Gap Between Consumers' Medication Questions and Trusted Answers', MEDINFO 2019 (DOI 10.3233/SHTI190176 per PubMed record); repo verified (674 QA pairs, CC BY 4.0)."
+ },
+ {
+  "name": "Natural Questions (Kwiatkowski et al., 2019)",
+  "canonical": "Natural Questions",
+  "paper_url": "https://aclanthology.org/Q19-1026/",
+  "data_url": "https://ai.google.com/research/NaturalQuestions",
+  "note": "TACL 2019; Google site title verified ('Google's Natural Questions')."
+ },
+ {
+  "name": "OSCAR",
+  "canonical": "OSCAR (Open Super-large Crawled Aggregated coRpus)",
+  "paper_url": "https://arxiv.org/abs/2201.06642",
+  "data_url": "https://oscar-project.org/",
+  "note": "Cited paper = Abadji et al. 2022 'Towards a Cleaner Document-Oriented Multilingual Crawled Corpus' (LREC 2022); original is Ortiz Suarez et al. 2019 (CMLC-7). Releases also on HF (oscar-corpus/OSCAR-2301 etc.)."
+ },
+ {
+  "name": "OlympiadBench (name from reference list, not body text)",
+  "canonical": "OlympiadBench",
+  "paper_url": "https://arxiv.org/abs/2402.14008",
+  "data_url": "https://github.com/OpenBMB/OlympiadBench",
+  "note": "ACL 2024."
+ },
+ {
+  "name": "OpenAI MMMLU",
+  "canonical": "OpenAI MMMLU (Multilingual MMLU)",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/openai/MMMLU",
+  "note": "No paper; released by OpenAI with simple-evals (human-translated MMLU in 14 languages incl. Arabic)."
+ },
+ {
+  "name": "OpenSubtitles2016 (Lison & Tiedemann, 2016)",
+  "canonical": "OpenSubtitles2016 (OPUS)",
+  "paper_url": "https://aclanthology.org/L16-1147/",
+  "data_url": "https://huggingface.co/datasets/Helsinki-NLP/open_subtitles",
+  "note": "LREC 2016; canonical distribution is OPUS (opus.nlpl.eu, OpenSubtitles collection) - HF mirror verified; OPUS page URL not individually verified."
+ },
+ {
+  "name": "PROD (ElSahar & El-Beltagy 2015)",
+  "canonical": "PROD (product reviews subset of Large Arabic Multi-domain Sentiment Resources)",
+  "paper_url": "https://doi.org/10.1007/978-3-319-18117-2_2",
+  "data_url": "https://github.com/hadyelsahar/large-arabic-sentiment-analysis-resouces",
+  "note": "'Building Large Arabic Multi-domain Resources for Sentiment Analysis', CICLing 2015 (DOI verified at SpringerLink). GitHub repo confirmed via mirrors (repo name spelled 'resouces')."
+ },
+ {
+  "name": "Penn Arabic Treebank (ATB)",
+  "canonical": "Penn Arabic Treebank (ATB), LDC",
+  "paper_url": "not found",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2010T13",
+  "note": "Reference paper usually Maamouri et al. 2004 (NEMLAR) - no stable URL verified. Multiple LDC parts: Part 1 v4.1 = LDC2010T13 (verified), Part 1 v2.0 = LDC2003T06, Part 2 = LDC2004T02, Part 3 etc."
+ },
+ {
+  "name": "PubMedQA",
+  "canonical": "PubMedQA",
+  "paper_url": "https://arxiv.org/abs/1909.06146",
+  "data_url": "https://pubmedqa.github.io/",
+  "note": "EMNLP 2019 (D19-1259)."
+ },
+ {
+  "name": "Quranic Arabic Corpus (Dukes et al., 2013)",
+  "canonical": "The Quranic Arabic Corpus",
+  "paper_url": "https://aclanthology.org/L10-1192/",
+  "data_url": "https://corpus.quran.com/",
+  "note": "Site verified. L10-1192 = Dukes et al., LREC 2010 (Quranic Arabic Dependency Treebank annotation guidelines); the 2013 citation is likely Dukes, Atwell & Habash, 'Supervised collaboration...', Language Resources and Evaluation (not individually verified)."
+ },
+ {
+  "name": "RULER",
+  "canonical": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+  "paper_url": "https://arxiv.org/abs/2404.06654",
+  "data_url": "https://github.com/NVIDIA/RULER",
+  "note": "COLM 2024."
+ },
+ {
+  "name": "RewardBench",
+  "canonical": "RewardBench",
+  "paper_url": "https://arxiv.org/abs/2403.13787",
+  "data_url": "https://huggingface.co/datasets/allenai/reward-bench",
+  "note": "AI2; both URLs confirmed via search."
+ },
+ {
+  "name": "SANAD",
+  "canonical": "SANAD: Single-label Arabic News Articles Dataset",
+  "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6700340/",
+  "data_url": "https://data.mendeley.com/datasets/57zpx667y9/2",
+  "note": "Einea, Elnagar & Al Debsi, Data in Brief 2019 (DOI 10.1016/j.dib.2019.104076); Mendeley Data v2 verified via search. Distinct from ANAD (2023)."
+ },
+ {
+  "name": "SIB-200",
+  "canonical": "SIB-200",
+  "paper_url": "https://arxiv.org/abs/2309.07445",
+  "data_url": "https://github.com/dadelani/sib-200",
+  "note": "EACL 2024 (Adelani et al.); GitHub link taken from the arXiv page itself."
+ },
+ {
+  "name": "Sahih Al-Bukhari dataset (Abdelghany et al. 2020)",
+  "canonical": "not found",
+  "paper_url": "not found",
+  "data_url": "not found",
+  "note": "Could not locate an Abdelghany et al. 2020 Sahih Al-Bukhari paper via web search or Crossref (two attempts); citation may use a different author spelling or a non-indexed venue."
+ },
+ {
+  "name": "SciFact (Wadden et al., 2020)",
+  "canonical": "SciFact",
+  "paper_url": "https://aclanthology.org/2020.emnlp-main.609/",
+  "data_url": "https://github.com/allenai/scifact",
+  "note": "'Fact or Fiction: Verifying Scientific Claims', EMNLP 2020; repo link stated on the Anthology page."
+ },
+ {
+  "name": "SmolTalk2 (HuggingFaceTB/smoltalk2)",
+  "canonical": "SmolTalk2",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk2",
+  "note": "HF page verified (~8.61M rows; SmolLM3 post-training mixture). SmolLM3 has a report but no dedicated SmolTalk2 paper confirmed."
+ },
+ {
+  "name": "The Quran Dataset (Kaggle, Imran Khan)",
+  "canonical": "The Quran Dataset (Kaggle, imrankhan197)",
+  "paper_url": "not found",
+  "data_url": "https://www.kaggle.com/datasets/imrankhan197/the-quran-dataset",
+  "note": "Kaggle page verified; no companion paper."
+ },
+ {
+  "name": "Tulu 3 SFT Mixture",
+  "canonical": "Tulu 3 SFT Mixture",
+  "paper_url": "https://arxiv.org/abs/2411.15124",
+  "data_url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture",
+  "note": "'Tulu 3: Pushing Frontiers in Open Language Model Post-Training' (verified); HF page verified."
+ },
+ {
+  "name": "UMLS-derived instruction data (as cited Wu et al., 2023)",
+  "canonical": "PMC-LLaMA instruction data (MedC-I / pmc_llama_instructions)",
+  "paper_url": "https://arxiv.org/abs/2304.14454",
+  "data_url": "https://huggingface.co/datasets/axiong/pmc_llama_instructions",
+  "note": "Wu et al. 2023 = 'PMC-LLaMA: Towards Building Open-source Language Models for Medicine' (JAMIA 2024); its data pipeline draws on UMLS knowledge (per paper); HF dataset link stated in the official repo chaoyi-wu/PMC-LLaMA."
+ },
+ {
+  "name": "WikiNews (Abdelali et al., 2016 Farasa test set)",
+  "canonical": "Farasa WikiNews segmentation test set",
+  "paper_url": "https://aclanthology.org/N16-3003/",
+  "data_url": "not found",
+  "note": "'Farasa: A Fast and Furious Segmenter for Arabic', NAACL 2016 demo (verified); the WikiNews test set has no verified standalone data page (commonly redistributed in QCRI/Farasa repos)."
+ },
+ {
+  "name": "WildGuardTest (WildGuardMix)",
+  "canonical": "WildGuardTest (split of WildGuardMix)",
+  "paper_url": "https://arxiv.org/abs/2406.18495",
+  "data_url": "https://huggingface.co/datasets/allenai/wildguardmix",
+  "note": "HF page verified: WildGuardMix has WildGuardTrain + WildGuardTest (1,725 items); paper 'WildGuard...' NeurIPS 2024."
+ },
+ {
+  "name": "Wojood (nested NER)",
+  "canonical": "Wojood: Nested Arabic Named Entity Corpus",
+  "paper_url": "https://arxiv.org/abs/2205.09651",
+  "data_url": "https://sina.birzeit.edu/wojood/",
+  "note": "arXiv title verified; also published at LREC 2022. SinaLab portal verified (also hosts WojoodFine, Konooz, etc.)."
+ },
+ {
+  "name": "XLEL-WD (dictionary)",
+  "canonical": "XLEL-WD: Cross-lingual Event Linking to Wikidata (event dictionary)",
+  "paper_url": "https://arxiv.org/abs/2204.06535",
+  "data_url": "https://github.com/adithya7/xlel-wd",
+  "note": "'Multilingual Event Linking to Wikidata' (Pratapa et al., 2022); repo verified; dictionary/data also archived (Zenodo links in repo subfolders, not individually verified)."
+ },
+ {
+  "name": "ZAEBUC (Habash and Palfreyman, 2022)",
+  "canonical": "ZAEBUC: An Annotated Arabic-English Bilingual Writer Corpus",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.9/",
+  "data_url": "not found",
+  "note": "LREC 2022 paper verified (Habash & Palfreyman). Corpus is distributed by CAMeL Lab, but camel.abudhabi.nyu.edu/zaebuc/ could not be reached for verification."
+ },
+ {
+  "name": "existing benchmark (Ko et al., 2025)",
+  "canonical": "not found",
+  "paper_url": "not found",
+  "data_url": "not found",
+  "note": "Citation too vague to resolve - 'Ko et al., 2025' with no benchmark name; needs the paper's reference entry to identify."
+ },
+ {
+  "name": "mC4",
+  "canonical": "mC4 (multilingual C4)",
+  "paper_url": "https://aclanthology.org/2021.naacl-main.41/",
+  "data_url": "https://huggingface.co/datasets/allenai/c4",
+  "note": "Introduced in the mT5 paper (Xue et al., NAACL 2021, verified); HF allenai/c4 'multilingual (mC4)' config verified (9.7TB, 108 languages)."
+ },
+ {
+  "name": "yandex-q",
+  "canonical": "Yandex.Q dataset (its5Q/yandex-q)",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/its5Q/yandex-q",
+  "note": "HF page verified: ~836k answered Russian Q&A pairs scraped from Yandex.Q, CC0-1.0; no paper."
+ },
+ {
+  "name": "1.5 billion words Arabic Corpus (Abu El-Khair)",
+  "canonical": "1.5 Billion Words Arabic Corpus (Abu El-Khair Corpus)",
+  "paper_url": "https://arxiv.org/abs/1611.04033",
+  "data_url": "https://huggingface.co/datasets/arabic_billion_words",
+  "note": "El-Khair 2016 arXiv preprint. HF hosting is a community mirror of the author's corpus (abuelkhair.net not verified)."
+ },
+ {
+  "name": "A7'ta: monolingual Arabic parallel corpus for grammar checking",
+  "canonical": "A7'ta (A7׳ta): Data on a monolingual Arabic parallel corpus for grammar checking",
+  "paper_url": "https://doi.org/10.1016/j.dib.2018.11.146",
+  "data_url": "not found",
+  "note": "Data in Brief, vol. 22, Feb 2019 (Madi & Al-Khalifa); DOI verified via Crossref. Open access full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC6305806. Dataset is attached to the Data in Brief article; separate repository URL (Mendeley) not verified."
+ },
+ {
+  "name": "ANT corpus (Chouigui et al., 2017)",
+  "canonical": "ANT Corpus: An Arabic News Text Collection for Textual Classification",
+  "paper_url": "https://doi.org/10.1109/AICCSA.2017.22",
+  "data_url": "https://antcorpus.github.io",
+  "note": "Chouigui, Ben Khiroun, Elayeb, IEEE/ACS AICCSA 2017; DOI verified via Crossref. v2.1 also on HF: huggingface.co/datasets/Amina-Chouigui/ANTCorpusv2.1."
+ },
+ {
+  "name": "AQAD",
+  "canonical": "AQAD: 17,000+ Arabic Questions for Machine Comprehension of Text",
+  "paper_url": "https://doi.org/10.1109/AICCSA50499.2020.9316526",
+  "data_url": "https://github.com/EmanElrefai/AAQAD",
+  "note": "Atef et al., IEEE/ACS AICCSA 2020; DOI verified via Crossref. GitHub repo (named AAQAD) is by the paper's authors."
+ },
+ {
+  "name": "AraBench (Sajjad et al., 2020)",
+  "canonical": "AraBench: Benchmarking Dialectal Arabic-English Machine Translation",
+  "paper_url": "https://aclanthology.org/2020.coling-main.447/",
+  "data_url": "https://alt.qcri.org/resources1/mt/arabench/",
+  "note": "COLING 2020. QCRI official resource page; community mirror at huggingface.co/datasets/arbml/AraBench."
+ },
+ {
+  "name": "AraNPCC (Al-Thubaity et al., 2022)",
+  "canonical": "AraNPCC: The Arabic Newspaper COVID-19 Corpus",
+  "paper_url": "https://aclanthology.org/2022.osact-1.4/",
+  "data_url": "not found",
+  "note": "OSACT5 workshop @ LREC 2022. No public repository verified; corpus distributed by the authors (SDAIA)."
+ },
+ {
+  "name": "Arabic Gigaword Fifth Edition (LDC2011T11)",
+  "canonical": "Arabic Gigaword Fifth Edition (LDC2011T11)",
+  "paper_url": "not found",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2011T11",
+  "note": "LDC corpus release (Parker et al., 2011); no separate research paper - the LDC catalog entry is the citable record. Licensed distribution via LDC."
+ },
+ {
+  "name": "Arabic Ontology (Birzeit SinaLab; Jarrar 2021)",
+  "canonical": "The Arabic Ontology (Jarrar, Applied Ontology 2021)",
+  "paper_url": "https://content.iospress.com/articles/applied-ontology/ao200241",
+  "data_url": "https://sina.birzeit.edu/",
+  "note": "Journal paper: Applied Ontology (IOS Press); preprint arXiv:2205.09664. Browsable via Birzeit SinaLab portal (listed under Resources, 'Formal Arabic Wordnet, 17K concepts'); dedicated ontology.birzeit.edu site was unreachable at check time."
+ },
+ {
+  "name": "Arabic reading comprehension dataset (Biltawi et al. 2020)",
+  "canonical": "Arabic Reading Comprehension Benchmarks Created Semiautomatically (Biltawi, Awajan, Tedmori, ACIT 2020)",
+  "paper_url": "https://doi.org/10.1109/ACIT50332.2020.9300111",
+  "data_url": "not found",
+  "note": "DOI/title/authors verified via Crossref (ACIT 2020). No public data repository found."
+ },
+ {
+  "name": "ArabicWeb16 (Suwaileh et al., 2016)",
+  "canonical": "ArabicWeb16: A New Crawl for Today's Arabic Web",
+  "paper_url": "https://ir.webis.de/anthology/2016.sigirconf_conference-2016.79",
+  "data_url": "https://sites.google.com/view/arabicweb16",
+  "note": "SIGIR 2016 short paper (ACM); IR Anthology entry given since the ACM DOI was not independently verified. Official dataset site by QU BigIR."
+ },
+ {
+  "name": "ArabicaQA",
+  "canonical": "ArabicaQA: A Comprehensive Dataset for Arabic Question Answering",
+  "paper_url": "https://arxiv.org/abs/2403.17848",
+  "data_url": "https://github.com/datascienceuibk/arabicaqa",
+  "note": "Abdallah et al., SIGIR 2024 (arXiv preprint linked). Also on HF (DataScienceUIBK)."
+ },
+ {
+  "name": "AuSTR",
+  "canonical": "AuSTR: Authority Stance towards Rumors (Arabic tweets)",
+  "paper_url": "https://arxiv.org/abs/2301.05863",
+  "data_url": "https://github.com/Fatima-Haouari/AuSTR",
+  "note": "Haouari & Elsayed, 'Detecting Stance of Authorities towards Rumors in Arabic Tweets' (ECIR 2023). Data URL quoted from the paper's footnote. Extended journal version in Social Network Analysis and Mining (s13278-023-01189-3)."
+ },
+ {
+  "name": "BLEnD",
+  "canonical": "BLEnD: A Benchmark for LLMs on Everyday Knowledge in Diverse Cultures and Languages",
+  "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8eb88844dafefa92a26aaec9f3acad93-Abstract.html",
+  "data_url": "https://huggingface.co/datasets/nayeon212/BLEnD",
+  "note": "NeurIPS 2024 (Datasets & Benchmarks); preprint arXiv:2406.09948."
+ },
+ {
+  "name": "Baladi (Lebanese corpus; reference title 'Curras + baladi: Towards a levantine corpus') - name not in body text",
+  "canonical": "Baladi (Lebanese Arabic corpus, released with Curras in the Levantine Corpus)",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.82/",
+  "data_url": "http://portal.sina.birzeit.edu/curras",
+  "note": "Al-Haff, Jarrar et al., 'Curras + Baladi: Towards a Levantine Corpus', LREC 2022 (arXiv:2205.09692). Download link is the one given in Birzeit University's release announcement (covers Curras and the dialect corpora)."
+ },
+ {
+  "name": "BiGGen-Bench",
+  "canonical": "The BiGGen Bench: A Principled Benchmark for Fine-grained Evaluation of Language Models with Language Models",
+  "paper_url": "https://aclanthology.org/2025.naacl-long.303/",
+  "data_url": "https://huggingface.co/datasets/prometheus-eval/BiGGen-Bench",
+  "note": "NAACL 2025 (Kim et al.); preprint arXiv:2406.05761. HF page verified (765 instances, 77 tasks)."
+ },
+ {
+  "name": "C4 (paper writes C4; whether the multilingual mC4 Arabic split was used is not stated)",
+  "canonical": "C4 (Colossal Clean Crawled Corpus); multilingual variant mC4",
+  "paper_url": "https://arxiv.org/abs/1910.10683",
+  "data_url": "https://huggingface.co/datasets/allenai/c4",
+  "note": "Introduced in Raffel et al., 'Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer' (JMLR 2020). AllenAI HF page (verified) hosts C4 variants incl. multilingual (mC4, 108 languages). Which variant the citing paper used is ambiguous, as flagged in the input."
+ },
+ {
+  "name": "ChatGPT outputs released by Alhafni et al. (2023)",
+  "canonical": "Alhafni et al. (2023) Arabic GEC system outputs (incl. ChatGPT), EMNLP 2023",
+  "paper_url": "https://arxiv.org/abs/2305.14734",
+  "data_url": "https://github.com/CAMeL-Lab/arabic-gec",
+  "note": "'Advancements in Arabic Grammatical Error Detection and Correction: An Empirical Investigation', EMNLP 2023. GitHub repo verified as the paper's official code/models/data release (CAMeL Lab, MIT license)."
+ },
+ {
+  "name": "Climate-FEVER (Diggelmann et al., 2020)",
+  "canonical": "CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims",
+  "paper_url": "https://arxiv.org/abs/2012.00614",
+  "data_url": "https://huggingface.co/datasets/tdiggelm/climate_fever",
+  "note": "NeurIPS 2020 Tackling Climate Change with ML workshop; arXiv preprint is the standard citation."
+ },
+ {
+  "name": "CulturaX",
+  "canonical": "CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages",
+  "paper_url": "https://arxiv.org/abs/2309.09400",
+  "data_url": "https://huggingface.co/datasets/uonlp/CulturaX",
+  "note": "Nguyen et al. (also published at LREC-COLING 2024). HF page verified (6.3T tokens, 167 languages; gated access)."
+ },
+ {
+  "name": "Curras (Palestinian Arabic dialect corpus) - name from reference list, not body text",
+  "canonical": "Curras: Palestinian Arabic annotated corpus (Birzeit SinaLab)",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.82/",
+  "data_url": "http://portal.sina.birzeit.edu/curras",
+  "note": "Original publication is Jarrar et al., 'Curras: an annotated corpus for the Palestinian Arabic dialect', Language Resources and Evaluation 2017 (DOI not independently verified); the verified LREC 2022 'Curras + Baladi' paper covers the revised corpus. Download link verified via Birzeit University announcement."
+ },
+ {
+  "name": "EASC (Essex Arabic Summaries Corpus)",
+  "canonical": "EASC: Essex Arabic Summaries Corpus (El-Haj, Kruschwitz, Fox)",
+  "paper_url": "not found",
+  "data_url": "https://www.lancaster.ac.uk/staff/elhaj/corpora",
+  "note": "Described in El-Haj et al., 'Using Mechanical Turk to Create a Corpus of Arabic Summaries' (LREC 2010 workshop); no stable paper URL verified. Corpus hosted on El-Haj's Lancaster corpora page; also mirrored at huggingface.co/datasets/drelhaj/EASC."
+ },
+ {
+  "name": "EmpatheticDialogues",
+  "canonical": "EmpatheticDialogues (Towards Empathetic Open-domain Conversation Models, Rashkin et al. 2019)",
+  "paper_url": "https://aclanthology.org/P19-1534/",
+  "data_url": "https://huggingface.co/datasets/facebook/empathetic_dialogues",
+  "note": "ACL 2019. Original release also at github.com/facebookresearch/EmpatheticDialogues (not separately fetched)."
+ },
+ {
+  "name": "FLEURS",
+  "canonical": "FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech",
+  "paper_url": "https://arxiv.org/abs/2205.12446",
+  "data_url": "https://huggingface.co/datasets/google/fleurs",
+  "note": "Conneau et al. (IEEE SLT 2022). HF page verified (Google, ~100 languages, CC-BY-4.0)."
+ },
+ {
+  "name": "Fadel et al. (2019) Tashkeela benchmark",
+  "canonical": "Cleaned Tashkeela diacritization benchmark (Fadel et al. 2019, 'Arabic Text Diacritization Using Deep Neural Networks')",
+  "paper_url": "https://arxiv.org/abs/1905.01965",
+  "data_url": "https://github.com/AliOsm/arabic-text-diacritization",
+  "note": "ICCAIS 2019. GitHub repo is the authors' release of the cleaned Tashkeela train/dev/test benchmark splits."
+ },
+ {
+  "name": "FineWeb-2",
+  "canonical": "FineWeb2: One Pipeline to Scale Them All (multilingual pretraining dataset)",
+  "paper_url": "https://arxiv.org/abs/2506.20920",
+  "data_url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+  "note": "Penedo et al., 2025 (HuggingFace FineWeb team)."
+ },
+ {
+  "name": "GDELT Event Database",
+  "canonical": "GDELT: Global Database of Events, Language, and Tone (Event Database)",
+  "paper_url": "not found",
+  "data_url": "https://www.gdeltproject.org/",
+  "note": "Usual citation is Leetaru & Schrodt (ISA 2013), a conference paper without an archival DOI. Official site verified; raw files free to download, also queryable via Google BigQuery."
+ },
+ {
+  "name": "GlobalVoices (OPUS)",
+  "canonical": "GlobalVoices parallel corpus (OPUS collection)",
+  "paper_url": "not found",
+  "data_url": "https://opus.nlpl.eu/",
+  "note": "OPUS-compiled corpus of globalvoices.org news; standard citation is the OPUS paper (Tiedemann, LREC 2012). Direct OPUS corpus page returned errors at check time, so only the OPUS portal is given. Distinct from ILSP's 'Parallel Global Voices' (https://aclanthology.org/L16-1144/)."
+ },
+ {
+  "name": "HPLT v2 (Burchell et al., 2025)",
+  "canonical": "HPLT v2: An Expanded Massive Multilingual Dataset for High-Performance Language Technologies",
+  "paper_url": "https://arxiv.org/abs/2503.10267",
+  "data_url": "https://hplt-project.org/datasets/v2.0",
+  "note": "Burchell et al. 2025. Official HPLT project page verified (monolingual v2 datasets, 193 languages, CC0 packaging)."
+ },
+ {
+  "name": "HealthCareMagic (ChatDoctor)",
+  "canonical": "HealthCareMagic-100k (patient-doctor dialogues used in ChatDoctor)",
+  "paper_url": "https://arxiv.org/abs/2303.14070",
+  "data_url": "https://huggingface.co/datasets/lavita/ChatDoctor-HealthCareMagic-100k",
+  "note": "ChatDoctor paper (Li et al., also in Cureus 2023); original distribution via github.com/Kent0n-Li/ChatDoctor, HF copy is the commonly used hosting."
+ },
+ {
+  "name": "HumanEval+ (EvalPlus)",
+  "canonical": "HumanEval+ (EvalPlus: 'Is Your Code Generated by ChatGPT Really Correct?')",
+  "paper_url": "https://arxiv.org/abs/2305.01210",
+  "data_url": "https://github.com/evalplus/evalplus",
+  "note": "Liu et al., NeurIPS 2023. GitHub repo verified as the official EvalPlus framework hosting HumanEval+ and MBPP+."
+ },
+ {
+  "name": "LABR (Aly and Atiya, 2013)",
+  "canonical": "LABR: A Large Scale Arabic Book Reviews Dataset",
+  "paper_url": "https://aclanthology.org/P13-2088/",
+  "data_url": "https://huggingface.co/datasets/mohamedadaly/labr",
+  "note": "ACL 2013 short paper. HF dataset is under the first author's account; original GitHub (mohamedadaly/LABR) not separately verified."
+ },
+ {
+  "name": "LiveCodeBench",
+  "canonical": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+  "paper_url": "https://arxiv.org/abs/2403.07974",
+  "data_url": "https://github.com/LiveCodeBench/LiveCodeBench",
+  "note": "Jain et al. (ICLR 2025); arXiv title verified. Project site: livecodebench.github.io."
+ },
+ {
+  "name": "MATH-500",
+  "canonical": "MATH-500 (500-problem test subset of MATH, from OpenAI 'Let's Verify Step by Step')",
+  "paper_url": "https://arxiv.org/abs/2305.20050",
+  "data_url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+  "note": "Subset defined by Lightman et al. (OpenAI); released via github.com/openai/prm800k. Underlying problems from the MATH dataset (Hendrycks et al. 2021)."
+ },
+ {
+  "name": "MIRACL",
+  "canonical": "MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages",
+  "paper_url": "https://aclanthology.org/2023.tacl-1.63/",
+  "data_url": "https://huggingface.co/datasets/miracl/miracl",
+  "note": "TACL 2023 (Zhang et al.). GitHub: project-miracl/miracl."
+ },
+ {
+  "name": "MOV (ElSahar & El-Beltagy 2015)",
+  "canonical": "MOV movie-reviews dataset (from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis')",
+  "paper_url": "https://doi.org/10.1007/978-3-319-18117-2_2",
+  "data_url": "https://github.com/hadyelsahar/large-arabic-sentiment-analysis-resouces",
+  "note": "ElSahar & El-Beltagy, CICLing 2015 (Springer LNCS); chapter title/authors verified at link.springer.com. MOV is the movie-review subset of the released multi-domain resources (repo name has the authors' spelling 'resouces')."
+ },
+ {
+  "name": "MasakhaNEWS",
+  "canonical": "MasakhaNEWS: News Topic Classification for African languages",
+  "paper_url": "https://arxiv.org/abs/2304.09972",
+  "data_url": "https://huggingface.co/datasets/masakhane/masakhanews",
+  "note": "Adelani et al. (also published at IJCNLP-AACL 2023). HF page verified (16 languages, 7 topic labels)."
+ },
+ {
+  "name": "MedQA",
+  "canonical": "MedQA: 'What Disease does this Patient Have?' (medical-exam QA, incl. USMLE)",
+  "paper_url": "https://arxiv.org/abs/2009.13081",
+  "data_url": "https://github.com/jind11/MedQA",
+  "note": "Jin et al. 2020 (Applied Sciences 2021). First author's GitHub verified; data files hosted via linked Google Drive."
+ },
+ {
+  "name": "Mintaka (Sen et al., 2022)",
+  "canonical": "Mintaka: A Complex, Natural, and Multilingual Dataset for End-to-End Question Answering",
+  "paper_url": "https://aclanthology.org/2022.coling-1.138/",
+  "data_url": "https://huggingface.co/datasets/AmazonScience/mintaka",
+  "note": "COLING 2022; arXiv:2210.01613. Also github.com/amazon-science/mintaka (not separately verified)."
+ },
+ {
+  "name": "NexusRaven / Nexus function-calling benchmark",
+  "canonical": "Nexusflow NexusRaven API/function-calling evaluation",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/Nexusflow/NexusRaven_API_evaluation",
+  "note": "Released by Nexusflow via blog posts and model/dataset cards; no peer-reviewed paper found. Code: github.com/nexusflowai/NexusRaven-V2."
+ },
+ {
+  "name": "OSCAR 21.09",
+  "canonical": "OSCAR 21.09 (Open Super-large Crawled Aggregated coRpus, Ungoliant pipeline release)",
+  "paper_url": "https://hal-paris1.archives-ouvertes.fr/INRIA/hal-03301590v1",
+  "data_url": "https://oscar-project.org/post/news-21-09/",
+  "note": "Release paper: Abadji et al., 'Ungoliant: An Optimized Pipeline...' (CMLC-9, 2021) on HAL. Data link is the official OSCAR 21.09 release announcement; the dataset itself is gated on HuggingFace (oscar-corpus/OSCAR-2109, not separately verified)."
+ },
+ {
+  "name": "Open Islamicate Texts Initiative corpus",
+  "canonical": "OpenITI Corpus (Open Islamicate Texts Initiative machine-readable corpus)",
+  "paper_url": "not found",
+  "data_url": "https://zenodo.org/records/3082463",
+  "note": "Corpus releases are versioned on Zenodo (record shown resolves to the latest release, e.g. 2025.1.9); cite the release DOI. No single archival journal paper; project led by Nigst, Romanov, Savant et al."
+ },
+ {
+  "name": "OpenOrca",
+  "canonical": "OpenOrca (open reproduction of Microsoft's Orca FLAN/GPT-4 augmented dataset)",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/Open-Orca/OpenOrca",
+  "note": "Community dataset (Lian et al.) released as an HF dataset card; the methodology paper it reproduces is Orca (arXiv:2306.02707), not a publication of OpenOrca itself."
+ },
+ {
+  "name": "PADT",
+  "canonical": "Prague Arabic Dependency Treebank 1.0 (LDC2004T23)",
+  "paper_url": "https://catalog.ldc.upenn.edu/docs/LDC2004T23/papers/2004-nemlar-padt.pdf",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2004T23",
+  "note": "Paper: Hajič et al., NEMLAR 2004 (PDF hosted in the LDC docs). Project page: ufal.mff.cuni.cz/padt. PADT annotation also underlies the UD Arabic-PADT treebank."
+ },
+ {
+  "name": "PURE: PUblic REquirements dataset",
+  "canonical": "PURE: A Dataset of Public Requirements Documents",
+  "paper_url": "https://doi.org/10.1109/RE.2017.29",
+  "data_url": "https://zenodo.org/record/7118517",
+  "note": "Ferrari, Spagnolo, Gnesi, IEEE RE 2017; DOI verified via Crossref. Zenodo record verified: 79 requirements documents (~34,268 sentences), CC BY 4.0."
+ },
+ {
+  "name": "Penn Arabic Treebank Part 3 (Maamouri et al., 2008)",
+  "canonical": "Penn Arabic Treebank Part 3 (ATB3); current LDC edition: Arabic Treebank Part 3 v3.2 (LDC2010T08)",
+  "paper_url": "not found",
+  "data_url": "https://catalog.ldc.upenn.edu/LDC2010T08",
+  "note": "LDC release, no single archival paper; the 2008 citation likely refers to an earlier ATB3 revision (v1.0 = LDC2004T11, v2.0 = LDC2005T20). Licensed distribution via LDC."
+ },
+ {
+  "name": "QALB (Zaghouani et al., 2014; Mohit et al., 2014)",
+  "canonical": "QALB: Qatar Arabic Language Bank (error-correction corpus and shared tasks)",
+  "paper_url": "https://aclanthology.org/W14-3605/",
+  "data_url": "https://camel.abudhabi.nyu.edu/qalb-shared-task-2015",
+  "note": "Paper URL = Mohit et al., 'The First QALB Shared Task on Automatic Text Correction for Arabic' (EMNLP-ANLP 2014); corpus annotation described in Zaghouani et al., LREC 2014. Data distributed through the QALB shared task pages (2014/2015) at CAMeL/NYUAD."
+ },
+ {
+  "name": "REDFM (Huguet Cabot et al., 2023)",
+  "canonical": "RED-FM: a Filtered and Multilingual Relation Extraction Dataset",
+  "paper_url": "https://aclanthology.org/2023.acl-long.237/",
+  "data_url": "https://huggingface.co/datasets/Babelscape/SREDFM",
+  "note": "ACL 2023. The release comprises SRED-FM (silver) and RED-FM (gold); verified HF repo is Babelscape/SREDFM, the RED-FM split (Babelscape/REDFM) was not separately fetched."
+ },
+ {
+  "name": "ReAlign-Alpaca",
+  "canonical": "ReAlign-Alpaca (Alpaca responses reformatted by the ReAlign method)",
+  "paper_url": "https://aclanthology.org/2024.findings-emnlp.32/",
+  "data_url": "https://github.com/GAIR-NLP/ReAlign",
+  "note": "'Reformatted Alignment' (Fan et al., Findings of EMNLP 2024; arXiv:2402.12219). Repo verified: hosts datasets/realign_alpaca.json; also on HF as GAIR/ReAlign-Alpaca (52K)."
+ },
+ {
+  "name": "S2ORC (Lo et al., 2020)",
+  "canonical": "S2ORC: The Semantic Scholar Open Research Corpus",
+  "paper_url": "https://aclanthology.org/2020.acl-main.447/",
+  "data_url": "https://github.com/allenai/s2orc",
+  "note": "ACL 2020. Current access is via the Semantic Scholar API datasets; the GitHub repo is the original release/instructions."
+ },
+ {
+  "name": "SANAD: Single-label Arabic News Articles Dataset",
+  "canonical": "SANAD: Single-label Arabic News Articles Dataset for automatic text categorization",
+  "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6700340",
+  "data_url": "https://data.mendeley.com/datasets/57zpx667y9/2",
+  "note": "Einea, Elnagar, Al Debsi, Data in Brief 2019 (open-access full text on PMC; Elsevier DOI not independently verified). Official data on Mendeley Data."
+ },
+ {
+  "name": "SODA (Kim et al., 2022)",
+  "canonical": "SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization",
+  "paper_url": "https://arxiv.org/abs/2212.10465",
+  "data_url": "https://huggingface.co/datasets/allenai/soda",
+  "note": "Kim et al. (published at EMNLP 2023)."
+ },
+ {
+  "name": "Saudi Arabia Real Estate (AQAR) (Kaggle)",
+  "canonical": "Saudi Arabia Real Estate (AQAR) - property listings scraped from sa.aqar.fm",
+  "paper_url": "not found",
+  "data_url": "not found",
+  "note": "The specific Kaggle dataset page could not be verified within the search budget. A mirror of the same sa.aqar.fm data (Riyadh/Jeddah/Khobar listings with price, size, street width) exists on OpenML: https://api.openml.org/d/43498. No publication."
+ },
+ {
+  "name": "SemEval-2020 Task 4: Commonsense Validation and Explanation (ComVE)",
+  "canonical": "SemEval-2020 Task 4: Commonsense Validation and Explanation (ComVE)",
+  "paper_url": "https://aclanthology.org/2020.semeval-1.39/",
+  "data_url": "https://github.com/wangcunxiang/SemEval2020-Task4-Commonsense-Validation-and-Explanation",
+  "note": "Wang et al., SemEval 2020 task description paper. GitHub verified as the official task repo (contains 'ALL data' and evaluation tools)."
+ },
+ {
+  "name": "TED talks parallel corpus (WIT3)",
+  "canonical": "WIT3: Web Inventory of Transcribed and Translated Talks (TED talks corpus, IWSLT)",
+  "paper_url": "https://aclanthology.org/2012.eamt-1.60/",
+  "data_url": "https://wit3.fbk.eu/",
+  "note": "Cettolo, Girardi, Federico, EAMT 2012 (title/authors verified on ACL Anthology). Official FBK site verified but 'under maintenance' at check time; data also redistributed via HF IWSLT/ted_talks_iwslt."
+ },
+ {
+  "name": "Tiny QA Benchmark (vincentkoc/tiny_qa_benchmark)",
+  "canonical": "Tiny QA Benchmark / TQB++ (ultra-lightweight LLM smoke-test QA suite)",
+  "paper_url": "https://arxiv.org/abs/2505.12058",
+  "data_url": "https://huggingface.co/datasets/vincentkoc/tiny_qa_benchmark",
+  "note": "Koç 2025 (TQB++ paper). Extended multilingual packs at HF vincentkoc/tiny_qa_benchmark_pp and github.com/vincentkoc/tiny_qa_benchmark_pp."
+ },
+ {
+  "name": "TyDi QA GoldP (Arabic)",
+  "canonical": "TyDi QA (Gold Passage task): A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages",
+  "paper_url": "https://aclanthology.org/2020.tacl-1.30/",
+  "data_url": "https://github.com/google-research-datasets/tydiqa",
+  "note": "Clark et al., TACL 2020. GoldP is the simplified gold-passage secondary task defined in the same release; Arabic is one of the 11 languages."
+ },
+ {
+  "name": "United Nations Parallel Corpus v1.0",
+  "canonical": "The United Nations Parallel Corpus v1.0 (Ziemski, Junczys-Dowmunt, Pouliquen)",
+  "paper_url": "https://aclanthology.org/L16-1561/",
+  "data_url": "https://opus.nlpl.eu/UNPC/corpus/version/UNPC",
+  "note": "LREC 2016. Official UN distribution site (conferences.unite.un.org/UNCorpus) not re-verified; OPUS hosts the corpus as UNPC (also HF Helsinki-NLP/un_pc)."
+ },
+ {
+  "name": "WikiNews diacritization test set (Darwish et al., 2017)",
+  "canonical": "WikiNews Arabic diacritization test set ('Arabic Diacritization: Stats, Rules, and Hacks')",
+  "paper_url": "https://aclanthology.org/W17-1302/",
+  "data_url": "https://github.com/kdarwish/Farasa",
+  "note": "Darwish, Mubarak, Abdelali, WANLP 2017. Test set distributed via the first author's Farasa GitHub repo; also redistributed in benchmark repos (e.g., AliOsm/arabic-text-diacritization)."
+ },
+ {
+  "name": "Wojood",
+  "canonical": "Wojood: Nested Arabic Named Entity Corpus",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.387/",
+  "data_url": "https://sina.birzeit.edu/wojood/",
+  "note": "Jarrar, Khalilia, Ghanem, LREC 2022 (arXiv:2205.09651). Official SinaLab Wojood portal verified (corpora, models, WojoodNER shared tasks)."
+ },
+ {
+  "name": "WorldVista requirements",
+  "canonical": "WorldVistA EHR requirements document (commonly used via the PURE dataset)",
+  "paper_url": "not found",
+  "data_url": "https://zenodo.org/record/7118517",
+  "note": "WorldVistA is an open-source VistA EHR; its requirements document circulates in RE/NLP research as one of the 79 documents in the PURE dataset (Ferrari et al., RE 2017, doi:10.1109/RE.2017.29). No standalone dataset publication."
+ },
+ {
+  "name": "XQuAD",
+  "canonical": "XQuAD: Cross-lingual Question Answering Dataset",
+  "paper_url": "https://aclanthology.org/2020.acl-main.421/",
+  "data_url": "https://github.com/deepmind/xquad",
+  "note": "Introduced in Artetxe, Ruder, Yogatama, 'On the Cross-lingual Transferability of Monolingual Representations' (ACL 2020; verified). GitHub repo (deepmind/xquad, now under google-deepmind)."
+ },
+ {
+  "name": "Zayed University Arabic-English Bilingual Undergraduate Corpus",
+  "canonical": "ZAEBUC: Zayed Arabic-English Bilingual Undergraduate Corpus",
+  "paper_url": "https://aclanthology.org/2022.lrec-1.9/",
+  "data_url": "https://sites.google.com/view/zaebuc/home",
+  "note": "Habash & Palfreyman, 'ZAEBUC: An Annotated Arabic-English Bilingual Writer Corpus', LREC 2022. Official project site. A separate ZAEBUC-Spoken corpus (arXiv:2403.18182) also exists."
+ },
+ {
+  "name": "iCliniq (ChatDoctor)",
+  "canonical": "iCliniq-10k (patient-doctor dialogues used in ChatDoctor)",
+  "paper_url": "https://arxiv.org/abs/2303.14070",
+  "data_url": "https://huggingface.co/datasets/lavita/ChatDoctor-iCliniq",
+  "note": "ChatDoctor paper (Li et al., also in Cureus 2023); original distribution via github.com/Kent0n-Li/ChatDoctor, HF copy is the commonly used hosting."
+ },
+ {
+  "name": "synthetic-instruct-gptj-pairwise",
+  "canonical": "Dahoas/synthetic-instruct-gptj-pairwise (synthetic pairwise preference dataset)",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/Dahoas/synthetic-instruct-gptj-pairwise",
+  "note": "Community RLHF preference dataset released only as an HF dataset card (used in trlX/RM training); no publication."
+ },
+ {
+  "name": "zhihu-kol",
+  "canonical": "wangrui6/Zhihu-KOL (Zhihu Q&A data for instruction tuning)",
+  "paper_url": "not found",
+  "data_url": "https://huggingface.co/datasets/wangrui6/Zhihu-KOL",
+  "note": "Community-scraped Chinese Zhihu Q&A dataset released as an HF dataset card (used in OpenAssistant/MOSS-era training mixes); no publication."
+ }
+]

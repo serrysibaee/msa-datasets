@@ -1,0 +1,101 @@
+{
+ "all": {
+  "n": 135,
+  "since 2024": "102 (75.6%)",
+  "role TS": "71 (52.6%)",
+  "role EB": "72 (53.3%)",
+  "role PT": "15 (11.1%)",
+  "role IT": "7 (5.2%)",
+  "EB from 2025-26": "53/72",
+  "top tasks": [
+   [
+    "QA",
+    34
+   ],
+   [
+    "TC",
+    32
+   ],
+   [
+    "GP",
+    27
+   ]
+  ],
+  "preprint-only": "25 (18.5%)",
+  "native constr": "56 (41.5%)",
+  "gen/transl 2025": "31/55",
+  "manual annot": "57 (42.2%)",
+  "any QC": "121 (89.6%)",
+  "IAA": "33 (24.4%)",
+  "reasoning flag": "23 (17.0%)",
+  "data location": "95 (70.4%)",
+  "std licence": "63 (46.7%)",
+  "splits": "71 (52.6%)"
+ },
+ "VI": {
+  "n": 61,
+  "since 2024": "43 (70.5%)",
+  "role TS": "41 (67.2%)",
+  "role EB": "29 (47.5%)",
+  "role PT": "4 (6.6%)",
+  "role IT": "3 (4.9%)",
+  "EB from 2025-26": "20/29",
+  "top tasks": [
+   [
+    "QA",
+    15
+   ],
+   [
+    "TC",
+    14
+   ],
+   [
+    "SL",
+    14
+   ]
+  ],
+  "preprint-only": "8 (13.1%)",
+  "native constr": "25 (41.0%)",
+  "gen/transl 2025": "8/21",
+  "manual annot": "29 (47.5%)",
+  "any QC": "53 (86.9%)",
+  "IAA": "16 (26.2%)",
+  "reasoning flag": "7 (11.5%)",
+  "data location": "41 (67.2%)",
+  "std licence": "27 (44.3%)",
+  "splits": "36 (59.0%)"
+ },
+ "VIM": {
+  "n": 77,
+  "since 2024": "55 (71.4%)",
+  "role TS": "50 (64.9%)",
+  "role EB": "37 (48.1%)",
+  "role PT": "6 (7.8%)",
+  "role IT": "4 (5.2%)",
+  "EB from 2025-26": "25/37",
+  "top tasks": [
+   [
+    "TC",
+    19
+   ],
+   [
+    "QA",
+    17
+   ],
+   [
+    "SL",
+    17
+   ]
+  ],
+  "preprint-only": "10 (13.0%)",
+  "native constr": "35 (45.5%)",
+  "gen/transl 2025": "9/26",
+  "manual annot": "39 (50.6%)",
+  "any QC": "69 (89.6%)",
+  "IAA": "21 (27.3%)",
+  "reasoning flag": "9 (11.7%)",
+  "data location": "52 (67.5%)",
+  "std licence": "33 (42.9%)",
+  "splits": "46 (59.7%)"
+ }
+}

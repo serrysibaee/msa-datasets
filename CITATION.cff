@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this catalogue or code, please cite the paper below."
+title: "Modern Standard Arabic Datasets in the Foundation-Model Era: Catalogue and Analysis Code"
+type: dataset
+authors:
+  - family-names: Sibaee
+    given-names: Serry
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+  - family-names: Akhras
+    given-names: Hasan
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+  - family-names: Ammar
+    given-names: Adel
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+  - family-names: Boulila
+    given-names: Wadii
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: unpublished
+  title: "Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"
+  authors:
+    - family-names: Sibaee
+      given-names: Serry
+    - family-names: Akhras
+      given-names: Hasan
+    - family-names: Ammar
+      given-names: Adel
+    - family-names: Boulila
+      given-names: Wadii
+  year: 2026
+  notes: "Manuscript in preparation."

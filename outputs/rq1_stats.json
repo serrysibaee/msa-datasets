@@ -1,0 +1,321 @@
+{
+ "year": {
+  "2020": 10,
+  "2021": 2,
+  "2022": 12,
+  "2023": 9,
+  "2024": 29,
+  "2025": 55,
+  "2026": 18
+ },
+ "since2024": 102,
+ "role_counts": {
+  "PT": 15,
+  "TS": 71,
+  "EB": 72,
+  "IT": 7
+ },
+ "multi_role": 30,
+ "role_year": {
+  "PT": {
+   "2020": 2,
+   "2021": 0,
+   "2022": 2,
+   "2023": 1,
+   "2024": 6,
+   "2025": 4,
+   "2026": 0
+  },
+  "IT": {
+   "2020": 0,
+   "2021": 0,
+   "2022": 0,
+   "2023": 0,
+   "2024": 4,
+   "2025": 2,
+   "2026": 1
+  },
+  "TS": {
+   "2020": 6,
+   "2021": 2,
+   "2022": 10,
+   "2023": 6,
+   "2024": 17,
+   "2025": 23,
+   "2026": 7
+  },
+  "EB": {
+   "2020": 3,
+   "2021": 0,
+   "2022": 0,
+   "2023": 2,
+   "2024": 14,
+   "2025": 39,
+   "2026": 14
+  }
+ },
+ "eb_2025_26": 53,
+ "ts_share_early": 0.7272727272727273,
+ "ts_share_late": 0.410958904109589,
+ "eb_share_late": 0.726027397260274,
+ "channels": {
+  "Main *ACL conferences": 28,
+  "Preprint only": 25,
+  "Data repository only": 3,
+  "ML/AI & IR conferences": 10,
+  "Journals": 22,
+  "LREC": 13,
+  "Other *ACL workshops": 4,
+  "Arabic-NLP venues": 22,
+  "Other conferences": 8
+ },
+ "peer_reviewed": 107,
+ "acl_anthology": 67,
+ "preprint_share_2020_23": 0.09090909090909091,
+ "preprint_share_2024_26": 0.21568627450980393,
+ "eb_preprint": 16,
+ "tasks": {
+  "GP": 27,
+  "SUM": 5,
+  "TC": 32,
+  "QA": 34,
+  "MT": 6,
+  "SEM": 7,
+  "SL": 24
+ },
+ "task_role": {
+  "GP": {
+   "PT": 15,
+   "TS": 3,
+   "IT": 7,
+   "EB": 5
+  },
+  "SUM": {
+   "TS": 5,
+   "EB": 1
+  },
+  "TC": {
+   "TS": 24,
+   "EB": 18
+  },
+  "QA": {
+   "EB": 31,
+   "TS": 12
+  },
+  "MT": {
+   "TS": 5,
+   "EB": 1
+  },
+  "SEM": {
+   "TS": 3,
+   "EB": 4
+  },
+  "SL": {
+   "TS": 19,
+   "EB": 12
+  }
+ },
+ "domains": {
+  "Web": 19,
+  "Soc": 10,
+  "Bio": 8,
+  "News": 29,
+  "Wiki": 21,
+  "Gen": 45,
+  "Lit": 11,
+  "Rel": 14,
+  "Sci": 16,
+  "Edu": 25,
+  "Fin": 4,
+  "Cult": 11,
+  "Oth": 16,
+  "Leg": 8
+ },
+ "domain_role": {
+  "Web": {
+   "PT": 10,
+   "EB": 7,
+   "TS": 5
+  },
+  "Soc": {
+   "PT": 2,
+   "EB": 3,
+   "TS": 7
+  },
+  "Bio": {
+   "PT": 1,
+   "IT": 1,
+   "TS": 2,
+   "EB": 5
+  },
+  "News": {
+   "PT": 3,
+   "TS": 22,
+   "EB": 14
+  },
+  "Wiki": {
+   "PT": 2,
+   "TS": 11,
+   "EB": 14
+  },
+  "Gen": {
+   "PT": 1,
+   "TS": 20,
+   "EB": 28,
+   "IT": 5
+  },
+  "Lit": {
+   "PT": 1,
+   "TS": 7,
+   "EB": 4
+  },
+  "Rel": {
+   "PT": 2,
+   "TS": 7,
+   "EB": 9
+  },
+  "Sci": {
+   "PT": 1,
+   "TS": 3,
+   "IT": 1,
+   "EB": 11
+  },
+  "Edu": {
+   "PT": 2,
+   "TS": 12,
+   "EB": 16,
+   "IT": 1
+  },
+  "Fin": {
+   "TS": 3,
+   "EB": 4
+  },
+  "Cult": {
+   "EB": 10,
+   "IT": 2,
+   "TS": 3
+  },
+  "Oth": {
+   "EB": 13,
+   "TS": 4
+  },
+  "Leg": {
+   "PT": 1,
+   "EB": 4,
+   "TS": 6
+  }
+ },
+ "specialised": 53,
+ "specialised_early": 8,
+ "specialised_late": 35,
+ "scale": {
+  "PT|storage": {
+   "n": 3,
+   "median": 200.0
+  },
+  "PT|documents": {
+   "n": 5,
+   "median": 1850000.0
+  },
+  "PT|volume": {
+   "n": 6,
+   "median": 50530988762.5
+  },
+  "TS|documents": {
+   "n": 21,
+   "median": 12806.0
+  },
+  "TS|pairs": {
+   "n": 15,
+   "median": 23024.0
+  },
+  "EB|pairs": {
+   "n": 12,
+   "median": 7250.0
+  },
+  "EB|items": {
+   "n": 41,
+   "median": 4981.0
+  },
+  "TS|items": {
+   "n": 17,
+   "median": 10045.0
+  },
+  "IT|instructions": {
+   "n": 4,
+   "median": 752000.0
+  },
+  "TS|other": {
+   "n": 6,
+   "median": 38000.0
+  },
+  "EB|documents": {
+   "n": 9,
+   "median": 3276.0
+  },
+  "TS|volume": {
+   "n": 11,
+   "median": 550000.0
+  },
+  "EB|volume": {
+   "n": 6,
+   "median": 20126.5
+  },
+  "EB|other": {
+   "n": 3,
+   "median": 12000.0
+  }
+ },
+ "n_with_size": 134,
+ "empty_cells": 12,
+ "empty_list": [
+  [
+   "News",
+   "Instruction tuning"
+  ],
+  [
+   "Wikipedia",
+   "Instruction tuning"
+  ],
+  [
+   "Web",
+   "Instruction tuning"
+  ],
+  [
+   "Other",
+   "Pre-training"
+  ],
+  [
+   "Other",
+   "Instruction tuning"
+  ],
+  [
+   "Religious",
+   "Instruction tuning"
+  ],
+  [
+   "Literature / poetry",
+   "Instruction tuning"
+  ],
+  [
+   "Culture",
+   "Pre-training"
+  ],
+  [
+   "Social media",
+   "Instruction tuning"
+  ],
+  [
+   "Legal",
+   "Instruction tuning"
+  ],
+  [
+   "Finance",
+   "Pre-training"
+  ],
+  [
+   "Finance",
+   "Instruction tuning"
+  ]
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "constr": {
+  "Nat": 56,
+  "Der": 26,
+  "Tr": 13,
+  "Mix": 33,
+  "Syn": 7
+ },
+ "annot": {
+  "None": 16,
+  "Auto": 22,
+  "Man": 57,
+  "Semi": 22,
+  "LLM": 18
+ },
+ "qc_status": {
+  "Any": 121,
+  "None": 14
+ },
+ "qc_practices": {
+  "IAA": 33,
+  "HUM": 89,
+  "AUTO": 47,
+  "FILT": 83,
+  "GUID": 46,
+  "NONE": 14,
+  "NR": 0
+ },
+ "qc_more_than_one": 91,
+ "constr_by_period": {
+  "2020\u20132023": {
+   "Nat": 16,
+   "Der": 9,
+   "Tr": 3,
+   "Mix": 4,
+   "Syn": 1
+  },
+  "2024": {
+   "Nat": 17,
+   "Der": 7,
+   "Tr": 2,
+   "Mix": 3
+  },
+  "2025": {
+   "Nat": 16,
+   "Mix": 19,
+   "Tr": 6,
+   "Syn": 6,
+   "Der": 8
+  },
+  "2026": {
+   "Tr": 2,
+   "Mix": 7,
+   "Nat": 7,
+   "Der": 2
+  }
+ },
+ "nonnative_share": {
+  "2020\u20132023": 0.24242424242424243,
+  "2024": 0.1724137931034483,
+  "2025": 0.5636363636363636,
+  "2026": 0.5
+ },
+ "synmix_2025": 25,
+ "synmix_total": 40,
+ "annot_by_period": {
+  "2020\u20132023": {
+   "None": 5,
+   "Auto": 8,
+   "Man": 16,
+   "Semi": 3,
+   "LLM": 1
+  },
+  "2024": {
+   "None": 6,
+   "Auto": 3,
+   "Man": 17,
+   "Semi": 2,
+   "LLM": 1
+  },
+  "2025": {
+   "Auto": 7,
+   "Man": 19,
+   "None": 4,
+   "LLM": 15,
+   "Semi": 10
+  },
+  "2026": {
+   "None": 1,
+   "Auto": 4,
+   "Semi": 7,
+   "Man": 5,
+   "LLM": 1
+  }
+ },
+ "llm_2025": 15,
+ "constr_by_role": {
+  "PT": {
+   "Nat": 10,
+   "Der": 4,
+   "Tr": 1
+  },
+  "TS": {
+   "Nat": 34,
+   "Tr": 4,
+   "Mix": 12,
+   "Der": 15,
+   "Syn": 6
+  },
+  "EB": {
+   "Nat": 23,
+   "Mix": 25,
+   "Der": 13,
+   "Tr": 8,
+   "Syn": 3
+  },
+  "IT": {
+   "Nat": 1,
+   "Mix": 4,
+   "Tr": 2
+  }
+ },
+ "annot_by_role": {
+  "PT": {
+   "None": 12,
+   "Auto": 2,
+   "LLM": 1
+  },
+  "TS": {
+   "Auto": 16,
+   "Man": 35,
+   "Semi": 11,
+   "LLM": 8,
+   "None": 1
+  },
+  "EB": {
+   "Auto": 9,
+   "Man": 36,
+   "None": 2,
+   "Semi": 14,
+   "LLM": 11
+  },
+  "IT": {
+   "Man": 3,
+   "Semi": 1,
+   "LLM": 2,
+   "None": 1
+  }
+ },
+ "anyqc_by_role": {
+  "PT": 0.9333333333333333,
+  "TS": 0.8450704225352113,
+  "EB": 0.9583333333333334,
+  "IT": 1.0
+ },
+ "iaa_among_manual": 25,
+ "hum_among_llm": 12,
+ "hum_among_synmix": 33,
+ "check_among_tr": 10,
+ "filt_among_pt": 13,
+ "anyqc_by_constr": {
+  "Nat": [
+   52,
+   56
+  ],
+  "Tr": [
+   10,
+   13
+  ],
+  "Der": [
+   22,
+   26
+  ],
+  "Syn": [
+   6,
+   7
+  ],
+  "Mix": [
+   31,
+   33
+  ]
+ },
+ "anyqc_by_annot": {
+  "Man": [
+   52,
+   57
+  ],
+  "Semi": [
+   21,
+   22
+  ],
+  "LLM": [
+   17,
+   18
+  ],
+  "Auto": [
+   16,
+   22
+  ],
+  "None": [
+   15,
+   16
+  ]
+ }
+}

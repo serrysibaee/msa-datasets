@@ -1,0 +1,240 @@
+{
+ "share": {
+  "Size reported": 72.6,
+  "Construction reported": 100.0,
+  "Annotation method reported": 100.0,
+  "QC practice named": 89.6,
+  "MSA named explicitly": 29.6,
+  "Source named": 83.0,
+  "Data location given": 70.4,
+  "Standard licence": 46.7,
+  "Split information given": 52.6
+ },
+ "mean": 6.44,
+ "median": 7,
+ "dist": {
+  "3": 2,
+  "4": 11,
+  "5": 19,
+  "6": 31,
+  "7": 43,
+  "8": 23,
+  "9": 6
+ },
+ "all9": 6,
+ "ge7": 72,
+ "le4": 13,
+ "max": 9,
+ "at_max": [
+  "AraFinNews",
+  "ArabicaQA",
+  "HALA",
+  "Arabic Stance & Claim Veri\ufb01cation Corpus",
+  "PARSEME-AR",
+  "Nahw"
+ ],
+ "mean_by_role": {
+  "PT": 6.2,
+  "IT": 6.57,
+  "TS": 6.66,
+  "EB": 6.6
+ },
+ "share_by_role": {
+  "PT": {
+   "Size reported": 93.3,
+   "Construction reported": 100.0,
+   "Annotation method reported": 100.0,
+   "QC practice named": 93.3,
+   "MSA named explicitly": 20.0,
+   "Source named": 93.3,
+   "Data location given": 60.0,
+   "Standard licence": 53.3,
+   "Split information given": 6.7
+  },
+  "IT": {
+   "Size reported": 71.4,
+   "Construction reported": 100.0,
+   "Annotation method reported": 100.0,
+   "QC practice named": 100.0,
+   "MSA named explicitly": 28.6,
+   "Source named": 100.0,
+   "Data location given": 57.1,
+   "Standard licence": 57.1,
+   "Split information given": 42.9
+  },
+  "TS": {
+   "Size reported": 77.5,
+   "Construction reported": 100.0,
+   "Annotation method reported": 100.0,
+   "QC practice named": 84.5,
+   "MSA named explicitly": 40.8,
+   "Source named": 83.1,
+   "Data location given": 69.0,
+   "Standard licence": 40.8,
+   "Split information given": 70.4
+  },
+  "EB": {
+   "Size reported": 65.3,
+   "Construction reported": 100.0,
+   "Annotation method reported": 100.0,
+   "QC practice named": 95.8,
+   "MSA named explicitly": 23.6,
+   "Source named": 79.2,
+   "Data location given": 79.2,
+   "Standard licence": 55.6,
+   "Split information given": 61.1
+  }
+ },
+ "median_by_period": {
+  "2020-23": 6,
+  "2024": 7,
+  "2025": 7,
+  "2026": 7.0
+ },
+ "mean_by_period": {
+  "2020-23": 5.76,
+  "2024": 6.66,
+  "2025": 6.55,
+  "2026": 7.06
+ },
+ "missing_8": [
+  [
+   "101 Billion Arabic Words Dataset",
+   [
+    "Split information given"
+   ]
+  ],
+  [
+   "BAREC",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "DEAST",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "ArMATH",
+   [
+    "Standard licence"
+   ]
+  ],
+  [
+   "Aya Dataset",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "CARE",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "CAraNER",
+   [
+    "Standard licence"
+   ]
+  ],
+  [
+   "AuRED",
+   [
+    "Standard licence"
+   ]
+  ],
+  [
+   "HumVI",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "MentalQA",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "Arabic AI Fingerprint (Detection Dataset)",
+   [
+    "Standard licence"
+   ]
+  ],
+  [
+   "Jordanian Laws QA",
+   [
+    "Size reported"
+   ]
+  ],
+  [
+   "Legal Case Documents (ALCD)",
+   [
+    "Split information given"
+   ]
+  ],
+  [
+   "MedAraBench",
+   [
+    "Standard licence"
+   ]
+  ],
+  [
+   "ALARB",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "ArabicSense",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "Fleurs-SLU",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "MIRACL-VISION",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "MirathQA",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "SAHM",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "Telco-GAIA",
+   [
+    "MSA named explicitly"
+   ]
+  ],
+  [
+   "WojoodRelations",
+   [
+    "Data location given"
+   ]
+  ],
+  [
+   "ArabicWeb-Edu (seed set)",
+   [
+    "MSA named explicitly"
+   ]
+  ]
+ ]
+}

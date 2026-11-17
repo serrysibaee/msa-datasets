@@ -1,0 +1,677 @@
+{
+ "67": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "48"
+ },
+ "37": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "63"
+ },
+ "122": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "29"
+ },
+ "105": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "28"
+ },
+ "36": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "1"
+ },
+ "129": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "4"
+ },
+ "150": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "12"
+ },
+ "118": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "2"
+ },
+ "38": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "16"
+ },
+ "73": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "68;102"
+ },
+ "76": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "70;106"
+ },
+ "53": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "109"
+ },
+ "72": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "75;111"
+ },
+ "121": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "112"
+ },
+ "116": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "45"
+ },
+ "22": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "31"
+ },
+ "120": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "15"
+ },
+ "2": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "57"
+ },
+ "139": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "0"
+ },
+ "125": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "58"
+ },
+ "108": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "18;64"
+ },
+ "66": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "3"
+ },
+ "85": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "110"
+ },
+ "91": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "119"
+ },
+ "39": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "140"
+ },
+ "124": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "43"
+ },
+ "9": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "44"
+ },
+ "101": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "62"
+ },
+ "30": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "47"
+ },
+ "90": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "61"
+ },
+ "14": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "46"
+ },
+ "65": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "42"
+ },
+ "43": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "41"
+ },
+ "23": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "33"
+ },
+ "32": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not specified'",
+  "rows": "34"
+ },
+ "13": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "37"
+ },
+ "88": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "35"
+ },
+ "148": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "39"
+ },
+ "6": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "38"
+ },
+ "145": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "40"
+ },
+ "96": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "36"
+ },
+ "87": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "30"
+ },
+ "55": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "27"
+ },
+ "130": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "66"
+ },
+ "19": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "23"
+ },
+ "42": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "21"
+ },
+ "61": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "25"
+ },
+ "52": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "26"
+ },
+ "48": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "24"
+ },
+ "25": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "20"
+ },
+ "97": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "22"
+ },
+ "81": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "8"
+ },
+ "83": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "51"
+ },
+ "112": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "5"
+ },
+ "119": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "14"
+ },
+ "93": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "9"
+ },
+ "133": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "6"
+ },
+ "29": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "7"
+ },
+ "71": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "52"
+ },
+ "103": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "19"
+ },
+ "27": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "55"
+ },
+ "82": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "59"
+ },
+ "89": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "13"
+ },
+ "24": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "56"
+ },
+ "144": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "54;136"
+ },
+ "1": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "10"
+ },
+ "75": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "53"
+ },
+ "138": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "67;96"
+ },
+ "35": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "98"
+ },
+ "132": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not specified'",
+  "rows": "71;99"
+ },
+ "127": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "105"
+ },
+ "11": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "76"
+ },
+ "60": {
+  "spec": "Not reported",
+  "size": "Quantity reported",
+  "rows": "79"
+ },
+ "152": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "73"
+ },
+ "10": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "80"
+ },
+ "8": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not specified'",
+  "rows": "74"
+ },
+ "142": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "129"
+ },
+ "114": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "122"
+ },
+ "56": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "82;116"
+ },
+ "20": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "81"
+ },
+ "40": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "17;137"
+ },
+ "41": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "72;100"
+ },
+ "92": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "89"
+ },
+ "26": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "90"
+ },
+ "80": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "84"
+ },
+ "149": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "83"
+ },
+ "4": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "85"
+ },
+ "3": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "93"
+ },
+ "128": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "92"
+ },
+ "12": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "60"
+ },
+ "117": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "11"
+ },
+ "64": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "95"
+ },
+ "5": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "69;97"
+ },
+ "98": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not verified'",
+  "rows": "142"
+ },
+ "21": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "141"
+ },
+ "16": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "146"
+ },
+ "151": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "103"
+ },
+ "115": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "144"
+ },
+ "44": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "104"
+ },
+ "54": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "65;121"
+ },
+ "104": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "101"
+ },
+ "95": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "107"
+ },
+ "106": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "108"
+ },
+ "137": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "113"
+ },
+ "126": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not specified'",
+  "rows": "115"
+ },
+ "135": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "134"
+ },
+ "18": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "117"
+ },
+ "140": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not specified'",
+  "rows": "118"
+ },
+ "146": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "124"
+ },
+ "134": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "120"
+ },
+ "86": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "127"
+ },
+ "63": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not verified'",
+  "rows": "145"
+ },
+ "123": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "125"
+ },
+ "143": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "126"
+ },
+ "69": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "123"
+ },
+ "141": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "128"
+ },
+ "7": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "143"
+ },
+ "46": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "131"
+ },
+ "153": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "130"
+ },
+ "131": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "132"
+ },
+ "110": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "133"
+ },
+ "94": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "135"
+ },
+ "102": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "138"
+ },
+ "107": {
+  "spec": "Generic description",
+  "size": "Prefixed 'Not specified'",
+  "rows": "139"
+ },
+ "34": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "91"
+ },
+ "113": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "87"
+ },
+ "15": {
+  "spec": "Named source",
+  "size": "Prefixed 'Not verified'",
+  "rows": "86"
+ },
+ "74": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "88"
+ },
+ "100": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "94"
+ },
+ "154": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "new"
+ },
+ "155": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "new"
+ },
+ "156": {
+  "spec": "Generic description",
+  "size": "Quantity reported",
+  "rows": "1"
+ },
+ "157": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "1"
+ },
+ "158": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "1"
+ },
+ "159": {
+  "spec": "Named source",
+  "size": "Quantity reported",
+  "rows": "1"
+ }
+}
