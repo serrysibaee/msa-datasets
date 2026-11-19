@@ -2102,7 +2102,7 @@
   "ver_observed": "none",
   "access_checked": "2026-11-03",
   "bibkey": "mughaus2025maaks",
-  "link": "https://www.researchgate.net/publication/394575152_Ma'aks_manually-curated_parallel_dataset_for_Arabic_text_sentiment_swap",
+  "link": "https://doi.org/10.1007/s10579-025-09895-4",
   "note": ""
  },
  {
@@ -2264,7 +2264,7 @@
   "ver_observed": "Zenodo v2; Mendeley version 2; GitHub 'Version V1' (software citation), no tags",
   "access_checked": "2026-11-03",
   "bibkey": "alharbi2026arabiccr",
-  "link": "https://pdf.sciencedirectassets.com/311593/1-s2.0-S2352340926X20029/1-s2.0-S2352340926003963/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCIEu3FDA7j3%2BJKNRy0g35NUGXVXSqSoEbr%2FctChlPf9WDAiA%2BJBL%2B5cRxvx%2BC82JPMjr5jzJFMhtz82v7VpVFkNC2%2FSqzBQhLEAUaDDA1OTAwMzU0Njg2NSIMVjb8VAWVGJ0zqUmuKpAFVkZ7i0TOayoBdhltz0cwqLkbFZePvyCDlV4q%2B6rqpRMgsOKirB8PscXp79pwGAXrsRTxrtsOm1FTpicbjecV5T1bZy0kcDL9GaEewrcryafC5kAsgDjGuEK%2BIQVWEdhpI9RJkGdwG6Kpe6RHHKQeQGC8R%2FrUqksAoOFdOC2J6tZ6yq0S%2FjLW1Xw3QSUfV%2BwzSV95NxAv2AR2fIUJj%2Ft8GrnKpdZIAaPBEWWVLP0ZRWEP9medivdeVZEHh%2BUBqkwfum%2BUoF39qJcT6AKnQAaLuHMWui5dMasj608EF71AHyAoB%2Fr1Xdn5ZFhw%2BC5gPGEEsqEYL1jgbBN5myFDZOpLJmbJhydwhnTgoFkX6U82ExPYSyq1MB2UVkAzD05WwJoeN2MGUwt1gcRCCSXkFCvBxViAViU%2F2KJ0Cjl%2BYP6VL1vrFH%2B8DIG0U7WOnnnG4LTQ6VOmDKoscB9%2B2B44%2FMjr184sHI9vW0gED0hZ765WB7KmORti%2FWYPWiBlVZ61ZRUuJXPaWhXnRVscDHafC7tRnQ2TrtR4pvqMXrN3P25fnlJ%2FOuKmFMKAS24ufUhZaGYZttpFozKCB8AaBz%2BYr9allD6D%2FMG4o2ofM7XqIYSok0aFi161kh9uDwF3VYZuh7mWEmrGktfKePHhlr5HClUBPEW8hYwCLBOqYhSM23eRGRmId4z74Pay9j%2BPzcW05FoIgTnuzhvd4owaK2AGlzvoSqLbaw%2BDXiTS%2B%2Bc5G9vI2XE%2FQIWwDbSNn%2BGkpN6lUFu4CtStfZhiL47gQfUO%2BHJJV5E6KV2WxEpmSTEQKzhFzQ9JjcvC8ElmaiShTaXJKXiGLgnLQFBUO73xAurBC4U0801v%2FV4CMzwO19x5Un0Zkh4wy5mN1AY6sgH%2Fudsg08ug1eq5i59YgEQxNn10s92dASWRHEvcU3O9sFhi6yCAEorFakcDACcWuS7DnTepWRNwHj57Eynr8A3WYZcvfA0TjPewFYgJkkqN0YXNvBJU9Ns3kyn02cnPQ5mZ%2FRw%2Ff68yrtpaGrUfq1NX8BQNBF%2Bs5ig%2FuzgDbQSmzn%2FhQui6bvhm8K1Ha9E9%2Fypa1HohP81sDXcsVW0gdbyyyqnUDAB7LoqZmuDhDHZv6gIt&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260817T183621Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYWBLURW7X%2F20260817%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=31a1b68156650f8a0924ca6a60dc3cca056883ad4dc31169c7c38eafc6758efb&hash=07f5d83daa48c1e0b24d4d0a024afa81fcf5cb43edc33804e4f3c3fb6cf2c7c8&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S2352340926003963&tid=spdf-931b8ba9-36f9-48d0-bd11-6bbe046324df&sid=f4a7e0c97e5fb841598a086971f8d05e9502gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=090406530503005c01560a&rr=a2cac8a8e8975276&cc=sa",
+  "link": "https://doi.org/10.1016/j.dib.2026.112844",
   "note": ""
  },
  {
@@ -2966,7 +2966,7 @@
   "ver_observed": "none",
   "access_checked": "2026-11-03",
   "bibkey": "salazar2026kaleidoscope",
-  "link": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DzCYXhSy9UH",
+  "link": "https://openreview.net/forum?id=zCYXhSy9UH",
   "note": ""
  },
  {

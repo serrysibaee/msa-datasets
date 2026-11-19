@@ -25,6 +25,22 @@ def rea(m):
     if r == "none": return ""
     r = esc(r[7:] if r.startswith("other: ") else r)
     return r[0].upper() + r[1:]
+# Link labels: the venue of the paper link and the host of the data link, as shown in the tables.
+ACL = {"acl-main": "ACL", "acl-long": "ACL", "fever": "FEVER", "lrec": "LREC", "lrec-main": "LREC-COLING", "wanlp": "WANLP",
+       "arabicnlp": "ArabicNLP", "arabicnlp-main": "ArabicNLP", "arabicnlp-sharedtasks": "ArabicNLP", "eacl-long": "EACL",
+       "findings-emnlp": "Findings of EMNLP", "findings-acl": "Findings of ACL", "bea": "BEA", "emnlp-main": "EMNLP",
+       "loreslm": "LoResLM", "naacl-long": "NAACL", "wacl": "WACL", "wmt": "WMT", "abjadnlp": "AbjadNLP"}
+VENUE = json.load(open("data/paper_venues.json"))  # venue of the linked paper, for links outside the ACL Anthology and arXiv
+def venue(m, p):
+    a = re.search(r"aclanthology\.org/\d{4}\.([a-z-]+?)(?:-\d+)?\.", p)
+    if a: return ACL[a.group(1)]
+    if "arxiv.org" in p: return "arXiv"
+    return VENUE[str(m["ref"])]
+HOST = [("github.io", "Project site"), ("github.com", "GitHub"), ("gitlab.com", "GitLab"), ("huggingface.co", "Hugging Face"), ("hf.co", "Hugging Face"),
+        ("kaggle", "Kaggle"), ("zenodo", "Zenodo"), ("mendeley.com", "Mendeley Data"), ("osf.io", "OSF"), ("camel-lab.com", "CAMeL Lab"),
+        ("birzeit.edu", "Birzeit University"), ("qcri.org", "QCRI"), ("baai.ac.cn", "BAAI")]
+def host(d):
+    return next((h for k, h in HOST if k in d.lower()), "Project site")
 def esc(s): return str(s).replace("|", "/")
 RSEC = "Datasets with a stated reasoning objective"
 RNAME = {"PT": "Pre-training", "IT": "Instruction tuning", "TS": "Task-specific training", "EB": "Evaluation benchmark"}
@@ -36,7 +52,7 @@ A("A curated list of **Modern Standard Arabic (MSA) datasets** from the foundati
 A("")
 A('This repository accompanies the systematic review **"Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"** by Serry Sibaee, Hasan Akhras, Adel Ammar, and Wadii Boulila (Robotics and Internet of Things Laboratory, Prince Sultan University), 2026. Paper link: to be added.')
 A("")
-A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. Datasets whose paper explicitly states a reasoning objective are also listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).")
+A(f"The list covers **{len(cat)} papers**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release on 3 November 2026. A dataset with two roles appears under both. Each paper link is labelled with its venue (for preprints, the preprint server), and each data link with the platform that hosts the data. Datasets whose paper explicitly states a reasoning objective are also listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).")
 A("")
 A("## Contents")
 A("")
@@ -51,25 +67,25 @@ for k, lab in ROLE:
     rows = sorted([m for m in cat if k in m["role"].split("/")], key=lambda m: (int(m["year"]), m["name"].lower()))
     A(f"## {lab}")
     A("")
-    A("| Dataset | Year | Task | Domain | Access | Licence | Paper | Data |")
+    A("| Dataset | Year | Task | Domain | Access | Licence | Paper (venue) | Data (host) |")
     A("|---|---|---|---|---|---|---|---|")
     for m in rows:
         p = m["link"] if str(m["link"]).startswith("http") else PL.get(str(m["ref"]), "")
         d = url(m["access_stated"]) if m["access"] in ("Repo", "Proj", "Restr") else ""
         dom = ", ".join(DOM.get(x.strip(), x.strip()) for x in m["domain"].split(","))
-        A(f"| {esc(m['name'])} | {m['year']} | {TASK[m['task']]} | {dom} | {ACC[m['access']]} | {lic(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
+        A(f"| {esc(m['name'])} | {m['year']} | {TASK[m['task']]} | {dom} | {ACC[m['access']]} | {lic(m)} | {'[' + venue(m, p) + '](' + p + ')' if p else ''} | {'[' + host(d) + '](' + d + ')' if d else ''} |")
     A("")
 A(f"## {RSEC}")
 A("")
 A("Reasoning is recorded as a capability flag, not as a task family (rule R3 of the codebook): it is set only when the paper explicitly states that the dataset assesses or trains reasoning. Each dataset below also appears in the role sections above.")
 A("")
-A("| Dataset | Year | Role | Task | Reasoning type | Paper | Data |")
+A("| Dataset | Year | Role | Task | Reasoning type | Paper (venue) | Data (host) |")
 A("|---|---|---|---|---|---|---|")
 for m in sorted([m for m in cat if rea(m)], key=lambda m: (int(m["year"]), m["name"].lower())):
     p = m["link"] if str(m["link"]).startswith("http") else PL.get(str(m["ref"]), "")
     d = url(m["access_stated"]) if m["access"] in ("Repo", "Proj", "Restr") else ""
     role = ", ".join(RNAME[x] for x in m["role"].split("/"))
-    A(f"| {esc(m['name'])} | {m['year']} | {role} | {TASK[m['task']]} | {rea(m)} | {'[paper](' + p + ')' if p else ''} | {'[data](' + d + ')' if d else ''} |")
+    A(f"| {esc(m['name'])} | {m['year']} | {role} | {TASK[m['task']]} | {rea(m)} | {'[' + venue(m, p) + '](' + p + ')' if p else ''} | {'[' + host(d) + '](' + d + ')' if d else ''} |")
 A("")
 A("## Data, code, and reproduction")
 A("")
