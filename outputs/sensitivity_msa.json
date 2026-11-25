@@ -1,101 +1,388 @@
 {
  "all": {
-  "n": 135,
-  "since 2024": "102 (75.6%)",
-  "role TS": "71 (52.6%)",
-  "role EB": "72 (53.3%)",
-  "role PT": "15 (11.1%)",
-  "role IT": "7 (5.2%)",
-  "EB from 2025-26": "53/72",
+  "n": 170,
+  "since 2024": "119 (70.0%)",
+  "role TS": "86 (50.6%)",
+  "role EB": "95 (55.9%)",
+  "role PT": "22 (12.9%)",
+  "role IT": "10 (5.9%)",
+  "EB from 2025-26": "55/95",
   "top tasks": [
    [
     "QA",
-    34
-   ],
-   [
-    "TC",
-    32
+    47
    ],
    [
     "GP",
-    27
+    38
+   ],
+   [
+    "TC",
+    38
    ]
   ],
-  "preprint-only": "25 (18.5%)",
-  "native constr": "56 (41.5%)",
-  "gen/transl 2025": "31/55",
-  "manual annot": "57 (42.2%)",
-  "any QC": "121 (89.6%)",
-  "IAA": "33 (24.4%)",
-  "reasoning flag": "23 (17.0%)",
-  "data location": "95 (70.4%)",
-  "std licence": "63 (46.7%)",
-  "splits": "71 (52.6%)"
+  "preprint-only": "21 (12.4%)",
+  "repository-only": "4 (2.4%)",
+  "native constr": "76 (44.7%)",
+  "gen/transl 2025": "30/59",
+  "gen/transl by period": {
+   "2020-2023": "14/51",
+   "2024": "11/40",
+   "2025": "30/59",
+   "2026": "11/20"
+  },
+  "manual annot": "72 (42.4%)",
+  "any QC": "155 (91.2%)",
+  "IAA": "42 (24.7%)",
+  "IAA_old_rule": "43 (25.3%)",
+  "IAA among manual or semi-automatic": "35 (36.1%)",
+  "reasoning flag": "26 (15.3%)",
+  "data location": "147 (86.5%)",
+  "data location_old_rule": "128 (75.3%)",
+  "location and data files present": "119 (70.0%)",
+  "std licence": "89 (52.4%)",
+  "splits": "90 (52.9%)",
+  "version identifier": "42 (24.7%)",
+  "funnel (new rule)": [
+   170,
+   119,
+   82,
+   53,
+   16
+  ],
+  "funnel_old_rule": [
+   170,
+   128,
+   82,
+   55,
+   18
+  ],
+  "names MSA (q1 yes or partly)": "53 (31.2%)",
+  "names MSA q1 split yes/partly/no": [
+   45,
+   8,
+   117
+  ],
+  "names MSA_old_rule": "46 (27.1%)",
+  "varieties distinguishable (q3 yes)": "4 (2.4%)",
+  "multilingual": "50 (29.4%)",
+  "completeness mean % (new rule)": 77.0,
+  "completeness mean count_old_rule": 6.62,
+  "all applicable indicators met": 14
  },
  "VI": {
-  "n": 61,
-  "since 2024": "43 (70.5%)",
-  "role TS": "41 (67.2%)",
-  "role EB": "29 (47.5%)",
-  "role PT": "4 (6.6%)",
-  "role IT": "3 (4.9%)",
-  "EB from 2025-26": "20/29",
+  "n": 78,
+  "since 2024": "48 (61.5%)",
+  "role TS": "51 (65.4%)",
+  "role EB": "42 (53.8%)",
+  "role PT": "5 (6.4%)",
+  "role IT": "4 (5.1%)",
+  "EB from 2025-26": "21/42",
   "top tasks": [
    [
     "QA",
-    15
+    25
    ],
    [
     "TC",
-    14
+    16
    ],
    [
     "SL",
-    14
+    15
    ]
   ],
-  "preprint-only": "8 (13.1%)",
-  "native constr": "25 (41.0%)",
+  "preprint-only": "5 (6.4%)",
+  "repository-only": "0 (0.0%)",
+  "native constr": "34 (43.6%)",
   "gen/transl 2025": "8/21",
-  "manual annot": "29 (47.5%)",
-  "any QC": "53 (86.9%)",
-  "IAA": "16 (26.2%)",
-  "reasoning flag": "7 (11.5%)",
-  "data location": "41 (67.2%)",
-  "std licence": "27 (44.3%)",
-  "splits": "36 (59.0%)"
+  "gen/transl by period": {
+   "2020-2023": "9/30",
+   "2024": "5/18",
+   "2025": "8/21",
+   "2026": "4/9"
+  },
+  "manual annot": "39 (50.0%)",
+  "any QC": "70 (89.7%)",
+  "IAA": "23 (29.5%)",
+  "IAA_old_rule": "23 (29.5%)",
+  "IAA among manual or semi-automatic": "20 (42.6%)",
+  "reasoning flag": "10 (12.8%)",
+  "data location": "68 (87.2%)",
+  "data location_old_rule": "60 (76.9%)",
+  "location and data files present": "54 (69.2%)",
+  "std licence": "43 (55.1%)",
+  "splits": "49 (62.8%)",
+  "version identifier": "20 (25.6%)",
+  "funnel (new rule)": [
+   78,
+   54,
+   39,
+   29,
+   10
+  ],
+  "funnel_old_rule": [
+   78,
+   60,
+   40,
+   32,
+   12
+  ],
+  "names MSA (q1 yes or partly)": "44 (56.4%)",
+  "names MSA q1 split yes/partly/no": [
+   44,
+   0,
+   34
+  ],
+  "names MSA_old_rule": "38 (48.7%)",
+  "varieties distinguishable (q3 yes)": "0 (0.0%)",
+  "multilingual": "18 (23.1%)",
+  "completeness mean % (new rule)": 82.5,
+  "completeness mean count_old_rule": 7.06,
+  "all applicable indicators met": 14
  },
  "VIM": {
-  "n": 77,
-  "since 2024": "55 (71.4%)",
-  "role TS": "50 (64.9%)",
-  "role EB": "37 (48.1%)",
-  "role PT": "6 (7.8%)",
-  "role IT": "4 (5.2%)",
-  "EB from 2025-26": "25/37",
+  "n": 99,
+  "since 2024": "63 (63.6%)",
+  "role TS": "62 (62.6%)",
+  "role EB": "54 (54.5%)",
+  "role PT": "9 (9.1%)",
+  "role IT": "5 (5.1%)",
+  "EB from 2025-26": "26/54",
   "top tasks": [
    [
-    "TC",
-    19
+    "QA",
+    28
    ],
    [
-    "QA",
-    17
+    "TC",
+    23
    ],
    [
     "SL",
     17
    ]
   ],
-  "preprint-only": "10 (13.0%)",
-  "native constr": "35 (45.5%)",
-  "gen/transl 2025": "9/26",
-  "manual annot": "39 (50.6%)",
-  "any QC": "69 (89.6%)",
-  "IAA": "21 (27.3%)",
-  "reasoning flag": "9 (11.7%)",
-  "data location": "52 (67.5%)",
-  "std licence": "33 (42.9%)",
-  "splits": "46 (59.7%)"
+  "preprint-only": "6 (6.1%)",
+  "repository-only": "1 (1.0%)",
+  "native constr": "49 (49.5%)",
+  "gen/transl 2025": "9/29",
+  "gen/transl by period": {
+   "2020-2023": "10/36",
+   "2024": "5/24",
+   "2025": "9/29",
+   "2026": "4/10"
+  },
+  "manual annot": "51 (51.5%)",
+  "any QC": "91 (91.9%)",
+  "IAA": "29 (29.3%)",
+  "IAA_old_rule": "29 (29.3%)",
+  "IAA among manual or semi-automatic": "26 (41.3%)",
+  "reasoning flag": "12 (12.1%)",
+  "data location": "88 (88.9%)",
+  "data location_old_rule": "76 (76.8%)",
+  "location and data files present": "69 (69.7%)",
+  "std licence": "52 (52.5%)",
+  "splits": "60 (60.6%)",
+  "version identifier": "24 (24.2%)",
+  "funnel (new rule)": [
+   99,
+   69,
+   48,
+   33,
+   11
+  ],
+  "funnel_old_rule": [
+   99,
+   76,
+   48,
+   35,
+   13
+  ],
+  "names MSA (q1 yes or partly)": "52 (52.5%)",
+  "names MSA q1 split yes/partly/no": [
+   45,
+   7,
+   47
+  ],
+  "names MSA_old_rule": "46 (46.5%)",
+  "varieties distinguishable (q3 yes)": "4 (4.0%)",
+  "multilingual": "21 (21.2%)",
+  "completeness mean % (new rule)": 81.6,
+  "completeness mean count_old_rule": 7.03,
+  "all applicable indicators met": 14
+ },
+ "noML": {
+  "n": 120,
+  "since 2024": "84 (70.0%)",
+  "role TS": "70 (58.3%)",
+  "role EB": "60 (50.0%)",
+  "role PT": "12 (10.0%)",
+  "role IT": "9 (7.5%)",
+  "EB from 2025-26": "36/60",
+  "top tasks": [
+   [
+    "TC",
+    29
+   ],
+   [
+    "QA",
+    29
+   ],
+   [
+    "GP",
+    24
+   ]
+  ],
+  "preprint-only": "16 (13.3%)",
+  "repository-only": "3 (2.5%)",
+  "native constr": "57 (47.5%)",
+  "gen/transl 2025": "18/39",
+  "gen/transl by period": {
+   "2020-2023": "9/36",
+   "2024": "6/29",
+   "2025": "18/39",
+   "2026": "8/16"
+  },
+  "manual annot": "54 (45.0%)",
+  "any QC": "107 (89.2%)",
+  "IAA": "27 (22.5%)",
+  "IAA_old_rule": "28 (23.3%)",
+  "IAA among manual or semi-automatic": "24 (32.9%)",
+  "reasoning flag": "18 (15.0%)",
+  "data location": "99 (82.5%)",
+  "data location_old_rule": "84 (70.0%)",
+  "location and data files present": "79 (65.8%)",
+  "std licence": "51 (42.5%)",
+  "splits": "62 (51.7%)",
+  "version identifier": "24 (20.0%)",
+  "funnel (new rule)": [
+   120,
+   79,
+   48,
+   30,
+   7
+  ],
+  "funnel_old_rule": [
+   120,
+   84,
+   46,
+   30,
+   7
+  ],
+  "names MSA (q1 yes or partly)": "47 (39.2%)",
+  "names MSA q1 split yes/partly/no": [
+   39,
+   8,
+   73
+  ],
+  "names MSA_old_rule": "46 (38.3%)",
+  "varieties distinguishable (q3 yes)": "4 (3.3%)",
+  "multilingual": "0 (0.0%)",
+  "completeness mean % (new rule)": 75.8,
+  "completeness mean count_old_rule": 6.55,
+  "all applicable indicators met": 9
+ },
+ "single_language": {
+  "n": 104,
+  "since 2024": "71 (68.3%)",
+  "role TS": "61 (58.7%)",
+  "role EB": "52 (50.0%)",
+  "role PT": "12 (11.5%)",
+  "role IT": "6 (5.8%)",
+  "EB from 2025-26": "31/52",
+  "top tasks": [
+   [
+    "TC",
+    27
+   ],
+   [
+    "QA",
+    26
+   ],
+   [
+    "GP",
+    21
+   ]
+  ],
+  "preprint-only": "15 (14.4%)",
+  "repository-only": "3 (2.9%)",
+  "native constr": "53 (51.0%)",
+  "gen/transl 2025": "15/34",
+  "gen/transl by period": {
+   "2020-2023": "9/33",
+   "2024": "3/23",
+   "2025": "15/34",
+   "2026": "7/14"
+  },
+  "manual annot": "48 (46.2%)",
+  "any QC": "92 (88.5%)",
+  "IAA": "23 (22.1%)",
+  "IAA_old_rule": "24 (23.1%)",
+  "IAA among manual or semi-automatic": "21 (33.9%)",
+  "reasoning flag": "16 (15.4%)",
+  "data location": "85 (81.7%)",
+  "data location_old_rule": "72 (69.2%)",
+  "location and data files present": "69 (66.3%)",
+  "std licence": "42 (40.4%)",
+  "splits": "54 (51.9%)",
+  "version identifier": "19 (18.3%)",
+  "funnel (new rule)": [
+   104,
+   69,
+   40,
+   25,
+   6
+  ],
+  "funnel_old_rule": [
+   104,
+   72,
+   37,
+   25,
+   6
+  ],
+  "names MSA (q1 yes or partly)": "44 (42.3%)",
+  "names MSA q1 split yes/partly/no": [
+   38,
+   6,
+   60
+  ],
+  "names MSA_old_rule": "45 (43.3%)",
+  "varieties distinguishable (q3 yes)": "3 (2.9%)",
+  "multilingual": "0 (0.0%)",
+  "completeness mean % (new rule)": 76.1,
+  "completeness mean count_old_rule": 6.55,
+  "all applicable indicators met": 9
+ },
+ "_meta": {
+  "tier_counts": {
+   "Verified": 44,
+   "Inferred": 34,
+   "Mixed": 21,
+   "Verified-Classical": 1,
+   "Uncertain": 70
+  },
+  "subset_sizes": {
+   "all": 170,
+   "VI": 78,
+   "VIM": 99,
+   "noML": 120,
+   "single_language": 104
+  },
+  "subset_definitions": {
+   "all": "all records",
+   "VI": "msa_tier Verified or Inferred",
+   "VIM": "msa_tier Verified, Inferred or Mixed",
+   "noML": "variety code does not start with 'ML'",
+   "single_language": "size_rec.scope == 'single-language resource'"
+  },
+  "multilingual_records": 50,
+  "funnel_stages": [
+   "all records",
+   "location",
+   "and standard licence",
+   "and split information",
+   "and version identifier"
+  ]
  }
 }

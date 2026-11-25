@@ -1,0 +1,1333 @@
+{
+ "n_records": 170,
+ "unit": "records",
+ "period_binning": "2020-2023 | 2024 | 2025 | 2026 (one binning for every trend)",
+ "location_identified": {
+  "yes": {
+   "count": 147,
+   "share": 0.8647058823529412
+  },
+  "no": {
+   "count": 20,
+   "share": 0.11764705882352941
+  },
+  "not established": {
+   "count": 3,
+   "share": 0.01764705882352941
+  }
+ },
+ "access_conditions": {
+  "open": {
+   "count": 123,
+   "share": 0.7235294117647059
+  },
+  "gated (automatic)": {
+   "count": 8,
+   "share": 0.047058823529411764
+  },
+  "registration or form": {
+   "count": 11,
+   "share": 0.06470588235294118
+  },
+  "on request": {
+   "count": 4,
+   "share": 0.023529411764705882
+  },
+  "restricted licence only": {
+   "count": 5,
+   "share": 0.029411764705882353
+  },
+  "not stated": {
+   "count": 19,
+   "share": 0.11176470588235295
+  }
+ },
+ "observed_availability": {
+  "data files present": {
+   "count": 130,
+   "share": 0.7647058823529411
+  },
+  "location reachable, no data files": {
+   "count": 6,
+   "share": 0.03529411764705882
+  },
+  "location unreachable": {
+   "count": 2,
+   "share": 0.011764705882352941
+  },
+  "not observed": {
+   "count": 32,
+   "share": 0.18823529411764706
+  }
+ },
+ "location_by_observed": {
+  "yes": {
+   "data files present": 119,
+   "location reachable, no data files": 5,
+   "location unreachable": 2,
+   "not observed": 21
+  },
+  "no": {
+   "data files present": 11,
+   "location reachable, no data files": 1,
+   "location unreachable": 0,
+   "not observed": 8
+  },
+  "not established": {
+   "data files present": 0,
+   "location reachable, no data files": 0,
+   "location unreachable": 0,
+   "not observed": 3
+  }
+ },
+ "location_by_conditions": {
+  "yes": {
+   "open": 111,
+   "gated (automatic)": 8,
+   "registration or form": 11,
+   "on request": 0,
+   "restricted licence only": 5,
+   "not stated": 12
+  },
+  "no": {
+   "open": 12,
+   "gated (automatic)": 0,
+   "registration or form": 0,
+   "on request": 4,
+   "restricted licence only": 0,
+   "not stated": 4
+  },
+  "not established": {
+   "open": 0,
+   "gated (automatic)": 0,
+   "registration or form": 0,
+   "on request": 0,
+   "restricted licence only": 0,
+   "not stated": 3
+  }
+ },
+ "conditions_by_observed": {
+  "open": {
+   "data files present": 116,
+   "location reachable, no data files": 1,
+   "location unreachable": 0,
+   "not observed": 6
+  },
+  "gated (automatic)": {
+   "data files present": 7,
+   "location reachable, no data files": 0,
+   "location unreachable": 0,
+   "not observed": 1
+  },
+  "registration or form": {
+   "data files present": 2,
+   "location reachable, no data files": 0,
+   "location unreachable": 0,
+   "not observed": 9
+  },
+  "on request": {
+   "data files present": 0,
+   "location reachable, no data files": 0,
+   "location unreachable": 0,
+   "not observed": 4
+  },
+  "restricted licence only": {
+   "data files present": 5,
+   "location reachable, no data files": 0,
+   "location unreachable": 0,
+   "not observed": 0
+  },
+  "not stated": {
+   "data files present": 0,
+   "location reachable, no data files": 5,
+   "location unreachable": 2,
+   "not observed": 12
+  }
+ },
+ "observed_dates": {
+  "2026-11-22": 134,
+  "2026-11-03": 34,
+  "2026-11-24": 2
+ },
+ "data_location_given": {
+  "count": 147,
+  "n": 170,
+  "share": 0.8647058823529412,
+  "ci95_low": 0.8051674349608805,
+  "ci95_high": 0.9081261650882179
+ },
+ "data_location_given_old_rule": {
+  "count": 128,
+  "n": 170,
+  "share": 0.7529411764705882,
+  "ci95_low": 0.682994748477661,
+  "ci95_high": 0.8117088773628426
+ },
+ "location_identified_and_files_present": {
+  "count": 119,
+  "n": 170,
+  "share": 0.7,
+  "ci95_low": 0.6273162845710254,
+  "ci95_high": 0.7638447219075124
+ },
+ "files_present_any_location_status": {
+  "count": 130,
+  "n": 170,
+  "share": 0.7647058823529411,
+  "ci95_low": 0.6955301514234027,
+  "ci95_high": 0.8221829453864267
+ },
+ "location_new_vs_old": {
+  "identified, old rule located": 128,
+  "identified, old rule not located": 19,
+  "not identified, old rule located": 0,
+  "not identified, old rule not located": 23
+ },
+ "location_changed_refs": {
+  "identified, old rule not located": [
+   9,
+   18,
+   23,
+   24,
+   29,
+   38,
+   39,
+   46,
+   87,
+   88,
+   96,
+   105,
+   110,
+   118,
+   122,
+   149,
+   156,
+   162,
+   191
+  ],
+  "not identified, old rule located": []
+ },
+ "legacy_access_code": {
+  "Repo": {
+   "count": 117,
+   "share": 0.6882352941176471
+  },
+  "Proj": {
+   "count": 11,
+   "share": 0.06470588235294118
+  },
+  "Restr": {
+   "count": 23,
+   "share": 0.13529411764705881
+  },
+  "Paper": {
+   "count": 1,
+   "share": 0.0058823529411764705
+  },
+  "Claim": {
+   "count": 12,
+   "share": 0.07058823529411765
+  },
+  "NR": {
+   "count": 6,
+   "share": 0.03529411764705882
+  }
+ },
+ "legacy_access_by_location_identified": {
+  "Repo": {
+   "yes": 117,
+   "no": 0,
+   "not established": 0
+  },
+  "Proj": {
+   "yes": 11,
+   "no": 0,
+   "not established": 0
+  },
+  "Restr": {
+   "yes": 19,
+   "no": 4,
+   "not established": 0
+  },
+  "Paper": {
+   "yes": 0,
+   "no": 0,
+   "not established": 1
+  },
+  "Claim": {
+   "yes": 0,
+   "no": 11,
+   "not established": 1
+  },
+  "NR": {
+   "yes": 0,
+   "no": 5,
+   "not established": 1
+  }
+ },
+ "licence_class": {
+  "Std": {
+   "count": 25,
+   "share": 0.14705882352941177
+  },
+  "Std*": {
+   "count": 64,
+   "share": 0.3764705882352941
+  },
+  "Vague": {
+   "count": 24,
+   "share": 0.1411764705882353
+  },
+  "NR": {
+   "count": 57,
+   "share": 0.3352941176470588
+  }
+ },
+ "standard_licence": {
+  "count": 89,
+  "n": 170,
+  "share": 0.5235294117647059,
+  "ci95_low": 0.4487638826271435,
+  "ci95_high": 0.5972550593115081
+ },
+ "standard_licence_stated_in_paper": {
+  "count": 25,
+  "n": 170,
+  "share": 0.14705882352941177,
+  "ci95_low": 0.10163604750436991,
+  "ci95_high": 0.20807982341585743
+ },
+ "licence_stated_where": {
+  "elsewhere only": 11,
+  "none": 50,
+  "paper": 29,
+  "paper (the card serves as the paper; no paper exists)": 1,
+  "release named by the paper": 79
+ },
+ "version_class": {
+  "Version number": {
+   "count": 35,
+   "share": 0.20588235294117646
+  },
+  "Edition year or dated release": {
+   "count": 7,
+   "share": 0.041176470588235294
+  },
+  "Continuously updated, no identifier": {
+   "count": 5,
+   "share": 0.029411764705882353
+  },
+  "No version information": {
+   "count": 123,
+   "share": 0.7235294117647059
+  }
+ },
+ "version_identifier": {
+  "count": 42,
+  "n": 170,
+  "share": 0.24705882352941178,
+  "ci95_low": 0.1882911226371573,
+  "ci95_high": 0.31700525152233894
+ },
+ "split_kind": {
+  "multi": {
+   "count": 71,
+   "share": 0.4176470588235294
+  },
+  "single": {
+   "count": 14,
+   "share": 0.08235294117647059
+  },
+  "cv": {
+   "count": 5,
+   "share": 0.029411764705882353
+  },
+  "none": {
+   "count": 80,
+   "share": 0.47058823529411764
+  }
+ },
+ "split_information": {
+  "count": 90,
+  "n": 170,
+  "share": 0.5294117647058824,
+  "ci95_low": 0.45456158342710007,
+  "ci95_high": 0.6029620939962143
+ },
+ "persistent_identifiers": {
+  "records_with_identifier": {
+   "count": 16,
+   "n": 170,
+   "share": 0.09411764705882353,
+   "ci95_low": 0.05876435887273759,
+   "ci95_high": 0.14740889268552387
+  },
+  "by_host": {
+   "Hugging Face": 6,
+   "Zenodo": 6,
+   "Mendeley Data": 2,
+   "Kaggle": 1,
+   "LINDAT/CLARIAH-CZ": 1,
+   "Science Data Bank": 1
+  },
+  "host_record_pairs": 17,
+  "records_with_two_or_more_hosts": [
+   26
+  ],
+  "records": [
+   {
+    "ref": 122,
+    "name": "ArabicText-2022",
+    "hosts": [
+     "Science Data Bank"
+    ],
+    "identifier": "10.57760/sciencedb.o00126.00002 (Science Data Bank)"
+   },
+   {
+    "ref": 36,
+    "name": "101 Billion Arabic Words Dataset",
+    "hosts": [
+     "Hugging Face"
+    ],
+    "identifier": "10.57967/hf/2204 (Hugging Face)"
+   },
+   {
+    "ref": 53,
+    "name": "CaLMQA",
+    "hosts": [
+     "Hugging Face"
+    ],
+    "identifier": "10.57967/hf/2525 (Hugging Face)"
+   },
+   {
+    "ref": 72,
+    "name": "DEAST",
+    "hosts": [
+     "Zenodo"
+    ],
+    "identifier": "10.5281/zenodo.17754563 (Zenodo)"
+   },
+   {
+    "ref": 89,
+    "name": "PARSEME-AR",
+    "hosts": [
+     "LINDAT/CLARIAH-CZ"
+    ],
+    "identifier": "hdl:11372/LRT-5124 (LINDAT/CLARIAH-CZ; covers the whole PARSEME 1.3 release, Arabic is one archive in it)"
+   },
+   {
+    "ref": 40,
+    "name": "Tibyan Corpus",
+    "hosts": [
+     "Zenodo"
+    ],
+    "identifier": "10.5281/zenodo.14623621 (Zenodo)"
+   },
+   {
+    "ref": 26,
+    "name": "ArabiCCR",
+    "hosts": [
+     "Zenodo",
+     "Mendeley Data"
+    ],
+    "identifier": "10.17632/np538c95yy.2 (Mendeley Data); 10.5281/zenodo.18451654 (Zenodo, all versions; v2 is 10.5281/zenodo.19633230)"
+   },
+   {
+    "ref": 149,
+    "name": "Legal Case Documents (ALCD)",
+    "hosts": [
+     "Kaggle"
+    ],
+    "identifier": "10.34740/kaggle/dsv/10529826 (Kaggle)"
+   },
+   {
+    "ref": 98,
+    "name": "ARAFA",
+    "hosts": [
+     "Zenodo"
+    ],
+    "identifier": "10.5281/zenodo.15020544 (Zenodo, version cited by the paper, files restricted); current open version 10.5281/zenodo.16762969"
+   },
+   {
+    "ref": 21,
+    "name": "AraEventCoref",
+    "hosts": [
+     "Zenodo"
+    ],
+    "identifier": "10.5281/zenodo.11391166 (Zenodo)"
+   },
+   {
+    "ref": 86,
+    "name": "M-RewardBench",
+    "hosts": [
+     "Hugging Face"
+    ],
+    "identifier": "10.57967/hf/3352 (Hugging Face)"
+   },
+   {
+    "ref": 141,
+    "name": "MultiWikiQA",
+    "hosts": [
+     "Hugging Face"
+    ],
+    "identifier": "10.57967/hf/6695 (Hugging Face)"
+   },
+   {
+    "ref": 102,
+    "name": "Tiny QA Benchmark++",
+    "hosts": [
+     "Hugging Face"
+    ],
+    "identifier": "10.57967/hf/5531 (Hugging Face)"
+   },
+   {
+    "ref": 34,
+    "name": "MirathQA",
+    "hosts": [
+     "Mendeley Data"
+    ],
+    "identifier": "10.17632/7jhycpbdpw.4 (Mendeley Data)"
+   },
+   {
+    "ref": 159,
+    "name": "FineWeb-2 (Arabic section)",
+    "hosts": [
+     "Hugging Face"
+    ],
+    "identifier": "10.57967/hf/3744 (Hugging Face)"
+   },
+   {
+    "ref": 164,
+    "name": "ANAD",
+    "hosts": [
+     "Zenodo"
+    ],
+    "identifier": "10.5281/zenodo.8173006 (Zenodo)"
+   }
+  ],
+  "identifier_text_without_host": [],
+  "zenodo_old_rule": 5
+ },
+ "funnel": {
+  "new_rule": {
+   "location_stage_definition": "location identified AND data files present",
+   "stages": {
+    "all records": {
+     "count": 170,
+     "share": 1.0
+    },
+    "location": {
+     "count": 119,
+     "share": 0.7
+    },
+    "and standard licence": {
+     "count": 82,
+     "share": 0.4823529411764706
+    },
+    "and split information": {
+     "count": 53,
+     "share": 0.31176470588235294
+    },
+    "and version identifier": {
+     "count": 16,
+     "share": 0.09411764705882353
+    }
+   }
+  },
+  "location_identified_only": {
+   "location_stage_definition": "location identified (acc3.location_identified == 'yes')",
+   "stages": {
+    "all records": {
+     "count": 170,
+     "share": 1.0
+    },
+    "location": {
+     "count": 147,
+     "share": 0.8647058823529412
+    },
+    "and standard licence": {
+     "count": 88,
+     "share": 0.5176470588235295
+    },
+    "and split information": {
+     "count": 56,
+     "share": 0.32941176470588235
+    },
+    "and version identifier": {
+     "count": 18,
+     "share": 0.10588235294117647
+    }
+   }
+  },
+  "old_rule": {
+   "location_stage_definition": "old rule: access code Repo or Proj (access_sup REPO | PROJ)",
+   "stages": {
+    "all records": {
+     "count": 170,
+     "share": 1.0
+    },
+    "location": {
+     "count": 128,
+     "share": 0.7529411764705882
+    },
+    "and standard licence": {
+     "count": 82,
+     "share": 0.4823529411764706
+    },
+    "and split information": {
+     "count": 55,
+     "share": 0.3235294117647059
+    },
+    "and version identifier": {
+     "count": 18,
+     "share": 0.10588235294117647
+    }
+   }
+  }
+ },
+ "funnel_final_records": {
+  "new_rule": [
+   {
+    "ref": 34,
+    "name": "MirathQA"
+   },
+   {
+    "ref": 72,
+    "name": "DEAST"
+   },
+   {
+    "ref": 76,
+    "name": "BAREC"
+   },
+   {
+    "ref": 82,
+    "name": "MultiMUC"
+   },
+   {
+    "ref": 86,
+    "name": "M-RewardBench"
+   },
+   {
+    "ref": 89,
+    "name": "PARSEME-AR"
+   },
+   {
+    "ref": 98,
+    "name": "ARAFA"
+   },
+   {
+    "ref": 101,
+    "name": "Arabic Stance & Claim Veri\ufb01cation Corpus"
+   },
+   {
+    "ref": 132,
+    "name": "ArabCulture Commonsense"
+   },
+   {
+    "ref": 139,
+    "name": "Aya Dataset"
+   },
+   {
+    "ref": 140,
+    "name": "Global MMLU"
+   },
+   {
+    "ref": 159,
+    "name": "FineWeb-2 (Arabic section)"
+   },
+   {
+    "ref": 177,
+    "name": "FinePDFs (Arabic section)"
+   },
+   {
+    "ref": 181,
+    "name": "XL-Sum"
+   },
+   {
+    "ref": 184,
+    "name": "MIRACL"
+   },
+   {
+    "ref": 189,
+    "name": "XLEL-WD"
+   }
+  ],
+  "location_identified_only": [
+   {
+    "ref": 34,
+    "name": "MirathQA"
+   },
+   {
+    "ref": 72,
+    "name": "DEAST"
+   },
+   {
+    "ref": 76,
+    "name": "BAREC"
+   },
+   {
+    "ref": 82,
+    "name": "MultiMUC"
+   },
+   {
+    "ref": 86,
+    "name": "M-RewardBench"
+   },
+   {
+    "ref": 89,
+    "name": "PARSEME-AR"
+   },
+   {
+    "ref": 98,
+    "name": "ARAFA"
+   },
+   {
+    "ref": 101,
+    "name": "Arabic Stance & Claim Veri\ufb01cation Corpus"
+   },
+   {
+    "ref": 132,
+    "name": "ArabCulture Commonsense"
+   },
+   {
+    "ref": 139,
+    "name": "Aya Dataset"
+   },
+   {
+    "ref": 140,
+    "name": "Global MMLU"
+   },
+   {
+    "ref": 159,
+    "name": "FineWeb-2 (Arabic section)"
+   },
+   {
+    "ref": 177,
+    "name": "FinePDFs (Arabic section)"
+   },
+   {
+    "ref": 178,
+    "name": "TyDi QA"
+   },
+   {
+    "ref": 179,
+    "name": "MLQA"
+   },
+   {
+    "ref": 181,
+    "name": "XL-Sum"
+   },
+   {
+    "ref": 184,
+    "name": "MIRACL"
+   },
+   {
+    "ref": 189,
+    "name": "XLEL-WD"
+   }
+  ],
+  "old_rule": [
+   {
+    "ref": 34,
+    "name": "MirathQA"
+   },
+   {
+    "ref": 72,
+    "name": "DEAST"
+   },
+   {
+    "ref": 76,
+    "name": "BAREC"
+   },
+   {
+    "ref": 82,
+    "name": "MultiMUC"
+   },
+   {
+    "ref": 86,
+    "name": "M-RewardBench"
+   },
+   {
+    "ref": 89,
+    "name": "PARSEME-AR"
+   },
+   {
+    "ref": 98,
+    "name": "ARAFA"
+   },
+   {
+    "ref": 101,
+    "name": "Arabic Stance & Claim Veri\ufb01cation Corpus"
+   },
+   {
+    "ref": 132,
+    "name": "ArabCulture Commonsense"
+   },
+   {
+    "ref": 139,
+    "name": "Aya Dataset"
+   },
+   {
+    "ref": 140,
+    "name": "Global MMLU"
+   },
+   {
+    "ref": 159,
+    "name": "FineWeb-2 (Arabic section)"
+   },
+   {
+    "ref": 177,
+    "name": "FinePDFs (Arabic section)"
+   },
+   {
+    "ref": 178,
+    "name": "TyDi QA"
+   },
+   {
+    "ref": 179,
+    "name": "MLQA"
+   },
+   {
+    "ref": 181,
+    "name": "XL-Sum"
+   },
+   {
+    "ref": 184,
+    "name": "MIRACL"
+   },
+   {
+    "ref": 189,
+    "name": "XLEL-WD"
+   }
+  ]
+ },
+ "funnel_old_rule": {
+  "location_stage_definition": "old rule: access code Repo or Proj (access_sup REPO | PROJ)",
+  "stages": {
+   "all records": {
+    "count": 170,
+    "share": 1.0
+   },
+   "location": {
+    "count": 128,
+    "share": 0.7529411764705882
+   },
+   "and standard licence": {
+    "count": 82,
+    "share": 0.4823529411764706
+   },
+   "and split information": {
+    "count": 55,
+    "share": 0.3235294117647059
+   },
+   "and version identifier": {
+    "count": 18,
+    "share": 0.10588235294117647
+   }
+  }
+ },
+ "by_role": {
+  "PT": {
+   "location_identified": {
+    "count": 18,
+    "n": 22,
+    "share": 0.8181818181818182,
+    "ci95_low": 0.6148339256287345,
+    "ci95_high": 0.9269311541657794
+   },
+   "location_identified_and_files_present": {
+    "count": 14,
+    "n": 22,
+    "share": 0.6363636363636364,
+    "ci95_low": 0.42951708090131013,
+    "ci95_high": 0.8026679532963387
+   },
+   "data_location_old_rule": {
+    "count": 12,
+    "n": 22,
+    "share": 0.5454545454545454,
+    "ci95_low": 0.3465979532073494,
+    "ci95_high": 0.7307970581918668
+   },
+   "standard_licence": {
+    "count": 11,
+    "n": 22,
+    "share": 0.5,
+    "ci95_low": 0.3072210627372502,
+    "ci95_high": 0.6927789372627497
+   },
+   "standard_licence_stated_in_paper": {
+    "count": 8,
+    "n": 22,
+    "share": 0.36363636363636365,
+    "ci95_low": 0.19733204670366125,
+    "ci95_high": 0.5704829190986899
+   },
+   "split_information": {
+    "count": 4,
+    "n": 22,
+    "share": 0.18181818181818182,
+    "ci95_low": 0.07306884583422052,
+    "ci95_high": 0.38516607437126543
+   },
+   "version_identifier": {
+    "count": 9,
+    "n": 22,
+    "share": 0.4090909090909091,
+    "ci95_low": 0.2325581619647187,
+    "ci95_high": 0.6126518152368488
+   },
+   "no_licence_found": {
+    "count": 5,
+    "n": 22,
+    "share": 0.22727272727272727,
+    "ci95_low": 0.10123039985248516,
+    "ci95_high": 0.4343995317522171
+   },
+   "persistent_identifier": {
+    "count": 3,
+    "n": 22,
+    "share": 0.13636363636363635,
+    "ci95_low": 0.04749003714055253,
+    "ci95_high": 0.33334987166571717
+   }
+  },
+  "IT": {
+   "location_identified": {
+    "count": 7,
+    "n": 10,
+    "share": 0.7,
+    "ci95_low": 0.39677814746114537,
+    "ci95_high": 0.8922087325936989
+   },
+   "location_identified_and_files_present": {
+    "count": 6,
+    "n": 10,
+    "share": 0.6,
+    "ci95_low": 0.31267376973365824,
+    "ci95_high": 0.8318196702937638
+   },
+   "data_location_old_rule": {
+    "count": 5,
+    "n": 10,
+    "share": 0.5,
+    "ci95_low": 0.236593090512564,
+    "ci95_high": 0.7634069094874361
+   },
+   "standard_licence": {
+    "count": 6,
+    "n": 10,
+    "share": 0.6,
+    "ci95_low": 0.31267376973365824,
+    "ci95_high": 0.8318196702937638
+   },
+   "standard_licence_stated_in_paper": {
+    "count": 2,
+    "n": 10,
+    "share": 0.2,
+    "ci95_low": 0.05668215145437519,
+    "ci95_high": 0.5098375284633583
+   },
+   "split_information": {
+    "count": 4,
+    "n": 10,
+    "share": 0.4,
+    "ci95_low": 0.16818032970623614,
+    "ci95_high": 0.6873262302663417
+   },
+   "version_identifier": {
+    "count": 1,
+    "n": 10,
+    "share": 0.1,
+    "ci95_low": 0.017876213095072896,
+    "ci95_high": 0.4041500267952385
+   },
+   "no_licence_found": {
+    "count": 3,
+    "n": 10,
+    "share": 0.3,
+    "ci95_low": 0.10779126740630099,
+    "ci95_high": 0.6032218525388546
+   },
+   "persistent_identifier": {
+    "count": 0,
+    "n": 10,
+    "share": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.2775327998628892
+   }
+  },
+  "TS": {
+   "location_identified": {
+    "count": 73,
+    "n": 86,
+    "share": 0.8488372093023255,
+    "ci95_low": 0.7583643480040613,
+    "ci95_high": 0.9094787701686765
+   },
+   "location_identified_and_files_present": {
+    "count": 55,
+    "n": 86,
+    "share": 0.6395348837209303,
+    "ci95_low": 0.5341068512119144,
+    "ci95_high": 0.7330303960571808
+   },
+   "data_location_old_rule": {
+    "count": 64,
+    "n": 86,
+    "share": 0.7441860465116279,
+    "ci95_low": 0.6429209354010718,
+    "ci95_high": 0.8245692473198448
+   },
+   "standard_licence": {
+    "count": 41,
+    "n": 86,
+    "share": 0.47674418604651164,
+    "ci95_low": 0.3744553933952738,
+    "ci95_high": 0.5810217320598771
+   },
+   "standard_licence_stated_in_paper": {
+    "count": 8,
+    "n": 86,
+    "share": 0.09302325581395349,
+    "ci95_low": 0.04789228421527053,
+    "ci95_high": 0.1729574112498685
+   },
+   "split_information": {
+    "count": 59,
+    "n": 86,
+    "share": 0.686046511627907,
+    "ci95_low": 0.5817959683851581,
+    "ci95_high": 0.7743870279736356
+   },
+   "version_identifier": {
+    "count": 25,
+    "n": 86,
+    "share": 0.29069767441860467,
+    "ci95_low": 0.20532573748758295,
+    "ci95_high": 0.3939683916087743
+   },
+   "no_licence_found": {
+    "count": 35,
+    "n": 86,
+    "share": 0.4069767441860465,
+    "ci95_low": 0.3092912327785102,
+    "ci95_high": 0.5126172690420929
+   },
+   "persistent_identifier": {
+    "count": 9,
+    "n": 86,
+    "share": 0.10465116279069768,
+    "ci95_low": 0.056040897145363075,
+    "ci95_high": 0.18707023559220054
+   }
+  },
+  "EB": {
+   "location_identified": {
+    "count": 88,
+    "n": 95,
+    "share": 0.9263157894736842,
+    "ci95_low": 0.8556431471175041,
+    "ci95_high": 0.9638510303909453
+   },
+   "location_identified_and_files_present": {
+    "count": 77,
+    "n": 95,
+    "share": 0.8105263157894737,
+    "ci95_low": 0.7202640343034892,
+    "ci95_high": 0.8766514777088381
+   },
+   "data_location_old_rule": {
+    "count": 83,
+    "n": 95,
+    "share": 0.8736842105263158,
+    "ci95_low": 0.7920785988097695,
+    "ci95_high": 0.9262434580186244
+   },
+   "standard_licence": {
+    "count": 60,
+    "n": 95,
+    "share": 0.631578947368421,
+    "ci95_low": 0.5312312475552954,
+    "ci95_high": 0.7216990541448431
+   },
+   "standard_licence_stated_in_paper": {
+    "count": 16,
+    "n": 95,
+    "share": 0.16842105263157894,
+    "ci95_low": 0.10641255003021141,
+    "ci95_high": 0.25620308968543903
+   },
+   "split_information": {
+    "count": 61,
+    "n": 95,
+    "share": 0.6421052631578947,
+    "ci95_low": 0.5419151425091454,
+    "ci95_high": 0.7312495833270044
+   },
+   "version_identifier": {
+    "count": 18,
+    "n": 95,
+    "share": 0.18947368421052632,
+    "ci95_low": 0.12334852229116193,
+    "ci95_high": 0.27973596569651077
+   },
+   "no_licence_found": {
+    "count": 24,
+    "n": 95,
+    "share": 0.25263157894736843,
+    "ci95_low": 0.17604541982403177,
+    "ci95_high": 0.34844561297970755
+   },
+   "persistent_identifier": {
+    "count": 8,
+    "n": 95,
+    "share": 0.08421052631578947,
+    "ci95_low": 0.0432881153842945,
+    "ci95_high": 0.15745213124326723
+   }
+  }
+ },
+ "trends": {
+  "location_identified_share": {
+   "2020-2023": {
+    "count": 40,
+    "n": 51,
+    "share": 0.7843137254901961,
+    "ci95_low": 0.6537364041400255,
+    "ci95_high": 0.8750606159176724
+   },
+   "2024": {
+    "count": 34,
+    "n": 40,
+    "share": 0.85,
+    "ci95_low": 0.709276756335103,
+    "ci95_high": 0.9293881228267964
+   },
+   "2025": {
+    "count": 54,
+    "n": 59,
+    "share": 0.9152542372881356,
+    "ci95_low": 0.8164820473258972,
+    "ci95_high": 0.9632579669823632
+   },
+   "2026": {
+    "count": 19,
+    "n": 20,
+    "share": 0.95,
+    "ci95_low": 0.763868806553258,
+    "ci95_high": 0.9911185511992047
+   }
+  },
+  "location_identified_and_files_present_share": {
+   "2020-2023": {
+    "count": 23,
+    "n": 51,
+    "share": 0.45098039215686275,
+    "ci95_low": 0.3226751854937402,
+    "ci95_high": 0.5861529144963119
+   },
+   "2024": {
+    "count": 27,
+    "n": 40,
+    "share": 0.675,
+    "ci95_low": 0.5201774618987768,
+    "ci95_high": 0.799154977682173
+   },
+   "2025": {
+    "count": 53,
+    "n": 59,
+    "share": 0.8983050847457628,
+    "ci95_low": 0.795361863737675,
+    "ci95_high": 0.9525520275375955
+   },
+   "2026": {
+    "count": 16,
+    "n": 20,
+    "share": 0.8,
+    "ci95_low": 0.5839825677481064,
+    "ci95_high": 0.919342337420202
+   }
+  },
+  "data_location_share_old_rule": {
+   "2020-2023": {
+    "count": 32,
+    "n": 51,
+    "share": 0.6274509803921569,
+    "ci95_low": 0.4902521346885088,
+    "ci95_high": 0.7467948053373558
+   },
+   "2024": {
+    "count": 29,
+    "n": 40,
+    "share": 0.725,
+    "ci95_low": 0.5716504419378943,
+    "ci95_high": 0.8389198375233267
+   },
+   "2025": {
+    "count": 49,
+    "n": 59,
+    "share": 0.8305084745762712,
+    "ci95_low": 0.71536779263512,
+    "ci95_high": 0.9052416065081895
+   },
+   "2026": {
+    "count": 18,
+    "n": 20,
+    "share": 0.9,
+    "ci95_low": 0.6989663547715128,
+    "ci95_high": 0.9721335187862319
+   }
+  },
+  "open_access_conditions_share": {
+   "2020-2023": {
+    "count": 32,
+    "n": 51,
+    "share": 0.6274509803921569,
+    "ci95_low": 0.4902521346885088,
+    "ci95_high": 0.7467948053373558
+   },
+   "2024": {
+    "count": 28,
+    "n": 40,
+    "share": 0.7,
+    "ci95_low": 0.5456998118185507,
+    "ci95_high": 0.8192515477025347
+   },
+   "2025": {
+    "count": 47,
+    "n": 59,
+    "share": 0.7966101694915254,
+    "ci95_low": 0.6773198772795009,
+    "ci95_high": 0.879637275797828
+   },
+   "2026": {
+    "count": 16,
+    "n": 20,
+    "share": 0.8,
+    "ci95_low": 0.5839825677481064,
+    "ci95_high": 0.919342337420202
+   }
+  },
+  "standard_licence_share": {
+   "2020-2023": {
+    "count": 16,
+    "n": 51,
+    "share": 0.3137254901960784,
+    "ci95_low": 0.2032767846552545,
+    "ci95_high": 0.4502699953069435
+   },
+   "2024": {
+    "count": 21,
+    "n": 40,
+    "share": 0.525,
+    "ci95_low": 0.3749736210669248,
+    "ci95_high": 0.670645298873211
+   },
+   "2025": {
+    "count": 39,
+    "n": 59,
+    "share": 0.6610169491525424,
+    "ci95_low": 0.5337247056692836,
+    "ci95_high": 0.7686234631441234
+   },
+   "2026": {
+    "count": 13,
+    "n": 20,
+    "share": 0.65,
+    "ci95_low": 0.43285427668523624,
+    "ci95_high": 0.818808175898918
+   }
+  },
+  "split_information_share": {
+   "2020-2023": {
+    "count": 27,
+    "n": 51,
+    "share": 0.5294117647058824,
+    "ci95_low": 0.39523304210096466,
+    "ci95_high": 0.6594700979050041
+   },
+   "2024": {
+    "count": 21,
+    "n": 40,
+    "share": 0.525,
+    "ci95_low": 0.3749736210669248,
+    "ci95_high": 0.670645298873211
+   },
+   "2025": {
+    "count": 34,
+    "n": 59,
+    "share": 0.576271186440678,
+    "ci95_low": 0.449344828000343,
+    "ci95_high": 0.6938727256481132
+   },
+   "2026": {
+    "count": 8,
+    "n": 20,
+    "share": 0.4,
+    "ci95_low": 0.21880653237281705,
+    "ci95_high": 0.6134184992377469
+   }
+  },
+  "version_identifier_share": {
+   "2020-2023": {
+    "count": 15,
+    "n": 51,
+    "share": 0.29411764705882354,
+    "ci95_low": 0.1870872642013547,
+    "ci95_high": 0.4299907557568642
+   },
+   "2024": {
+    "count": 9,
+    "n": 40,
+    "share": 0.225,
+    "ci95_low": 0.12316091323540743,
+    "ci95_high": 0.37503096742310027
+   },
+   "2025": {
+    "count": 15,
+    "n": 59,
+    "share": 0.2542372881355932,
+    "ci95_low": 0.16055977573236907,
+    "ci95_high": 0.37796144028927275
+   },
+   "2026": {
+    "count": 3,
+    "n": 20,
+    "share": 0.15,
+    "ci95_low": 0.052368745896216595,
+    "ci95_high": 0.36041886474075696
+   }
+  },
+  "persistent_identifier_share": {
+   "2020-2023": {
+    "count": 2,
+    "n": 51,
+    "share": 0.0392156862745098,
+    "ci95_low": 0.010821083352867085,
+    "ci95_high": 0.13216305655362268
+   },
+   "2024": {
+    "count": 2,
+    "n": 40,
+    "share": 0.05,
+    "ci95_low": 0.013820667386148344,
+    "ci95_high": 0.16503877369140962
+   },
+   "2025": {
+    "count": 8,
+    "n": 59,
+    "share": 0.13559322033898305,
+    "ci95_low": 0.0703417467253372,
+    "ci95_high": 0.24539660806537295
+   },
+   "2026": {
+    "count": 4,
+    "n": 20,
+    "share": 0.2,
+    "ci95_low": 0.08065766257979806,
+    "ci95_high": 0.41601743225189364
+   }
+  }
+ }
+}

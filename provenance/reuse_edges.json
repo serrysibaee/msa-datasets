@@ -10,7 +10,10 @@
   "where": "Sec. 5.1 Muradif Benchmark",
   "status": "confirmed by two checks",
   "canonical": "The Arabic Ontology (Jarrar, Applied Ontology 2021)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thearabicontologyjarrarappliedontology2021",
+  "pending": false
  },
  {
   "edge_id": "E078",
@@ -23,7 +26,10 @@
   "where": "Sec. 5.1 Data Selection; bibliography (Parker et al., 2011, 'Arabic gigaword fifth edition ldc2011t11')",
   "status": "confirmed by two checks",
   "canonical": "Arabic Gigaword Fifth Edition (LDC2011T11)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "arabicgigawordfiftheditionldc2011t11",
+  "pending": false
  },
  {
   "edge_id": "E152",
@@ -36,7 +42,10 @@
   "where": "Sec. 3.2 Social Media Reviews Dataset; ref [34]",
   "status": "confirmed by two checks",
   "canonical": "BRAD 1.0: Books Reviews in Arabic Dataset",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "brad10booksreviewsinarabicdataset",
+  "pending": false
  },
  {
   "edge_id": "E153",
@@ -49,7 +58,10 @@
   "where": "Sec. 3.2 Social Media Reviews Dataset; ref [35]",
   "status": "confirmed by two checks",
   "canonical": "HARD (Hotel Arabic-Reviews Dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "hardhotelarabicreviewsdataset",
+  "pending": false
  },
  {
   "edge_id": "E206",
@@ -62,7 +74,13 @@
   "where": "Section 2 Dataset Collection and Translation",
   "status": "confirmed by two checks",
   "canonical": "SemEval-2020 Task 4: Commonsense Validation and Explanation (ComVE)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "semeval2020task4commonsensevalidationandexplanationcomve",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'The original dataset for English language provides by SemEval-2020'.",
+  "pending": false
  },
  {
   "edge_id": "E001",
@@ -75,7 +93,11 @@
   "where": "Sec. 1 Introduction; Sec. 4.1 'We focus on the Saudi part of the AraNPCC corpus'; Sec. 4.1.1 'There are 8 Saudi newspapers in AraNPCC.' ... 'we got 1,271 texts comprising 322,907 tokens.'",
   "status": "confirmed by two checks",
   "canonical": "AraNPCC: The Arabic Newspaper COVID-19 Corpus",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 166,
+  "verification": "verified",
+  "resource_key": "aranpccthearabicnewspapercovid19corpus",
+  "pending": false
  },
  {
   "edge_id": "E082",
@@ -88,7 +110,10 @@
   "where": "Sec. 3.3.1 Dataset Construction, footnote 4",
   "status": "confirmed by two checks",
   "canonical": "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "15billionwordsarabiccorpusabuelkhair",
+  "pending": false
  },
  {
   "edge_id": "E110",
@@ -101,7 +126,11 @@
   "where": "Sec. 3.1 Tasks and Datasets (GQA)",
   "status": "confirmed by two checks",
   "canonical": "TyDi QA (Gold Passage task): A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 178,
+  "verification": "verified",
+  "resource_key": "tydiqagoldpassagetaskabenchmarkforinformationseekingquestionansweringintypologicallydiverselanguages",
+  "pending": false
  },
  {
   "edge_id": "E111",
@@ -114,7 +143,13 @@
   "where": "Sec. 3.1; Appendix D ('The final version contains 737 instances.')",
   "status": "confirmed by two checks",
   "canonical": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "truthfulqameasuringhowmodelsmimichumanfalsehoods",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "AraHalluEval Sec. 3.1, on TruthfulQA: 'This dataset contains only samples in the English language.'",
+  "pending": false
  },
  {
   "edge_id": "E112",
@@ -127,7 +162,11 @@
   "where": "Sec. 3.1 (Summarization)",
   "status": "confirmed by two checks",
   "canonical": "XL-Sum (Arabic subset)",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 181,
+  "verification": "verified",
+  "resource_key": "xlsumarabicsubset",
+  "pending": false
  },
  {
   "edge_id": "E207",
@@ -140,59 +179,10 @@
   "where": "Section 3.1 Data and Preprocessing",
   "status": "confirmed by two checks",
   "canonical": "SANAD: Single-label Arabic News Articles Dataset",
-  "version_stated": false
- },
- {
-  "edge_id": "E002",
-  "ref": 20,
-  "dataset": "Sadeed",
-  "upstream": "Tashkeela (Zerrouki & Balla, 2017)",
-  "version": "not stated",
-  "mode": "F",
-  "quote": "Sadeed training dataset leverages both the Tashkeela corpus Zerrouki & Balla [2017] and the Arabic Treebank (ATB-3)",
-  "where": "Sec. 3 Diacritization Dataset",
-  "status": "confirmed by two checks",
-  "canonical": "Tashkeela: Novel corpus of Arabic vocalized texts",
-  "version_stated": false
- },
- {
-  "edge_id": "E003",
-  "ref": 20,
-  "dataset": "Sadeed",
-  "upstream": "Penn Arabic Treebank Part 3 (Maamouri et al., 2008)",
-  "version": "ATB-3 (Maamouri et al. 2008; release number not stated)",
-  "mode": "F",
-  "quote": "Sadeed training dataset leverages both the Tashkeela corpus Zerrouki & Balla [2017] and the Arabic Treebank (ATB-3)",
-  "where": "Sec. 3 Diacritization Dataset",
-  "status": "confirmed by two checks",
-  "canonical": "Penn Arabic Treebank Part 3 (ATB3); current LDC edition: Arabic Treebank Part 3 v3.2 (LDC2010T08)",
-  "version_stated": false
- },
- {
-  "edge_id": "E004",
-  "ref": 20,
-  "dataset": "Sadeed",
-  "upstream": "Fadel et al. (2019) Tashkeela benchmark",
-  "version": "Fadel et al. 2019 test split (a split of Tashkeela); corrected version released",
-  "mode": "F",
-  "quote": "consisting of 600 paragraphs drawn from the Fadel test set Fadel et al. [2019a].",
-  "where": "Sec. 4 Benchmark; Sec. 3 (overlap removal: 'To effectively use Fadel Fadel et al. [2019a] test set, which is already a split of Tashkeela'); Sec. 7.1 (corrected version released)",
-  "status": "confirmed by two checks",
-  "canonical": "Cleaned Tashkeela diacritization benchmark (Fadel et al. 2019, 'Arabic Text Diacritization Using Deep Neural Networks')",
-  "version_stated": false
- },
- {
-  "edge_id": "E005",
-  "ref": 20,
-  "dataset": "Sadeed",
-  "upstream": "WikiNews diacritization test set (Darwish et al., 2017)",
-  "version": "not stated",
-  "mode": "F",
-  "quote": "including 454 paragraphs of originally curated content and 146 paragraphs from WikiNews Darwish et al. [2017b].",
-  "where": "Sec. 4 Benchmark",
-  "status": "confirmed by two checks",
-  "canonical": "WikiNews Arabic diacritization test set (Darwish et al., 2017)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "sanadsinglelabelarabicnewsarticlesdataset",
+  "pending": false
  },
  {
   "edge_id": "E083",
@@ -205,7 +195,13 @@
   "where": "Sec. 3 (dataset creation); Sec. 4 counts",
   "status": "confirmed by two checks",
   "canonical": "Math23K",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "math23k",
+  "source_language": "Chinese",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'translating some MATH23K samples from Chinese to Arabic'.",
+  "pending": false
  },
  {
   "edge_id": "E113",
@@ -218,7 +214,10 @@
   "where": "Sec. 4.1 Corpus Selection; Abstract: 'This corpus expands on Habash et al. (2019)'s Arabic Parallel Gender Corpus (APGC v1.0) by adding second person targets'",
   "status": "confirmed by two checks",
   "canonical": "Arabic Parallel Gender Corpus v1.0",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "arabicparallelgendercorpusv10",
+  "pending": false
  },
  {
   "edge_id": "E114",
@@ -231,7 +230,10 @@
   "where": "Sec. 4.1 Corpus Selection",
   "status": "confirmed by two checks",
   "canonical": "OpenSubtitles2018 (OPUS), English-Arabic",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "opensubtitles2018opusenglisharabic",
+  "pending": false
  },
  {
   "edge_id": "E154",
@@ -245,7 +247,10 @@
   "status": "confirmed by two checks",
   "canonical": "SAMER Readability Lexicon (large-scale leveled readability lexicon for Standard Arabic)",
   "in_catalogue_upstream_ref": 9,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "samerreadabilitylexiconlargescaleleveledreadabilitylexiconforstandardarabic",
+  "pending": false
  },
  {
   "edge_id": "E084",
@@ -259,7 +264,10 @@
   "status": "confirmed by two checks",
   "canonical": "Wojood: Nested Arabic Named Entity Corpus",
   "in_catalogue_upstream_ref": 96,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wojoodnestedarabicnamedentitycorpus",
+  "pending": false
  },
  {
   "edge_id": "E006",
@@ -272,7 +280,11 @@
   "where": "Table 1 caption (Sec. 3) with rows citing Altamimi (2023); reference: 'Mohammed Altamimi. ANAD: arabic news article dataset. Data in Brief, 50:109460, 2023.'",
   "status": "confirmed by two checks",
   "canonical": "ANAD: Arabic News Article Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 164,
+  "verification": "verified",
+  "resource_key": "anadarabicnewsarticledataset",
+  "pending": false
  },
  {
   "edge_id": "E007",
@@ -285,7 +297,10 @@
   "where": "Table 1 caption (Sec. 3) with rows citing Einea (2019); reference: 'Omar Einea. SANAD: single-label arabic news articles dataset for automatic text categorization.'",
   "status": "confirmed by two checks",
   "canonical": "SANAD: Single-label Arabic News Articles Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "sanadsinglelabelarabicnewsarticlesdataset",
+  "pending": false
  },
  {
   "edge_id": "E008",
@@ -298,7 +313,10 @@
   "where": "Table 1 caption (Sec. 3) with rows citing Melhaj (2015); reference: 'Mohammed Melhaj. EASC: essex arabic summaries corpus. Corpus release, 153 articles + 765 summaries, 2015.'",
   "status": "confirmed by two checks",
   "canonical": "EASC: Essex Arabic Summaries Corpus (El-Haj, Kruschwitz, Fox)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "eascessexarabicsummariescorpuselhajkruschwitzfox",
+  "pending": false
  },
  {
   "edge_id": "E115",
@@ -311,7 +329,13 @@
   "where": "Abstract; Sec. 4.1: 'we processed only the deduplicated version of Fineweb-Edu present in the training set of SmolLM'",
   "status": "confirmed by two checks",
   "canonical": "FineWeb-Edu",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "finewebedu",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "FineWeb-Edu-Ar Sec. 1: 'translating the English FineWeb-Edu'.",
+  "pending": false
  },
  {
   "edge_id": "E156",
@@ -324,7 +348,13 @@
   "where": "Sec. 3.1 Dataset Selection; Abstract; Conclusion",
   "status": "confirmed by two checks",
   "canonical": "SmolTalk2",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "smoltalk2",
+  "source_language": "multilingual including English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "Not stated explicitly in the SmolKalam paper. SmolTalk2 is mostly English with multilingual splits; Sec. 3.1 says 'We remove multilingual splits that fall outside the project's scope', while Table 1 of Sec. 4.2 still lists a split named smoltalk_multilingual8. Classified as multilingual including English; the translated side is not named in the paper.",
+  "pending": false
  },
  {
   "edge_id": "E209",
@@ -337,7 +367,10 @@
   "where": "Data augmentation section; also Data collection: 'there is an available corpus called A7’ta (Madi & Al-Khalifa, 2019)'",
   "status": "confirmed by two checks",
   "canonical": "A7'ta (A7׳ta): Data on a monolingual Arabic parallel corpus for grammar checking",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "a7taa7tadataonamonolingualarabicparallelcorpusforgrammarchecking",
+  "pending": false
  },
  {
   "edge_id": "E009",
@@ -350,7 +383,10 @@
   "where": "Sec. 4.3; corpus described in Sec. 3.2 ('The corpus contains over 1.5 billion words from ten major Arabic news sources')",
   "status": "confirmed by two checks",
   "canonical": "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "15billionwordsarabiccorpusabuelkhair",
+  "pending": false
  },
  {
   "edge_id": "E010",
@@ -363,7 +399,10 @@
   "where": "Sec. 4.3; Sec. 3.2 ('The corpus includes 3.5 million articles, 37 million sentences, and approximately 1 billion tokens')",
   "status": "confirmed by two checks",
   "canonical": "OSIAN: Open Source International Arabic News Corpus",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "osianopensourceinternationalarabicnewscorpus",
+  "pending": false
  },
  {
   "edge_id": "E116",
@@ -376,7 +415,10 @@
   "where": "Table 2 row 1 (93700 rows, 7 columns; source Elnagar et al., GitHub link)",
   "status": "confirmed by two checks",
   "canonical": "HARD (Hotel Arabic-Reviews Dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "hardhotelarabicreviewsdataset",
+  "pending": false
  },
  {
   "edge_id": "E117",
@@ -389,7 +431,10 @@
   "where": "Table 2 row 2 (8248 rows, 14 columns; Kaggle footnote)",
   "status": "confirmed by two checks",
   "canonical": "Saudi Arabia Used Cars Dataset (scraped from syarah.com)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "saudiarabiausedcarsdatasetscrapedfromsyarahcom",
+  "pending": false
  },
  {
   "edge_id": "E118",
@@ -402,7 +447,10 @@
   "where": "Table 2 row 3 (8986 rows, 11 columns; Kaggle footnote)",
   "status": "confirmed by two checks",
   "canonical": "Jamalon Arabic Books Dataset (Kaggle)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "jamalonarabicbooksdatasetkaggle",
+  "pending": false
  },
  {
   "edge_id": "E119",
@@ -415,7 +463,10 @@
   "where": "Table 2 row 4 (3718 rows, 24 columns; Kaggle footnote)",
   "status": "confirmed by two checks",
   "canonical": "Saudi Arabia Real Estate (AQAR) - property listings scraped from sa.aqar.fm",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "saudiarabiarealestateaqarpropertylistingsscrapedfromsaaqarfm",
+  "pending": false
  },
  {
   "edge_id": "E159",
@@ -428,7 +479,11 @@
   "where": "Sec. 2.1.1 Subtask 1: General Arabic Culture (Method 1)",
   "status": "confirmed by two checks",
   "canonical": "Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 162,
+  "verification": "verified",
+  "resource_key": "palmaculturallyinclusiveandlinguisticallydiversedatasetforarabicllms",
+  "pending": false
  },
  {
   "edge_id": "E085",
@@ -441,7 +496,13 @@
   "where": "Sec. 3 Dataset Collection",
   "status": "confirmed by two checks",
   "canonical": "Chinese Do-Not-Answer (CDNA)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "chinesedonotanswercdna",
+  "source_language": "Chinese",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "Arabic safeguard paper Sec. 3 (Translation and Localization): 'A native Chinese speaker proficient in English translated the Chinese questions into English', then an Arabic speaker translated the English into Arabic. The upstream resource is Chinese; English is a pivot, not the source.",
+  "pending": false
  },
  {
   "edge_id": "E015",
@@ -454,7 +515,13 @@
   "where": "Abstract (Springer preview)",
   "status": "confirmed by two checks",
   "canonical": "ECQA (Explanations for CommonsenseQA)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "ecqaexplanationsforcommonsenseqa",
+  "source_language": "English",
+  "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
+  "source_language_evidence": "ECQA adds explanations to CommonsenseQA, an English resource (Aggarwal et al., ACL 2021). The downstream chapter, coded from its Springer abstract, speaks only of Arabic machine translation. Not re-read on 2026-11-22.",
+  "pending": false
  },
  {
   "edge_id": "E016",
@@ -467,7 +534,13 @@
   "where": "Abstract (Springer preview), same sentence as E015",
   "status": "confirmed by two checks",
   "canonical": "Open Mind Common Sense (OMCS)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "openmindcommonsenseomcs",
+  "source_language": "English",
+  "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
+  "source_language_evidence": "Open Mind Common Sense: English common-sense statements (Singh et al., 2002). Same downstream sentence as E015 (Springer abstract). Not re-read on 2026-11-22.",
+  "pending": false
  },
  {
   "edge_id": "E087",
@@ -480,7 +553,13 @@
   "where": "Sec. 3.2, footnote 4",
   "status": "confirmed by two checks",
   "canonical": "HumanEval+ (EvalPlus: 'Is Your Code Generated by ChatGPT Really Correct?')",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "humanevalevalplusisyourcodegeneratedbychatgptreallycorrect",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "3LM Sec. 3.2 compares the 'original English prompts' with back-translations; the translation sentence itself names no language.",
+  "pending": false
  },
  {
   "edge_id": "E088",
@@ -493,7 +572,13 @@
   "where": "Sec. 3.2, footnote 5",
   "status": "confirmed by two checks",
   "canonical": "MBPP+ (EvalPlus)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mbppevalplus",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "3LM Sec. 3.2, same passage as E087 ('original English prompts').",
+  "pending": false
  },
  {
   "edge_id": "E160",
@@ -506,7 +591,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "Aya Collection",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "ayacollection",
+  "pending": false
  },
  {
   "edge_id": "E161",
@@ -520,7 +608,10 @@
   "status": "confirmed by two checks",
   "canonical": "ArabicaQA: A Comprehensive Dataset for Arabic Question Answering",
   "in_catalogue_upstream_ref": 2,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicaqaacomprehensivedatasetforarabicquestionanswering",
+  "pending": false
  },
  {
   "edge_id": "E162",
@@ -533,7 +624,11 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "CIDAR: Culturally Relevant Instruction Dataset for Arabic",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 161,
+  "verification": "verified",
+  "resource_key": "cidarculturallyrelevantinstructiondatasetforarabic",
+  "pending": false
  },
  {
   "edge_id": "E163",
@@ -546,7 +641,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "AQAD: 17,000+ Arabic Questions for Machine Comprehension of Text",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "aqad17000arabicquestionsformachinecomprehensionoftext",
+  "pending": false
  },
  {
   "edge_id": "E164",
@@ -559,7 +657,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "xtremeamassivelymultilingualmultitaskbenchmarkforevaluatingcrosslingualgeneralization",
+  "pending": false
  },
  {
   "edge_id": "E165",
@@ -573,7 +674,10 @@
   "status": "confirmed by two checks",
   "canonical": "ArMATH: a Dataset for Solving Arabic Math Word Problems",
   "in_catalogue_upstream_ref": 22,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "armathadatasetforsolvingarabicmathwordproblems",
+  "pending": false
  },
  {
   "edge_id": "E166",
@@ -586,7 +690,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "DAWQAS: A Dataset for Arabic Why Question Answering System",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "dawqasadatasetforarabicwhyquestionansweringsystem",
+  "pending": false
  },
  {
   "edge_id": "E167",
@@ -600,7 +707,10 @@
   "status": "confirmed by two checks",
   "canonical": "BiMediX / BiMed1.3M bilingual medical instruction set",
   "in_catalogue_upstream_ref": 125,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "bimedixbimed13mbilingualmedicalinstructionset",
+  "pending": false
  },
  {
   "edge_id": "E168",
@@ -613,7 +723,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "Arabic Reading Comprehension Benchmarks Created Semiautomatically (Biltawi, Awajan, Tedmori, ACIT 2020)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicreadingcomprehensionbenchmarkscreatedsemiautomaticallybiltawiawajantedmoriacit2020",
+  "pending": false
  },
  {
   "edge_id": "E169",
@@ -626,7 +739,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "SANAD: Single-label Arabic News Articles Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "sanadsinglelabelarabicnewsarticlesdataset",
+  "pending": false
  },
  {
   "edge_id": "E170",
@@ -639,7 +755,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "Classical Arabic Poetry: Classification based on Era (Orabi, El Rifai & Elnagar, 2020)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "classicalarabicpoetryclassificationbasedoneraorabielrifaielnagar2020",
+  "pending": false
  },
  {
   "edge_id": "E171",
@@ -653,7 +772,10 @@
   "status": "confirmed by two checks",
   "canonical": "101 Billion Arabic Words Dataset",
   "in_catalogue_upstream_ref": 36,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "101billionarabicwordsdataset",
+  "pending": false
  },
  {
   "edge_id": "E172",
@@ -666,7 +788,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "15billionwordsarabiccorpusabuelkhair",
+  "pending": false
  },
  {
   "edge_id": "E173",
@@ -679,7 +804,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "HTL - hotel reviews dataset from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis'",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "largearabicmultidomainresourcesforsentimentanalysiselsaharelbeltagy2015",
+  "pending": false
  },
  {
   "edge_id": "E174",
@@ -692,7 +820,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "RES - restaurant reviews dataset from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis'",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "largearabicmultidomainresourcesforsentimentanalysiselsaharelbeltagy2015",
+  "pending": false
  },
  {
   "edge_id": "E175",
@@ -705,7 +836,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "BRAD 1.0: Books Reviews in Arabic Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "brad10booksreviewsinarabicdataset",
+  "pending": false
  },
  {
   "edge_id": "E176",
@@ -718,7 +852,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "PROD (product reviews subset of Large Arabic Multi-domain Sentiment Resources)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "largearabicmultidomainresourcesforsentimentanalysiselsaharelbeltagy2015",
+  "pending": false
  },
  {
   "edge_id": "E177",
@@ -731,7 +868,11 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "XLEL-WD: Cross-lingual Event Linking to Wikidata (event dictionary)",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 189,
+  "verification": "verified",
+  "resource_key": "xlelwdcrosslingualeventlinkingtowikidataeventdictionary",
+  "pending": false
  },
  {
   "edge_id": "E178",
@@ -744,7 +885,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "Sahih Al-Bukhari dataset (Abdelghany et al. 2020)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "sahihalbukharidatasetabdelghanyetal2020",
+  "pending": false
  },
  {
   "edge_id": "E179",
@@ -757,7 +901,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "Arabic in Business and Management Corpora (ABMC)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicinbusinessandmanagementcorporaabmc",
+  "pending": false
  },
  {
   "edge_id": "E180",
@@ -770,7 +917,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "Arabic Reading Comprehension Dataset (ARCD)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicreadingcomprehensiondatasetarcd",
+  "pending": false
  },
  {
   "edge_id": "E181",
@@ -783,7 +933,10 @@
   "where": "Table 1 (Sec. 3.2.1 Instruction Dataset Construction, 'Human crafted data')",
   "status": "confirmed by two checks",
   "canonical": "MOV movie-reviews dataset (from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis')",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "largearabicmultidomainresourcesforsentimentanalysiselsaharelbeltagy2015",
+  "pending": false
  },
  {
   "edge_id": "E182",
@@ -796,7 +949,10 @@
   "where": "Table 1 (Sec. 3.2.1), footnote 3",
   "status": "confirmed by two checks",
   "canonical": "Arabic_Text_Summarization",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabictextsummarization",
+  "pending": false
  },
  {
   "edge_id": "E017",
@@ -809,7 +965,11 @@
   "where": "Sec. 4.1.5 Patient-doctor Q&A",
   "status": "confirmed by two checks",
   "canonical": "AraMed: Arabic Medical Question Answering corpus",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 165,
+  "verification": "verified",
+  "resource_key": "aramedarabicmedicalquestionansweringcorpus",
+  "pending": false
  },
  {
   "edge_id": "E068",
@@ -822,7 +982,11 @@
   "where": "Sec. 2 Annotation Methodology; overview cited in Sec. 1 as Zaghouani et al., 2024",
   "status": "confirmed by two checks",
   "canonical": "FIGNEWS 2024 Shared Task corpus (News Media Narratives / Israel War on Gaza)",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 193,
+  "verification": "verified",
+  "resource_key": "fignews2024sharedtaskcorpusnewsmedianarrativesisraelwarongaza",
+  "pending": false
  },
  {
   "edge_id": "E210",
@@ -835,7 +999,10 @@
   "where": "Section 4.1 (also 6.2)",
   "status": "confirmed by two checks",
   "canonical": "WikiNews Arabic diacritization test set (Darwish et al., 2017)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wikinewsarabicdiacritizationtestsetdarwishetal2017",
+  "pending": false
  },
  {
   "edge_id": "E211",
@@ -848,7 +1015,10 @@
   "where": "Section 4.1",
   "status": "confirmed by two checks",
   "canonical": "Arabic Poem Comprehensive Dataset (APCD)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicpoemcomprehensivedatasetapcd",
+  "pending": false
  },
  {
   "edge_id": "E212",
@@ -861,7 +1031,10 @@
   "where": "Section 4.1",
   "status": "confirmed by two checks",
   "canonical": "The United Nations Parallel Corpus v1.0 (Ziemski, Junczys-Dowmunt, Pouliquen)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "theunitednationsparallelcorpusv10ziemskijunczysdowmuntpouliquen",
+  "pending": false
  },
  {
   "edge_id": "E213",
@@ -874,7 +1047,10 @@
   "where": "Section 4.1",
   "status": "confirmed by two checks",
   "canonical": "Arabic Gigaword Fifth Edition (LDC2011T11)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicgigawordfiftheditionldc2011t11",
+  "pending": false
  },
  {
   "edge_id": "E214",
@@ -887,7 +1063,11 @@
   "where": "Section 4.1",
   "status": "confirmed by two checks",
   "canonical": "Alhafni et al. (2023) Arabic GEC system outputs (incl. ChatGPT), EMNLP 2023",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 170,
+  "verification": "verified",
+  "resource_key": "alhafnietal2023arabicgecsystemoutputsinclchatgptemnlp2023",
+  "pending": false
  },
  {
   "edge_id": "E018",
@@ -900,7 +1080,11 @@
   "where": "Appendix C.1.1 Education (Koto et al., 2024)",
   "status": "confirmed by two checks",
   "canonical": "ArabicMMLU",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 160,
+  "verification": "verified",
+  "resource_key": "arabicmmlu",
+  "pending": false
  },
  {
   "edge_id": "E019",
@@ -914,7 +1098,10 @@
   "status": "confirmed by two checks",
   "canonical": "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus",
   "in_catalogue_upstream_ref": 87,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "zaebuczayedarabicenglishbilingualwritercorpus",
+  "pending": false
  },
  {
   "edge_id": "E020",
@@ -927,7 +1114,10 @@
   "where": "Appendix C.1.1 (Alfaifi, 2015)",
   "status": "confirmed by two checks",
   "canonical": "Arabic Learner Corpus (ALC)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabiclearnercorpusalc",
+  "pending": false
  },
  {
   "edge_id": "E021",
@@ -940,7 +1130,10 @@
   "where": "Appendix C.1.1; citations '(Eck and Hori, 2005; Takezawa et al., 2007; Bouamor et al., 2018)'; Bouamor et al. 2018 = 'The MADAR Arabic dialect corpus and lexicon'",
   "status": "confirmed by two checks",
   "canonical": "Basic Travel Expression Corpus (BTEC)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "basictravelexpressioncorpusbtec",
+  "pending": false
  },
  {
   "edge_id": "E022",
@@ -953,7 +1146,11 @@
   "where": "Appendix C.1.3 Media (Naous et al., 2024)",
   "status": "confirmed by two checks",
   "canonical": "ReadMe++",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 187,
+  "verification": "verified",
+  "resource_key": "readme",
+  "pending": false
  },
  {
   "edge_id": "E023",
@@ -966,7 +1163,10 @@
   "where": "Appendix C.1.3 Media (Subtitles)",
   "status": "confirmed by two checks",
   "canonical": "OpenSubtitles2016 (OPUS)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "opensubtitles2016opus",
+  "pending": false
  },
  {
   "edge_id": "E024",
@@ -979,7 +1179,11 @@
   "where": "Appendix C.1.4 References (Constitutions; El-Haj and Ezzini, 2024; collected from the MCWC dataset)",
   "status": "confirmed by two checks",
   "canonical": "The Multilingual Corpus of World's Constitutions (MCWC)",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 188,
+  "verification": "verified",
+  "resource_key": "themultilingualcorpusofworldsconstitutionsmcwc",
+  "pending": false
  },
  {
   "edge_id": "E120",
@@ -992,7 +1196,13 @@
   "where": "Sec. 3.1; Sec. 3.2: 'we obtain automatic translations of all 1,700 MUC-4 documents'",
   "status": "confirmed by two checks",
   "canonical": "MUC-4 (Fourth Message Understanding Conference) corpus",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "muc4fourthmessageunderstandingconferencecorpus",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "MultiMUC Sec. 1: 'MUC-4 is English-only'; Sec. 3.2: 'Given the preprocessed English text, we obtain automatic translations'.",
+  "pending": false
  },
  {
   "edge_id": "E216",
@@ -1006,7 +1216,10 @@
   "status": "confirmed by two checks",
   "canonical": "Aya Dataset",
   "in_catalogue_upstream_ref": 139,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "ayadataset",
+  "pending": false
  },
  {
   "edge_id": "E217",
@@ -1019,7 +1232,11 @@
   "where": "Section 3.1",
   "status": "confirmed by two checks",
   "canonical": "CIDAR: Culturally Relevant Instruction Dataset for Arabic",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 161,
+  "verification": "verified",
+  "resource_key": "cidarculturallyrelevantinstructiondatasetforarabic",
+  "pending": false
  },
  {
   "edge_id": "E218",
@@ -1032,7 +1249,13 @@
   "where": "Section 3.1",
   "status": "confirmed by two checks",
   "canonical": "CultureBank",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "culturebank",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'Since these datasets are exclusively in English, we manually translate them'.",
+  "pending": false
  },
  {
   "edge_id": "E219",
@@ -1045,7 +1268,13 @@
   "where": "Section 3.1",
   "status": "confirmed by two checks",
   "canonical": "CulturalBench",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "culturalbench",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Same sentence of CARE Sec. 3.1 as E218 ('exclusively in English') covers the datasets listed there, CulturalBench among them (stored quote of E218).",
+  "pending": false
  },
  {
   "edge_id": "E028",
@@ -1058,7 +1287,13 @@
   "where": "Sec. 3",
   "status": "confirmed by two checks",
   "canonical": "RewardBench",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "rewardbench",
+  "source_language": "English",
+  "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
+  "source_language_evidence": "The M-RewardBench passage (Sec. 3) says only 'translating RewardBench (Lambert et al., 2024) into 23 languages'; RewardBench is an English benchmark by its own description. The word English is not in the passage read.",
+  "pending": false
  },
  {
   "edge_id": "E089",
@@ -1071,7 +1306,10 @@
   "where": "Sec. 3, footnote 4 (corpus.quran.com); Table 1",
   "status": "confirmed by two checks",
   "canonical": "The Quranic Arabic Corpus",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thequranicarabiccorpus",
+  "pending": false
  },
  {
   "edge_id": "E090",
@@ -1084,7 +1322,10 @@
   "where": "Sec. 3, footnote 5 (github.com/ShathaTm/LK-Hadith-Corpus); Table 1",
   "status": "confirmed by two checks",
   "canonical": "LK Hadith Corpus (Leeds University and King Saud University Hadith Corpus)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "lkhadithcorpusleedsuniversityandkingsauduniversityhadithcorpus",
+  "pending": false
  },
  {
   "edge_id": "E091",
@@ -1097,7 +1338,10 @@
   "where": "Sec. 3; Table 1",
   "status": "confirmed by two checks",
   "canonical": "Arabic Learner Corpus (ALC)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabiclearnercorpusalc",
+  "pending": false
  },
  {
   "edge_id": "E092",
@@ -1110,7 +1354,10 @@
   "where": "Sec. 3; Table 1",
   "status": "confirmed by two checks",
   "canonical": "Basic Travel Expression Corpus (BTEC)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "basictravelexpressioncorpusbtec",
+  "pending": false
  },
  {
   "edge_id": "E093",
@@ -1123,7 +1370,10 @@
   "where": "Sec. 3; Table 1",
   "status": "confirmed by two checks",
   "canonical": "QALB: Qatar Arabic Language Bank (error-correction corpus and shared tasks)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "qalbqatararabiclanguagebankerrorcorrectioncorpusandsharedtasks",
+  "pending": false
  },
  {
   "edge_id": "E094",
@@ -1137,7 +1387,10 @@
   "status": "confirmed by two checks",
   "canonical": "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus",
   "in_catalogue_upstream_ref": 87,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "zaebuczayedarabicenglishbilingualwritercorpus",
+  "pending": false
  },
  {
   "edge_id": "E095",
@@ -1150,7 +1403,10 @@
   "where": "Sec. 3; Table 1",
   "status": "confirmed by two checks",
   "canonical": "Farasa WikiNews segmentation test set",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "farasawikinewssegmentationtestset",
+  "pending": false
  },
  {
   "edge_id": "E122",
@@ -1163,7 +1419,10 @@
   "where": "Abstract (LRE 2024)",
   "status": "confirmed by two checks",
   "canonical": "Prague Arabic Dependency Treebank (PADT)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "praguearabicdependencytreebankpadt",
+  "pending": false
  },
  {
   "edge_id": "E184",
@@ -1176,7 +1435,10 @@
   "where": "Sec. 4.1 Datasets",
   "status": "confirmed by two checks",
   "canonical": "Prague Arabic Dependency Treebank (PADT)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "praguearabicdependencytreebankpadt",
+  "pending": false
  },
  {
   "edge_id": "E185",
@@ -1189,7 +1451,10 @@
   "where": "Sec. 4.1 Datasets",
   "status": "confirmed by two checks",
   "canonical": "Buckwalter Arabic Morphological Analyzer Version 2.0 (LDC2004L02)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "buckwalterarabicmorphologicalanalyzerversion20ldc2004l02",
+  "pending": false
  },
  {
   "edge_id": "E222",
@@ -1198,11 +1463,17 @@
   "upstream": "OpenOrca",
   "version": "first 405K subset",
   "mode": "T",
-  "quote": "we translate the first 405K instruction–response pairs from Open-Orca/OpenOrca",
+  "quote": "we translate the first 405K instruction-response pairs from Open-Orca/OpenOrca",
   "where": "Sections 2.2, 2.4, 2.5",
   "status": "confirmed by two checks",
   "canonical": "OpenOrca (open reproduction of Microsoft's Orca FLAN/GPT-4 augmented dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "openorcaopenreproductionofmicrosoftsorcaflangpt4augmenteddataset",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "HALA Sec. 2.2: prompt 'Translate from English to Arabic' for Open-Orca; Sec. 2.5: 'we convert multiple high-quality English instruction datasets into Arabic'.",
+  "pending": false
  },
  {
   "edge_id": "E223",
@@ -1215,7 +1486,13 @@
   "where": "Section 2.5",
   "status": "confirmed by two checks",
   "canonical": "Hermes-3 Dataset (Nous Research)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "hermes3datasetnousresearch",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "HALA Sec. 2.5, collective statement: 'we convert multiple high-quality English instruction datasets into Arabic'; not restated for this dataset.",
+  "pending": false
  },
  {
   "edge_id": "E224",
@@ -1228,7 +1505,13 @@
   "where": "Section 2.5",
   "status": "confirmed by two checks",
   "canonical": "SCP-116K",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "scp116k",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "HALA Sec. 2.5, collective statement on English instruction datasets; not restated for this dataset.",
+  "pending": false
  },
  {
   "edge_id": "E225",
@@ -1241,20 +1524,32 @@
   "where": "Section 2.5",
   "status": "confirmed by two checks",
   "canonical": "ReAlign-Alpaca (Alpaca responses reformatted by the ReAlign method)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "realignalpacaalpacaresponsesreformattedbytherealignmethod",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "HALA Sec. 2.5, collective statement on English instruction datasets; not restated for this dataset.",
+  "pending": false
  },
  {
   "edge_id": "E226",
   "ref": 91,
   "dataset": "HALA",
   "upstream": "synthetic-instruct-gptj-pairwise",
-  "version": "not stated in text",
+  "version": "not stated in text (reference list revision per the first check, not re-verified)",
   "mode": "T",
   "quote": "Dahoas/synthetic-instruct-gptj-pairwise (Havrilla, 2023): synthetic paired preferencestyle instructions.",
   "where": "Section 2.5",
   "status": "confirmed by two checks",
   "canonical": "Dahoas/synthetic-instruct-gptj-pairwise (synthetic pairwise preference dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "dahoassyntheticinstructgptjpairwisesyntheticpairwisepreferencedataset",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "HALA Sec. 2.5, collective statement on English instruction datasets; not restated for this dataset.",
+  "pending": false
  },
  {
   "edge_id": "E227",
@@ -1267,7 +1562,13 @@
   "where": "Section 2.5",
   "status": "confirmed by two checks",
   "canonical": "LaMini-instruction",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "laminiinstruction",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "HALA Sec. 2.5, collective statement on English instruction datasets; not restated for this dataset.",
+  "pending": false
  },
  {
   "edge_id": "E228",
@@ -1280,7 +1581,13 @@
   "where": "Section 2.5",
   "status": "confirmed by two checks",
   "canonical": "Tulu 3 SFT Mixture",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "tulu3sftmixture",
+  "source_language": "multilingual including English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'we keep only English subsets and translate them'. The Tulu 3 mixture has non-English subsets, so the resource is multilingual; the translated side is English.",
+  "pending": false
  },
  {
   "edge_id": "E032",
@@ -1293,7 +1600,13 @@
   "where": "Sec. 3.1; Table 1 (67 unique req., 2,211 pairs, 20 conflict)",
   "status": "confirmed by two checks",
   "canonical": "PURE: A Dataset of Public Requirements Documents",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "pureadatasetofpublicrequirementsdocuments",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote of E034, same Sec. 3.1 of AraREQ: 'adapting and extending four well-established English resources' (PURE, WorldVista, OPENCOSS, UAV).",
+  "pending": false
  },
  {
   "edge_id": "E033",
@@ -1306,7 +1619,13 @@
   "where": "Sec. 3.1; Table 1 (148 unique req., 10,878 pairs, 35 conflict)",
   "status": "confirmed by two checks",
   "canonical": "WorldVistA EHR requirements document (commonly used via the PURE dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "worldvistaehrrequirementsdocumentcommonlyusedviathepuredataset",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "As E032 (stored quote of E034: 'four well-established English resources').",
+  "pending": false
  },
  {
   "edge_id": "E034",
@@ -1319,7 +1638,13 @@
   "where": "Sec. 1 (list names PURE, WorldVista, OpenCoss, UAV); Sec. 3.1 OPENCOSS description; Table 1 (117 unique req., 6,786 pairs, 10 conflict)",
   "status": "confirmed by two checks",
   "canonical": "OPENCOSS requirements set",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "opencossrequirementsset",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'adapting and extending four well-established English resources'.",
+  "pending": false
  },
  {
   "edge_id": "E035",
@@ -1332,7 +1657,13 @@
   "where": "Sec. 3.1; Table 1 (116 unique req., 6,670 pairs, 18 conflict)",
   "status": "confirmed by two checks",
   "canonical": "Dronology requirements dataset (University of Notre Dame)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "dronologyrequirementsdatasetuniversityofnotredame",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "As E032 (stored quote of E034: 'four well-established English resources').",
+  "pending": false
  },
  {
   "edge_id": "E069",
@@ -1345,7 +1676,11 @@
   "where": "Sec. 4.1 Rumors Collection; Sec. 4.2",
   "status": "confirmed by two checks",
   "canonical": "AuFIN: Authority FINding in Arabic Twitter test collection",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 197,
+  "verification": "verified",
+  "resource_key": "aufinauthorityfindinginarabictwittertestcollection",
+  "pending": false
  },
  {
   "edge_id": "E070",
@@ -1358,7 +1693,12 @@
   "where": "Sec. 4.1 Rumors Collection",
   "status": "confirmed by two checks",
   "canonical": "AuSTR: Authority Stance towards Rumors (Arabic tweets)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "austrauthoritystancetowardsrumorsarabictweets",
+  "cited_release": "AuSTR, cited as Haouari and Elsayed (2024), the journal extension in Social Network Analysis and Mining (811 pairs, 292 rumours per the catalogue record)",
+  "release_match": "later, extended release cited",
+  "pending": false
  },
  {
   "edge_id": "E123",
@@ -1371,7 +1711,13 @@
   "where": "Sec. 3.2; App. B.1 (429 samples after removing English-specific instructions)",
   "status": "confirmed by two checks",
   "canonical": "IFEval (Instruction-Following Evaluation for Large Language Models)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "ifevalinstructionfollowingevaluationforlargelanguagemodels",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'we translate IFEval (Zhou et al., 2023) from English to other languages'.",
+  "pending": false
  },
  {
   "edge_id": "E124",
@@ -1384,7 +1730,11 @@
   "where": "Sec. 3.2; App. B.2; Table 13 Model-based row",
   "status": "confirmed by two checks",
   "canonical": "m-ArenaHard (multilingual Arena-Hard-Auto)",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 195,
+  "verification": "verified",
+  "resource_key": "marenahardmultilingualarenahardauto",
+  "pending": false
  },
  {
   "edge_id": "E126",
@@ -1397,7 +1747,13 @@
   "where": "Sec. 3.2; App. B.3",
   "status": "confirmed by two checks",
   "canonical": "HumanEval+ (EvalPlus: 'Is Your Code Generated by ChatGPT Really Correct?')",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "humanevalevalplusisyourcodegeneratedbychatgptreallycorrect",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "BenchMAX Sec. 3.2: the sentence naming Humaneval+ continues 'from English to other languages'.",
+  "pending": false
  },
  {
   "edge_id": "E127",
@@ -1410,7 +1766,13 @@
   "where": "App. A, footnote 6; Sec. 3.2 cites 'LiveCodeBench_v4 (Jain et al., 2024)'",
   "status": "confirmed by two checks",
   "canonical": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "livecodebenchholisticandcontaminationfreeevaluationoflargelanguagemodelsforcode",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'as the original English dataset'.",
+  "pending": false
  },
  {
   "edge_id": "E128",
@@ -1423,7 +1785,13 @@
   "where": "App. B.5; Table 13 Math row (ar among newly annotated: ar, cs, hu, ko, vi, sr)",
   "status": "confirmed by two checks",
   "canonical": "MGSM: Multilingual Grade School Math",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mgsmmultilingualgradeschoolmath",
+  "source_language": "multilingual including English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'we only translate the English version into the remaining six languages'. MGSM is itself multilingual; the translated side is English.",
+  "pending": false
  },
  {
   "edge_id": "E129",
@@ -1436,7 +1804,13 @@
   "where": "App. B.6",
   "status": "confirmed by two checks",
   "canonical": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "gpqaagraduatelevelgoogleproofqabenchmark",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "BenchMAX Table 2 caption: the tasks grouped as others 'are translated from English datasets'; abstract: 'after machine-translating from English into 16 languages'. No sentence names English for GPQA alone.",
+  "pending": false
  },
  {
   "edge_id": "E130",
@@ -1449,7 +1823,13 @@
   "where": "Sec. 3.2; App. B.7",
   "status": "confirmed by two checks",
   "canonical": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "rulerwhatstherealcontextsizeofyourlongcontextlanguagemodels",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "BenchMAX App. B.7: 'The English version contains about 128k tokens'; Sec. 3.2 says haystacks, needles and QA pairs are translated.",
+  "pending": false
  },
  {
   "edge_id": "E131",
@@ -1462,7 +1842,10 @@
   "where": "App. B.7; Table 13 'QA: haystack' row (Existing: ar, en, es, fr, ru, zh; Newly annotated: None)",
   "status": "confirmed by two checks",
   "canonical": "The United Nations Parallel Corpus v1.0 (Ziemski, Junczys-Dowmunt, Pouliquen)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "theunitednationsparallelcorpusv10ziemskijunczysdowmuntpouliquen",
+  "pending": false
  },
  {
   "edge_id": "E132",
@@ -1475,7 +1858,11 @@
   "where": "App. B.7; Table 13 'QA: QA pairs' row (Existing: ar, de, en, es, ru, th, vi, zh; Newly annotated: None)",
   "status": "confirmed by two checks",
   "canonical": "XQuAD: Cross-lingual Question Answering Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 180,
+  "verification": "verified",
+  "resource_key": "xquadcrosslingualquestionansweringdataset",
+  "pending": false
  },
  {
   "edge_id": "E133",
@@ -1488,7 +1875,13 @@
   "where": "Sec. 3.2; Table 2 note ('we only adopt the standardized_queries subset which contains 318 samples')",
   "status": "confirmed by two checks",
   "canonical": "Nexusflow NexusRaven API/function-calling evaluation",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "nexusflownexusravenapifunctioncallingevaluation",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "BenchMAX App. B.8: 'We only translate the user queries from English into other languages.'",
+  "pending": false
  },
  {
   "edge_id": "E134",
@@ -1501,7 +1894,12 @@
   "where": "App. A (Translation Capability); Table 2 'Flores+TED+WMT24 [1012, 4049]'",
   "status": "confirmed by two checks",
   "canonical": "FLORES-200 (NLLB)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "flores200nllb",
+  "cited_release": "Flores-200, cited as Costa-jussa et al. (2022)",
+  "release_match": "different release",
+  "pending": false
  },
  {
   "edge_id": "E135",
@@ -1514,7 +1912,10 @@
   "where": "App. A (Translation Capability)",
   "status": "confirmed by two checks",
   "canonical": "WIT3: Web Inventory of Transcribed and Translated Talks (TED talks corpus, IWSLT)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wit3webinventoryoftranscribedandtranslatedtalkstedtalkscorpusiwslt",
+  "pending": false
  },
  {
   "edge_id": "E186",
@@ -1527,7 +1928,10 @@
   "where": "Sec. 3.1; Table 2 (Social Media (Dialect), 65,342 tokens)",
   "status": "confirmed by two checks",
   "canonical": "Curras: Palestinian Arabic annotated corpus (Birzeit SinaLab)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "curraspalestinianarabicannotatedcorpusbirzeitsinalab",
+  "pending": false
  },
  {
   "edge_id": "E187",
@@ -1540,7 +1944,10 @@
   "where": "Sec. 3.1; Table 2",
   "status": "confirmed by two checks",
   "canonical": "Baladi (Lebanese Arabic corpus, released with Curras in the Levantine Corpus)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "baladilebanesearabiccorpusreleasedwithcurrasinthelevantinecorpus",
+  "pending": false
  },
  {
   "edge_id": "E230",
@@ -1554,7 +1961,10 @@
   "status": "confirmed by two checks",
   "canonical": "Wojood: Nested Arabic Named Entity Corpus",
   "in_catalogue_upstream_ref": 96,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wojoodnestedarabicnamedentitycorpus",
+  "pending": false
  },
  {
   "edge_id": "E096",
@@ -1568,7 +1978,12 @@
   "status": "confirmed by two checks",
   "canonical": "ANT Corpus: An Arabic News Text Collection for Textual Classification",
   "in_catalogue_upstream_ref": 65,
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "antcorpusanarabicnewstextcollectionfortextualclassification",
+  "cited_release": "ANT corpus, cited as Chouigui et al. (2017), the AICCSA 2017 paper; release named in the appendix: v2.1",
+  "release_match": "same release, earlier paper cited",
+  "pending": false
  },
  {
   "edge_id": "E137",
@@ -1581,7 +1996,10 @@
   "where": "Abstract; Sec. 1: 'The original Tiny QA Benchmark (TQB) (Koc, 2025d) was created to address this gap by providing a minimal English QA set'",
   "status": "confirmed by two checks",
   "canonical": "Tiny QA Benchmark (original 52-item English core)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "tinyqabenchmarkoriginal52itemenglishcore",
+  "pending": false
  },
  {
   "edge_id": "E189",
@@ -1594,7 +2012,10 @@
   "where": "Sec. 3.2 Source Expansion; Sec. 3.4; Table 4; App. A.2",
   "status": "confirmed by two checks",
   "canonical": "GDELT: Global Database of Events, Language, and Tone (Event Database)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "gdeltglobaldatabaseofeventslanguageandtoneeventdatabase",
+  "pending": false
  },
  {
   "edge_id": "E037",
@@ -1607,7 +2028,12 @@
   "where": "Sec. 3 Processing OSCAR; Sec. 1.1 '38% consists of text extracted from a pre-processed web crawl, OSCAR'",
   "status": "confirmed by two checks",
   "canonical": "OSCAR (Open Super-large Crawled Aggregated coRpus)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "oscaropensuperlargecrawledaggregatedcorpus",
+  "cited_release": "OSCAR version 21.09",
+  "release_match": "different release",
+  "pending": false
  },
  {
   "edge_id": "E038",
@@ -1620,7 +2046,10 @@
   "where": "Sec. 2.1",
   "status": "confirmed by two checks",
   "canonical": "S2ORC: The Semantic Scholar Open Research Corpus",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "s2orcthesemanticscholaropenresearchcorpus",
+  "pending": false
  },
  {
   "edge_id": "E039",
@@ -1633,7 +2062,10 @@
   "where": "Sec. 2.1",
   "status": "confirmed by two checks",
   "canonical": "OpenITI Corpus (Open Islamicate Texts Initiative machine-readable corpus)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "openiticorpusopenislamicatetextsinitiativemachinereadablecorpus",
+  "pending": false
  },
  {
   "edge_id": "E040",
@@ -1646,7 +2078,10 @@
   "where": "Sec. 4.3 Tokenizer analysis",
   "status": "confirmed by two checks",
   "canonical": "AraBench: Benchmarking Dialectal Arabic-English Machine Translation",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabenchbenchmarkingdialectalarabicenglishmachinetranslation",
+  "pending": false
  },
  {
   "edge_id": "E041",
@@ -1659,7 +2094,10 @@
   "where": "Sec. 4.3 Tokenizer analysis",
   "status": "confirmed by two checks",
   "canonical": "Habibi - a multi Dialect multi National Arabic Song Lyrics Corpus",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "habibiamultidialectmultinationalarabicsonglyricscorpus",
+  "pending": false
  },
  {
   "edge_id": "E071",
@@ -1672,7 +2110,11 @@
   "where": "Sec. 3.1 Dataset Description; Sec. 3.2",
   "status": "confirmed by two checks",
   "canonical": "BorderLines",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 194,
+  "verification": "verified",
+  "resource_key": "borderlines",
+  "pending": false
  },
  {
   "edge_id": "E138",
@@ -1685,7 +2127,10 @@
   "where": "Sec. 3.1.1 ATB Synthetic Data",
   "status": "confirmed by two checks",
   "canonical": "Penn Arabic Treebank (ATB), LDC",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "pennarabictreebankatbldc",
+  "pending": false
  },
  {
   "edge_id": "E139",
@@ -1698,8 +2143,15 @@
   "where": "Sec. 3.1.2",
   "status": "confirmed by two checks",
   "canonical": "PARSEME corpus AR (Arabic verbal multiword expressions)",
-  "in_catalogue_upstream_ref": 89,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "parsemecorpusararabicverbalmultiwordexpressions",
+  "cited_release": "PARSEME dataset, cited as (Hadj) Mohamed et al. (2022), LREC 2022: 1,062 PADT sentences, over 1,250 VMWEs (abstract of that paper)",
+  "release_match": "earlier release of the same resource line cited",
+  "flag": "[2026-11-24, D26 item 7] containment of the cited earlier release not established; therefore external (O06) | Before: containment of the cited earlier release not established",
+  "related_catalogue_record": 89,
+  "related_note": "[2026-11-24, D26 item 7] Gazelle cites the LREC 2022 PARSEME release (Mohamed et al., 2022); record 89 is PARSEME 1.3, whose Arabic corpus is described as new; link external, record 89 related (O06).",
+  "pending": false
  },
  {
   "edge_id": "E233",
@@ -1712,7 +2164,11 @@
   "where": "Section 3",
   "status": "confirmed by two checks",
   "canonical": "SREDFM (silver REDFM relation-extraction dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 186,
+  "verification": "verified",
+  "resource_key": "redfmafilteredandmultilingualrelationextractiondataset",
+  "pending": false
  },
  {
   "edge_id": "E234",
@@ -1725,7 +2181,11 @@
   "where": "Section 3",
   "status": "confirmed by two checks",
   "canonical": "RED-FM: a Filtered and Multilingual Relation Extraction Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 186,
+  "verification": "verified",
+  "resource_key": "redfmafilteredandmultilingualrelationextractiondataset",
+  "pending": false
  },
  {
   "edge_id": "E140",
@@ -1738,7 +2198,13 @@
   "where": "Sec. 3.2 ('We make use of the Googletrans API to perform the translations from English to Arabic.')",
   "status": "confirmed by two checks",
   "canonical": "EmpatheticDialogues (Towards Empathetic Open-domain Conversation Models, Rashkin et al. 2019)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "empatheticdialoguestowardsempatheticopendomainconversationmodelsrashkinetal2019",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "Record 116 paper Sec. 3.2, on EmpatheticDialogues: 'the only available dataset in English for building empathetic chatbots'.",
+  "pending": false
  },
  {
   "edge_id": "E190",
@@ -1751,7 +2217,10 @@
   "where": "Sec. 3.1 Step 3 (Providing substitutes); Step 2",
   "status": "confirmed by two checks",
   "canonical": "The Arabic Ontology (Jarrar, Applied Ontology 2021)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thearabicontologyjarrarappliedontology2021",
+  "pending": false
  },
  {
   "edge_id": "E191",
@@ -1764,7 +2233,10 @@
   "where": "Sec. 3 (construction); Sec. 3.1 Step 3; Sec. 3.2",
   "status": "confirmed by two checks",
   "canonical": "Qabas: An Open-Source Arabic Lexicographic Database",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "qabasanopensourcearabiclexicographicdatabase",
+  "pending": false
  },
  {
   "edge_id": "E235",
@@ -1777,7 +2249,11 @@
   "where": "Section 1; Section 2 ('We utilize the latest version of mC4 (version 3.1.0)')",
   "status": "confirmed by two checks",
   "canonical": "mC4 (multilingual C4)",
-  "version_stated": true
+  "version_stated": true,
+  "in_catalogue_upstream_ref": 182,
+  "verification": "verified",
+  "resource_key": "mc4multilingualc4",
+  "pending": false
  },
  {
   "edge_id": "E236",
@@ -1790,7 +2266,13 @@
   "where": "Section 1",
   "status": "confirmed by two checks",
   "canonical": "OSCAR (Open Super-large Crawled Aggregated coRpus)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "oscaropensuperlargecrawledaggregatedcorpus",
+  "in_catalogue_upstream_ref": 191,
+  "cited_release": "OSCAR, four distributions named: 20.19, 21.09, 22.01, 23.01",
+  "release_match": "record's release named among others",
+  "pending": false
  },
  {
   "edge_id": "E098",
@@ -1803,7 +2285,11 @@
   "where": "Sec. 3.1 Dataset Creation",
   "status": "confirmed by two checks",
   "canonical": "HPLT v2: An Expanded Massive Multilingual Dataset for High-Performance Language Technologies",
-  "version_stated": true
+  "version_stated": true,
+  "in_catalogue_upstream_ref": 192,
+  "verification": "verified",
+  "resource_key": "hpltv2anexpandedmassivemultilingualdatasetforhighperformancelanguagetechnologies",
+  "pending": false
  },
  {
   "edge_id": "E141",
@@ -1816,7 +2302,12 @@
   "where": "Data-source table row 002 (CSDN copy; page text concatenates cells)",
   "status": "confirmed by two checks",
   "canonical": "ArabicWeb16: A New Crawl for Today's Arabic Web",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "pending",
+  "resource_key": "arabicweb16anewcrawlfortodaysarabicweb",
+  "evidence_level": "secondary copy of the dataset page",
+  "caveat": "[2026-11-24, D26 item 7] pending (O05): the only support is a secondary copy (CSDN) of the BAAI dataset page; the card and the Science Data Bank mirror name no source (R5). 'status' refers to the extraction, not to verification.",
+  "pending": true
  },
  {
   "edge_id": "E142",
@@ -1829,7 +2320,14 @@
   "where": "Data-source table row 003 (CSDN copy, raw concatenated text)",
   "status": "confirmed by two checks",
   "canonical": "OSCAR (Open Super-large Crawled Aggregated coRpus)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "pending",
+  "resource_key": "oscaropensuperlargecrawledaggregatedcorpus",
+  "cited_release": "OSCAR, no version",
+  "release_match": "release not stated",
+  "evidence_level": "secondary copy of the dataset page",
+  "caveat": "[2026-11-24, D26 item 7] pending (O05): the only support is a secondary copy (CSDN) of the BAAI dataset page; the card and the Science Data Bank mirror name no source (R5). 'status' refers to the extraction, not to verification.",
+  "pending": true
  },
  {
   "edge_id": "E143",
@@ -1843,7 +2341,12 @@
   "status": "confirmed by two checks",
   "canonical": "CC-100 (CC-Net processed CommonCrawl corpus)",
   "version_stated": false,
-  "in_catalogue_upstream_ref": 67
+  "in_catalogue_upstream_ref": 67,
+  "verification": "pending",
+  "resource_key": "cc100ccnetprocessedcommoncrawlcorpus",
+  "evidence_level": "secondary copy of the dataset page",
+  "caveat": "[2026-11-24, D26 item 7] pending (O05): the only support is a secondary copy (CSDN) of the BAAI dataset page; the card and the Science Data Bank mirror name no source (R5). 'status' refers to the extraction, not to verification.",
+  "pending": true
  },
  {
   "edge_id": "E144",
@@ -1856,7 +2359,12 @@
   "where": "Data-source table row 006 (CSDN copy)",
   "status": "confirmed by two checks",
   "canonical": "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "pending",
+  "resource_key": "15billionwordsarabiccorpusabuelkhair",
+  "evidence_level": "secondary copy of the dataset page",
+  "caveat": "[2026-11-24, D26 item 7] pending (O05): the only support is a secondary copy (CSDN) of the BAAI dataset page; the card and the Science Data Bank mirror name no source (R5). 'status' refers to the extraction, not to verification.",
+  "pending": true
  },
  {
   "edge_id": "E192",
@@ -1869,7 +2377,11 @@
   "where": "Sec. 1 Introduction; Sec. 3.1",
   "status": "confirmed by two checks",
   "canonical": "MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 184,
+  "verification": "verified",
+  "resource_key": "miraclamultilingualretrievaldatasetcovering18diverselanguages",
+  "pending": false
  },
  {
   "edge_id": "E044",
@@ -1882,7 +2394,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "PubMedQA",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "pubmedqa",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "BiMed1.3M Sec. 3.1.3: 'We translated 444,995 English samples into Arabic'; collective statement, not restated per source.",
+  "pending": false
  },
  {
   "edge_id": "E045",
@@ -1895,7 +2413,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "MedMCQA",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "medmcqa",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E046",
@@ -1908,7 +2432,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "MedQA: 'What Disease does this Patient Have?' (medical-exam QA, incl. USMLE)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "medqawhatdiseasedoesthispatienthavemedicalexamqainclusmle",
+  "source_language": "multilingual including English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044; MedQA itself has English and Chinese parts, and Appendix D says 'Our analysis concentrates on the English portion (USMLE)' (said of the evaluation use). Translated side: English.",
+  "pending": false
  },
  {
   "edge_id": "E047",
@@ -1921,7 +2451,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "HealthCareMagic-100k (patient-doctor dialogues used in ChatDoctor)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "healthcaremagic100kpatientdoctordialoguesusedinchatdoctor",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E048",
@@ -1934,7 +2470,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "iCliniq-10k (patient-doctor dialogues used in ChatDoctor)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "icliniq10kpatientdoctordialoguesusedinchatdoctor",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E049",
@@ -1947,7 +2489,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "Medical Meadow (MedAlpaca training data collection)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "medicalmeadowmedalpacatrainingdatacollection",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E050",
@@ -1960,7 +2508,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "PMC-LLaMA instruction data (MedC-I / pmc_llama_instructions)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "pmcllamainstructiondatamedcipmcllamainstructions",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E051",
@@ -1973,7 +2527,13 @@
   "where": "Sec. 3.1.1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "TREC 2017 LiveQA Medical Task dataset (LiveQA-Med)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "trec2017liveqamedicaltaskdatasetliveqamed",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E052",
@@ -1986,7 +2546,13 @@
   "where": "Table 8; Sec. 3.1.1 (named after LiveQA)",
   "status": "confirmed by two checks",
   "canonical": "MedicationQA (MedInfo 2019)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "medicationqamedinfo2019",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E044 (BiMed1.3M Sec. 3.1.3, collective statement).",
+  "pending": false
  },
  {
   "edge_id": "E148",
@@ -1999,7 +2565,10 @@
   "where": "Appendix A.1, Fig. 8 text (also 'The English translation (Dr. Mustafa Khattab) inferred from The Quran Dataset.'; Sec. 3.1.1 and Table 2 cite Khan, 2019)",
   "status": "confirmed by two checks",
   "canonical": "The Quran Dataset (Kaggle, imrankhan197)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thequrandatasetkaggleimrankhan197",
+  "pending": false
  },
  {
   "edge_id": "E237",
@@ -2012,7 +2581,13 @@
   "where": "Dataset construction section; preceded by 'In [5, 6] a GRE closest opposite questions English dataset is introduced.'",
   "status": "confirmed by two checks",
   "canonical": "GRE closest-opposite questions (Mohammad, Dorr & Hirst)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "greclosestoppositequestionsmohammaddorrhirst",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'translated all the questions in this dataset from English to Arabic'.",
+  "pending": false
  },
  {
   "edge_id": "E100",
@@ -2025,7 +2600,10 @@
   "where": "Sec. 4.1, footnote 1 (copticscriptorium.org)",
   "status": "confirmed by two checks",
   "canonical": "Coptic SCRIPTORIUM",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "copticscriptorium",
+  "pending": false
  },
  {
   "edge_id": "E193",
@@ -2038,7 +2616,10 @@
   "where": "Sec. 3.2 Benchmark Creation; Sec. 3.1 Core Datasets",
   "status": "confirmed by two checks",
   "canonical": "FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "fleursfewshotlearningevaluationofuniversalrepresentationsofspeech",
+  "pending": false
  },
  {
   "edge_id": "E194",
@@ -2051,7 +2632,12 @@
   "where": "Sec. 3.1 Core Datasets; footnote 2",
   "status": "confirmed by two checks",
   "canonical": "FLORES-200 (NLLB)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "flores200nllb",
+  "cited_release": "'Flores', cited as NLLB Team et al. (2022), i.e. the FLORES-200 paper",
+  "release_match": "different release",
+  "pending": false
  },
  {
   "edge_id": "E195",
@@ -2064,7 +2650,11 @@
   "where": "Sec. 3.2 (2a SIB-Fleurs)",
   "status": "confirmed by two checks",
   "canonical": "SIB-200",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 176,
+  "verification": "verified",
+  "resource_key": "sib200",
+  "pending": false
  },
  {
   "edge_id": "E196",
@@ -2077,7 +2667,11 @@
   "where": "Sec. 3.2 (2b Belebele-Fleurs)",
   "status": "confirmed by two checks",
   "canonical": "The Belebele Benchmark",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 175,
+  "verification": "verified",
+  "resource_key": "thebelebelebenchmark",
+  "pending": false
  },
  {
   "edge_id": "E238",
@@ -2090,7 +2684,10 @@
   "where": "Section 3.1",
   "status": "confirmed by two checks",
   "canonical": "DocVQA: A Dataset for VQA on Document Images",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "docvqaadatasetforvqaondocumentimages",
+  "pending": false
  },
  {
   "edge_id": "E239",
@@ -2103,7 +2700,10 @@
   "where": "Section 3.1",
   "status": "confirmed by two checks",
   "canonical": "MMLongBench-Doc",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mmlongbenchdoc",
+  "pending": false
  },
  {
   "edge_id": "E240",
@@ -2116,7 +2716,10 @@
   "where": "Section 3.1",
   "status": "confirmed by two checks",
   "canonical": "SlideVQA",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "slidevqa",
+  "pending": false
  },
  {
   "edge_id": "E072",
@@ -2129,7 +2732,10 @@
   "where": "arXiv Sec. 2.2.2 Re-Annotations (ACL Sec. 2.1); Table 2 (ACL Table 1) 'xP3 datasets: 2859'",
   "status": "confirmed by two checks",
   "canonical": "xP3 (Crosslingual Public Pool of Prompts)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "xp3crosslingualpublicpoolofprompts",
+  "pending": false
  },
  {
   "edge_id": "E073",
@@ -2142,7 +2748,13 @@
   "where": "ACL Sec. 3.2 (arXiv Sec. 4.2); seed role in ACL Sec. 2.1",
   "status": "confirmed by two checks",
   "canonical": "The Flan Collection",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "theflancollection",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "Aya paper, Aya Collection data card (appendix): 'The datasets were translated directly from English for all languages.' The Flan Collection is among the 19 translated sources (Sec. 3.2).",
+  "pending": false
  },
  {
   "edge_id": "E074",
@@ -2155,7 +2767,13 @@
   "where": "ACL Sec. 3.2 (arXiv Sec. 4.2)",
   "status": "confirmed by two checks",
   "canonical": "databricks-dolly-15k",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "databricksdolly15k",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E073 (Aya Collection data card: translated directly from English); Dolly is among the translated sources (Sec. 3.2).",
+  "pending": false
  },
  {
   "edge_id": "E075",
@@ -2168,7 +2786,13 @@
   "where": "arXiv Sec. 4.2 (ACL Sec. 3.2)",
   "status": "confirmed by two checks",
   "canonical": "SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "sodamillionscaledialoguedistillationwithsocialcommonsensecontextualization",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E073 (Aya Collection data card: translated directly from English); SODA is among the translated sources (Sec. 3.2).",
+  "pending": false
  },
  {
   "edge_id": "E076",
@@ -2181,7 +2805,13 @@
   "where": "arXiv Sec. 4.2 (ACL Sec. 3.2)",
   "status": "confirmed by two checks",
   "canonical": "Mintaka: A Complex, Natural, and Multilingual Dataset for End-to-End Question Answering",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mintakaacomplexnaturalandmultilingualdatasetforendtoendquestionanswering",
+  "source_language": "multilingual including English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "As E073: the translated sub-collection (Table E.6, Mintaka-inst (T)) was translated from English. Mintaka itself is multilingual; its own Arabic section appears only in the templated sub-collection (Table E.5 lists arb), which is not this T link.",
+  "pending": false
  },
  {
   "edge_id": "E101",
@@ -2194,7 +2824,13 @@
   "where": "Sec. 3.1 Translation Process; Sec. 3.2",
   "status": "confirmed by two checks",
   "canonical": "MMLU (Measuring Massive Multitask Language Understanding)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mmlumeasuringmassivemultitasklanguageunderstanding",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'We first translated the English MMLU dataset into 41 languages'.",
+  "pending": false
  },
  {
   "edge_id": "E102",
@@ -2207,7 +2843,10 @@
   "where": "Sec. 3.1",
   "status": "confirmed by two checks",
   "canonical": "OpenAI MMMLU (Multilingual MMLU)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "openaimmmlumultilingualmmlu",
+  "pending": false
  },
  {
   "edge_id": "E197",
@@ -2220,7 +2859,13 @@
   "where": "Sec. 2.1 Curating the MCLM benchmark; Table 2 (MT-MATH100, 55 languages incl. Arabic)",
   "status": "confirmed by two checks",
   "canonical": "MATH-500 (500-problem test subset of MATH, from OpenAI 'Let's Verify Step by Step')",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "math500500problemtestsubsetofmathfromopenailetsverifystepbystep",
+  "source_language": "English",
+  "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
+  "source_language_evidence": "MCLM App. A.1 says only 'the 55 languages into which MATH500 and AIME2024 have been translated'; MATH-500 is an English problem set by its own description. The word English was not found in the passage read (first 100,000 characters of the PDF text).",
+  "pending": false
  },
  {
   "edge_id": "E244",
@@ -2233,7 +2878,13 @@
   "where": "Language Hallucination subset section",
   "status": "confirmed by two checks",
   "canonical": "MT-Bench",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mtbench",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'English prompts from MT-Bench (Zheng et al., 2023), BiGGenBench'.",
+  "pending": false
  },
  {
   "edge_id": "E245",
@@ -2246,7 +2897,13 @@
   "where": "Language Hallucination subset section",
   "status": "confirmed by two checks",
   "canonical": "The BiGGen Bench: A Principled Benchmark for Fine-grained Evaluation of Language Models with Language Models",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thebiggenbenchaprincipledbenchmarkforfinegrainedevaluationoflanguagemodelswithlanguagemodels",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote, same sentence as E244 ('English prompts from MT-Bench ... BiGGenBench').",
+  "pending": false
  },
  {
   "edge_id": "E246",
@@ -2259,7 +2916,13 @@
   "where": "Language Hallucination subset section",
   "status": "confirmed by two checks",
   "canonical": "BLEnD: A Benchmark for LLMs on Everyday Knowledge in Diverse Cultures and Languages",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "blendabenchmarkforllmsoneverydayknowledgeindiverseculturesandlanguages",
+  "source_language": "multilingual including English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote, same sentence as E244: the English prompts of BLEnD are used. BLEnD itself is multilingual; the translated side is English.",
+  "pending": false
  },
  {
   "edge_id": "E247",
@@ -2272,7 +2935,13 @@
   "where": "Safety subset section",
   "status": "confirmed by two checks",
   "canonical": "WildGuardTest (split of WildGuardMix)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wildguardtestsplitofwildguardmix",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "MM-Eval Sec. 3.2.5: 'we translate both the adversarial prompts and the original unsafe responses' into the target languages (ar among them, Table 5); the WildGuard test set is English by its own description; the word English is not in the passage.",
+  "pending": false
  },
  {
   "edge_id": "E248",
@@ -2285,7 +2954,11 @@
   "where": "Language Consistency subset section",
   "status": "confirmed by two checks",
   "canonical": "The Belebele Benchmark",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 175,
+  "verification": "verified",
+  "resource_key": "thebelebelebenchmark",
+  "pending": false
  },
  {
   "edge_id": "E053",
@@ -2298,7 +2971,11 @@
   "where": "Sec. 3.1.1 News Article Selection",
   "status": "confirmed by two checks",
   "canonical": "AraFacts",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 171,
+  "verification": "verified",
+  "resource_key": "arafacts",
+  "pending": false
  },
  {
   "edge_id": "E103",
@@ -2311,7 +2988,13 @@
   "where": "Sec. 3.1 Training Dataset",
   "status": "confirmed by two checks",
   "canonical": "FAVA / FavaBench (Fine-grained Hallucination Detection and Editing)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "favafavabenchfinegrainedhallucinationdetectionandediting",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "Record 146 paper Sec. 3.1: 'We start from the English FAVA (Mishra et al., 2024) dataset'.",
+  "pending": false
  },
  {
   "edge_id": "E105",
@@ -2324,7 +3007,10 @@
   "where": "Sec. 3.1",
   "status": "confirmed by two checks",
   "canonical": "Natural Questions",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "naturalquestions",
+  "pending": false
  },
  {
   "edge_id": "E106",
@@ -2333,11 +3019,17 @@
   "upstream": "FEVER (Thorne et al., 2018)",
   "version": "not stated",
   "mode": "T",
-  "quote": "extends three widely used English fact-checking sources",
+  "quote": "extends three English fact-checking resources",
   "where": "Sec. 3.1; translation in Sec. 3.4-3.5",
   "status": "confirmed by two checks",
   "canonical": "FEVER: Fact Extraction and VERification",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "feverfactextractionandverification",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'extends three widely used English fact-checking sources'.",
+  "pending": false
  },
  {
   "edge_id": "E107",
@@ -2350,7 +3042,13 @@
   "where": "Sec. 3.1",
   "status": "confirmed by two checks",
   "canonical": "CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "climatefeveradatasetforverificationofrealworldclimateclaims",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote of E106 and E108, same Sec. 3.1 of Poly-FEVER: 'three widely used English fact-checking sources' (FEVER, Climate-FEVER, SciFact).",
+  "pending": false
  },
  {
   "edge_id": "E108",
@@ -2359,11 +3057,17 @@
   "upstream": "SciFact (Wadden et al., 2020)",
   "version": "not stated",
   "mode": "T",
-  "quote": "extends three widely used English fact-checking sources",
+  "quote": "extends three English fact-checking resources",
   "where": "Sec. 3.1",
   "status": "confirmed by two checks",
   "canonical": "SciFact",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "scifact",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Stored quote: 'extends three widely used English fact-checking sources'.",
+  "pending": false
  },
  {
   "edge_id": "E151",
@@ -2377,7 +3081,10 @@
   "status": "confirmed by two checks",
   "canonical": "Wojood: Nested Arabic Named Entity Corpus",
   "in_catalogue_upstream_ref": 96,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wojoodnestedarabicnamedentitycorpus",
+  "pending": false
  },
  {
   "edge_id": "E202",
@@ -2390,7 +3097,10 @@
   "where": "Sec. 3; HF card",
   "status": "confirmed by two checks",
   "canonical": "MasakhaNEWS: News Topic Classification for African languages",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "masakhanewsnewstopicclassificationforafricanlanguages",
+  "pending": false
  },
  {
   "edge_id": "E203",
@@ -2403,7 +3113,10 @@
   "where": "Sec. 3; HF card",
   "status": "confirmed by two checks",
   "canonical": "MAFAND-MT (Masakhane Anglo & Franco African News Dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mafandmtmasakhaneanglofrancoafricannewsdataset",
+  "pending": false
  },
  {
   "edge_id": "E204",
@@ -2416,7 +3129,10 @@
   "where": "Sec. 3; HF card",
   "status": "confirmed by two checks",
   "canonical": "WMT-News (OPUS parallel corpus of WMT news test sets)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "wmtnewsopusparallelcorpusofwmtnewstestsets",
+  "pending": false
  },
  {
   "edge_id": "E205",
@@ -2429,7 +3145,10 @@
   "where": "Sec. 3; HF card",
   "status": "confirmed by two checks",
   "canonical": "GlobalVoices parallel corpus (OPUS collection)",
-  "version_stated": true
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "globalvoicesparallelcorpusopuscollection",
+  "pending": false
  },
  {
   "edge_id": "E055",
@@ -2443,7 +3162,10 @@
   "status": "confirmed by two checks",
   "canonical": "CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages",
   "in_catalogue_upstream_ref": 118,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "culturaxacleanedenormousandmultilingualdatasetforlargelanguagemodelsin167languages",
+  "pending": false
  },
  {
   "edge_id": "E056",
@@ -2457,7 +3179,10 @@
   "status": "confirmed by two checks",
   "canonical": "ArabicWeb24",
   "in_catalogue_upstream_ref": 156,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicweb24",
+  "pending": false
  },
  {
   "edge_id": "E057",
@@ -2471,7 +3196,10 @@
   "status": "confirmed by two checks",
   "canonical": "101 Billion Arabic Words Dataset",
   "in_catalogue_upstream_ref": 36,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "101billionarabicwordsdataset",
+  "pending": false
  },
  {
   "edge_id": "E058",
@@ -2484,7 +3212,11 @@
   "where": "Sec. 1; Table 8",
   "status": "confirmed by two checks",
   "canonical": "HPLT v2: An Expanded Massive Multilingual Dataset for High-Performance Language Technologies",
-  "version_stated": true
+  "version_stated": true,
+  "in_catalogue_upstream_ref": 192,
+  "verification": "verified",
+  "resource_key": "hpltv2anexpandedmassivemultilingualdatasetforhighperformancelanguagetechnologies",
+  "pending": false
  },
  {
   "edge_id": "E059",
@@ -2498,7 +3230,10 @@
   "status": "confirmed by two checks",
   "canonical": "FineWeb2: One Pipeline to Scale Them All (multilingual pretraining dataset)",
   "in_catalogue_upstream_ref": 159,
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "fineweb2onepipelinetoscalethemallmultilingualpretrainingdataset",
+  "pending": false
  },
  {
   "edge_id": "E060",
@@ -2511,7 +3246,12 @@
   "where": "Sec. 1; Table 8 (C4 27,628,339,664 matched tokens)",
   "status": "confirmed by two checks",
   "canonical": "C4 (Colossal Clean Crawled Corpus); multilingual variant mC4",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "c4colossalcleancrawledcorpusmultilingualvariantmc4",
+  "cited_release": "'C4', cited as Raffel et al. (2020); no variant, language configuration or repository named",
+  "release_match": "resource identity not stated",
+  "pending": false
  },
  {
   "edge_id": "E061",
@@ -2524,7 +3264,11 @@
   "where": "Sec. 1; Table 8 (FinePDFs 25,212,064 matched tokens)",
   "status": "confirmed by two checks",
   "canonical": "FinePDFs",
-  "version_stated": false
+  "version_stated": false,
+  "in_catalogue_upstream_ref": 177,
+  "verification": "verified",
+  "resource_key": "finepdfs",
+  "pending": false
  },
  {
   "edge_id": "N001",
@@ -2535,9 +3279,12 @@
   "mode": "A",
   "quote": "We selected the text from the Quran Corpus Project.",
   "where": "BAREC paper, Appendix C.1.5 (Religion)",
-  "status": "missed link, confirmed by third check",
+  "status": "missed link, confirmed by third check; approved 2026-11-07",
   "canonical": "The Quranic Arabic Corpus",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thequranicarabiccorpus",
+  "pending": false
  },
  {
   "edge_id": "N002",
@@ -2548,9 +3295,12 @@
   "mode": "A",
   "quote": "We selected the text from the LK Hadith Corpus.",
   "where": "BAREC paper, Appendix C.1.5 (Religion)",
-  "status": "missed link, confirmed by third check",
+  "status": "missed link, confirmed by third check; approved 2026-11-07",
   "canonical": "LK Hadith Corpus (Leeds University and King Saud University Hadith Corpus)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "lkhadithcorpusleedsuniversityandkingsauduniversityhadithcorpus",
+  "pending": false
  },
  {
   "edge_id": "N003",
@@ -2561,9 +3311,12 @@
   "mode": "A",
   "quote": "This portion of the corpus revises a previously reported effort by the authors (Taji et al., 2018).",
   "where": "CamelTB paper, Section 3 (Data Selection), BTEC sub-corpus",
-  "status": "missed link, confirmed by third check",
+  "status": "missed link, confirmed by third check; approved 2026-11-07",
   "canonical": "An Arabic Dependency Treebank in the Travel Domain",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "anarabicdependencytreebankinthetraveldomain",
+  "pending": false
  },
  {
   "edge_id": "N004",
@@ -2574,9 +3327,12 @@
   "mode": "A",
   "quote": "The Children and Novels set are from the Hindawi website (Al Khalil et al., 2018).",
   "where": "Arabic Diacritics in the Wild, Section 4.1",
-  "status": "reclassified from borderline: paper credits the published corpus",
+  "status": "reclassified from borderline: paper credits the published corpus; approved 2026-11-07",
   "canonical": "A Leveled Reading Corpus of Modern Standard Arabic",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "aleveledreadingcorpusofmodernstandardarabic",
+  "pending": false
  },
  {
   "edge_id": "N005",
@@ -2587,9 +3343,12 @@
   "mode": "F",
   "quote": "These books were collected from Large-Scale Arabic Book Review (LABR), a dataset of over 63,257 book reviews.",
   "where": "CASAD full text (PMC), Data Collection",
-  "status": "previously unsure; settled by third check (open full text)",
+  "status": "previously unsure; settled by third check (open full text); approved 2026-11-07",
   "canonical": "LABR: A Large Scale Arabic Book Reviews Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "labralargescalearabicbookreviewsdataset",
+  "pending": false
  },
  {
   "edge_id": "N006",
@@ -2600,9 +3359,15 @@
   "mode": "T",
   "quote": "These datasets contain pairs of requirements annotated as either conflict or neutral (Malik et al., 2023a).",
   "where": "AraREQ paper (LREC 2026), Section 3.1",
-  "status": "previously unsure; settled by third check (open author PDF)",
+  "status": "previously unsure; settled by third check (open author PDF); approved 2026-11-07",
   "canonical": "Software requirement conflict/duplicate pairs (Malik et al., 2023)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "softwarerequirementconflictduplicatepairsmaliketal2023",
+  "source_language": "English",
+  "source_language_evidence_type": "stored quote",
+  "source_language_evidence": "Requirement pairs of Malik et al. (2023) built on the same English requirement sets (AraREQ Sec. 3.1, stored quotes of N006 and E034); the word English is not in the N006 quote itself.",
+  "pending": false
  },
  {
   "edge_id": "N007",
@@ -2613,9 +3378,12 @@
   "mode": "A",
   "quote": "Source Data: SANAD dataset ... comprising 50 annotated news articles.",
   "where": "Authors’ official HuggingFace dataset card",
-  "status": "previously unsure; settled by third check (official card)",
+  "status": "previously unsure; settled by third check (official card); approved 2026-11-07",
   "canonical": "SANAD: Single-label Arabic News Articles Dataset",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "sanadsinglelabelarabicnewsarticlesdataset",
+  "pending": false
  },
  {
   "edge_id": "N008",
@@ -2624,11 +3392,14 @@
   "upstream": "Arramooz",
   "version": "not stated",
   "mode": "F",
-  "quote": "",
+  "quote": "(no passage recorded; coded from the abstract and the footnotes, which name the resource)",
   "where": "LACAL chapter footnotes",
-  "status": "kept from the first extraction; not re-verified",
+  "status": "kept as in the October network; not re-confirmed on 2026-11-07 (rule: unresolved items keep the earlier coding); approved 2026-11-07",
   "canonical": "Arramooz (Arabic Dictionary for Morphological Analysis)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "pending",
+  "resource_key": "arramoozarabicdictionaryformorphologicalanalysis",
+  "pending": true
  },
  {
   "edge_id": "R301",
@@ -2641,7 +3412,10 @@
   "where": "Sec. 3.1 Data collection and filtering",
   "status": "confirmed by two checks",
   "canonical": "Large Arabic Multi-domain Resources for Sentiment Analysis (ElSahar & El-Beltagy, 2015)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "largearabicmultidomainresourcesforsentimentanalysiselsaharelbeltagy2015",
+  "pending": false
  },
  {
   "edge_id": "R302",
@@ -2654,7 +3428,10 @@
   "where": "Sec. 3.1 Data collection and filtering",
   "status": "confirmed by two checks",
   "canonical": "Word Embeddings for Arabic Sentiment Analysis datasets (Altowayan & Tao, 2016; ar-embeddings repository)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wordembeddingsforarabicsentimentanalysisdatasetsaltowayantao2016arembeddingsrepository",
+  "pending": false
  },
  {
   "edge_id": "R303",
@@ -2667,7 +3444,10 @@
   "where": "Sec. 3.1 Data collection and filtering",
   "status": "confirmed by two checks",
   "canonical": "Arabic 100k Reviews",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabic100kreviews",
+  "pending": false
  },
  {
   "edge_id": "R304",
@@ -2680,7 +3460,10 @@
   "where": "Sec. 3.1 Data collection and filtering",
   "status": "confirmed by two checks",
   "canonical": "HARD (Hotel Arabic-Reviews Dataset)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "hardhotelarabicreviewsdataset",
+  "pending": false
  },
  {
   "edge_id": "R305",
@@ -2693,7 +3476,10 @@
   "where": "author's companion paper (Aljuaid, IJACSA 11(2), 2020), Abstract and Sec. III.A, which states that it uses the dataset introduced in the chapter",
   "status": "confirmed from the author's companion paper",
   "canonical": "EAPCOUNT",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "eapcount",
+  "pending": false
  },
  {
   "edge_id": "R306",
@@ -2706,6 +3492,552 @@
   "where": "author's companion paper (Aljuaid, IJACSA 11(2), 2020), Abstract and Sec. III.A, which states that it uses the dataset introduced in the chapter",
   "status": "confirmed from the author's companion paper",
   "canonical": "MultiUN: A Multilingual Corpus from United Nation Documents (Eisele & Chen, 2010)",
-  "version_stated": false
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "multiunamultilingualcorpusfromunitednationdocumentseiselechen2010",
+  "pending": false
+ },
+ {
+  "edge_id": "E307",
+  "ref": 161,
+  "dataset": "CIDAR",
+  "upstream": "AlpaGasus (Chen et al., 2023; HF mlabonne/alpagasus), a filtered subset of Stanford Alpaca (Taori et al., 2023)",
+  "version": "not stated",
+  "mode": "T",
+  "quote": "",
+  "where": "Sec. 3 and footnote 1; Appendix B.3: 9,109 samples translated with ChatGPT (GPT-3.5 Turbo) and then localised",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "AlpaGasus (Chen et al., 2023)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "alpagasuschenetal2023",
+  "source_language": "English",
+  "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
+  "source_language_evidence": "CIDAR Sec. 3 and 3.1 name no source language in the passages read; AlpaGasus is a filtered subset of Stanford Alpaca, an English instruction set.",
+  "pending": false
+ },
+ {
+  "edge_id": "E308",
+  "ref": 163,
+  "dataset": "AraTrust",
+  "upstream": "Arabic Hate Speech / offensive language Twitter dataset (Mubarak et al., 2023, 'Emojis as anchors to detect Arabic offensive language and hate speech')",
+  "version": "not stated",
+  "mode": "F",
+  "quote": "",
+  "where": "Sec. 3.1 (offensive language) and Appendix A.1: 18 samples selected and reframed as questions; sampling plus reformulation, so mode A could also be argued",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Arabic offensive language and hate speech Twitter dataset (Mubarak et al., 2023, 'Emojis as anchors to detect Arabic offensive language and hate speech')",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicoffensivelanguageandhatespeechtwitterdatasetmubaraketal2023emojisasanchorstodetectarabicoffensivelanguageandhatespeech",
+  "pending": false
+ },
+ {
+  "edge_id": "E313",
+  "ref": 170,
+  "dataset": "Arabic GED labels and GEC outputs (Alhafni et al., 2023)",
+  "upstream": "QALB-2014 and QALB-2015 shared task data (Mohit et al., 2014; Rozovskaya et al., 2015)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Sec. 3.2; Table 1; Table 9. No version in the paper. Observed in the release only: folder data/gec/QALB-0.9.1-Dec03-2021-SharedTasks (release 0.9.1, 3 Dec 2021). ; Sec. 3.2; Table 1; Table 9. No version in the paper. Same bundled QALB 0.9.1 folder at the release.",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "QALB: Qatar Arabic Language Bank (error-correction corpus and shared tasks)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "qalbqatararabiclanguagebankerrorcorrectioncorpusandsharedtasks",
+  "pending": false
+ },
+ {
+  "edge_id": "E314",
+  "ref": 170,
+  "dataset": "Arabic GED labels and GEC outputs (Alhafni et al., 2023)",
+  "upstream": "ZAEBUC (Habash and Palfreyman, 2022), catalogue ref 87",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Sec. 3.2 (random 70/15/15 split keeping CEFR balance); Table 9. No version in the paper. Observed in the release only: folder data/gec/ZAEBUC-v1.0, README 'Release #1, 16 June 2022'.",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus",
+  "in_catalogue_upstream_ref": 87,
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "zaebuczayedarabicenglishbilingualwritercorpus",
+  "pending": false
+ },
+ {
+  "edge_id": "E315",
+  "ref": 172,
+  "dataset": "AuSTR",
+  "upstream": "AraFacts (Sheikh Ali et al., 2021), candidate U009",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Sec. 2: rumors expressed in tweets and having tweet evidence were selected from AraFacts, using information requested from its authors; this step gave 118 disagree and only 4 agree pairs. The new layer is the pairing with authority tweets and the stance label; mode F (selection) is the alternative reading, as used for the ThatiAR to AraFacts edge.",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "AraFacts",
+  "in_catalogue_upstream_ref": 171,
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arafacts",
+  "caveat": "Read in the authors' preprint (arXiv 2301.05863 v1), not in the Springer chapter body (only abstract, notes and references there, which agree). Stance labels follow from the AraFacts verdicts, so mode F remains arguable.",
+  "pending": false
+ },
+ {
+  "edge_id": "E316",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "Belebele (Bandarkar et al., 2023)",
+  "version": "not stated",
+  "mode": "F",
+  "quote": "",
+  "where": "Appendix C: Belebele Ar MSA 900 entries and Belebele Ar Dialects 5,400 entries; no modification described",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "The Belebele Benchmark",
+  "in_catalogue_upstream_ref": 175,
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "thebelebelebenchmark",
+  "cited_release": "Belebele, cited as Bandarkar et al. (2023), the arXiv preprint",
+  "release_match": "same resource, preprint cited",
+  "pending": false
+ },
+ {
+  "edge_id": "E317",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "AraFacts (Sheikh Ali et al., 2021), candidate U009",
+  "version": "not stated",
+  "mode": "F",
+  "quote": "",
+  "where": "Appendix C 'Facts balanced (based on AraFacts)': 80 entries after balancing, short article plus claim judged true or false",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "AraFacts",
+  "in_catalogue_upstream_ref": 171,
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arafacts",
+  "pending": false
+ },
+ {
+  "edge_id": "E318",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "Exam-question dataset of Hardalov et al. (2020); the appendix prints only the task name 'MCQ Exams Ar' (commonly known as EXAMS, name not taken from the paper)",
+  "version": "not stated",
+  "mode": "F",
+  "quote": "",
+  "where": "Appendix C 'MCQ Exams Ar': 2,248 entries",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "EXAMS (Hardalov et al., 2020)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "examshardalovetal2020",
+  "pending": false
+ },
+ {
+  "edge_id": "E319",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "HARD: Hotel Arabic-Reviews Dataset (Elnagar et al., 2018)",
+  "version": "not stated",
+  "mode": "F",
+  "quote": "",
+  "where": "Appendix C and Sec. 5.2: 'Rating sentiment' (6,000) and 'Rating sentiment no neutral' (8,000): random balanced subsets, scores mapped to classes, overlong samples removed",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "HARD (Hotel Arabic-Reviews Dataset)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "hardhotelarabicreviewsdataset",
+  "pending": false
+ },
+ {
+  "edge_id": "E320",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "Twitter sentiment data of Abu Farha et al. (2021); dataset name not printed in the appendix",
+  "version": "not stated",
+  "mode": "F",
+  "quote": "",
+  "where": "Appendix C 'Sentiment': 1,725 entries, balanced",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "WANLP 2021 shared task data on sarcasm and sentiment detection in Arabic (Abu Farha et al., 2021)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "wanlp2021sharedtaskdataonsarcasmandsentimentdetectioninarabicabufarhaetal2021",
+  "pending": false
+ },
+ {
+  "edge_id": "E321",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "SOQAL (Mozannar et al., 2019); listed in the catalogue's upstream file under ARCD, whose data sits in the SOQAL repository",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix C 'SOQAL': 155 entries, four human-written wrong choices added to each",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "SOQAL data (Mozannar et al., 2019), subset not stated",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "soqaldatamozannaretal2019subsetnotstated",
+  "pending": false
+ },
+ {
+  "edge_id": "E322",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "XGLUE-MLQA (Liang et al., 2020; Lewis et al., 2019)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix C 'XGLUE (based on XGLUE-MLQA)': 155 entries, four human-written wrong choices added",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "MLQA: Evaluating Cross-lingual Extractive Question Answering",
+  "in_catalogue_upstream_ref": 179,
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mlqaevaluatingcrosslingualextractivequestionanswering",
+  "pending": false
+ },
+ {
+  "edge_id": "E323",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "COPA (English; citation not printed in the appendix)",
+  "version": "not stated",
+  "mode": "T",
+  "quote": "",
+  "where": "Appendix C and C.1 'COPA Ar': 89 entries, machine-translated and checked by native speakers",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "COPA (English)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "copaenglish",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "AlGhafa Appendix C: 'COPA Ar: 89 entries machine-translated from English'.",
+  "pending": false
+ },
+ {
+  "edge_id": "E324",
+  "ref": 174,
+  "dataset": "AlGhafa",
+  "upstream": "OpenBookQA (English; citation not printed in the appendix)",
+  "version": "not stated",
+  "mode": "T",
+  "quote": "",
+  "where": "Appendix C and C.1 'OpenbookQA Ar': 336 entries, machine-translated and verified by humans",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "OpenBookQA (English)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "openbookqaenglish",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "AlGhafa Appendix C: 'OpenbookQA Ar: 336 entries. Machine-translated from English'.",
+  "pending": false
+ },
+ {
+  "edge_id": "E325",
+  "ref": 175,
+  "dataset": "Belebele",
+  "upstream": "FLORES-200 (NLLB)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Abstract; Sec. 2.4; Sec. 3.3 (passages taken from FLORES-200; new question-answer layer added). Which FLORES splits (dev/devtest) is not named; only the hidden test set is excluded (Sec. 3.5). Canonical name as already used in provenance/reuse_edges.json (E134, E194).",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "FLORES-200 (NLLB)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "flores200nllb",
+  "cited_release": "FLORES-200",
+  "release_match": "different release",
+  "pending": false
+ },
+ {
+  "edge_id": "E326",
+  "ref": 176,
+  "dataset": "SIB-200",
+  "upstream": "FLORES-200 (NLLB)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Abstract; Sec. 2.1 (dev 997 + devtest 1,012 = 2,009 sentences annotated; test set of 992 not released and not used); repo script get_flores_and_annotate.sh downloads flores200_dataset and uses dev and devtest. New topic-label layer on existing sentences, then filtered to 1,004. Canonical name as in provenance/reuse_edges.json (E134, E194).",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "FLORES-200 (NLLB)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "flores200nllb",
+  "cited_release": "Flores-200",
+  "release_match": "different release",
+  "pending": false
+ },
+ {
+  "edge_id": "E327",
+  "ref": 180,
+  "dataset": "XQuAD",
+  "upstream": "SQuAD v1.1 (Rajpurkar et al., 2016), development set",
+  "version": "v1.1",
+  "mode": "T",
+  "quote": "",
+  "where": "Paper abstract, Sec. 4 and Appendix B; README first paragraph",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "SQuAD: Stanford Question Answering Dataset (Rajpurkar et al., 2016)",
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "squadstanfordquestionansweringdatasetrajpurkaretal2016",
+  "source_language": "English",
+  "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
+  "source_language_evidence": "XQuAD Sec. 4: paragraphs and questions 'from the development set of SQuAD v1.1' translated into ten languages; SQuAD is an English dataset by its own description. The word English is not in the passage read.",
+  "pending": false
+ },
+ {
+  "edge_id": "E328",
+  "ref": 184,
+  "dataset": "MIRACL",
+  "upstream": "Mr. TyDi (Zhang et al., 2021), Arabic train / dev / test queries",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Sec. 3 (train, dev and test-A queries are subsets of the Mr. TyDi splits) and Sec. 4.2 (Mr. TyDi relevant passages projected into the new corpus and judged again); new judgments form a new annotation layer on existing queries",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Mr. TyDi (Zhang et al., 2021)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "mrtydizhangetal2021",
+  "pending": false
+ },
+ {
+  "edge_id": "E329",
+  "ref": 184,
+  "dataset": "MIRACL",
+  "upstream": "TyDi QA (Clark et al., 2020), Arabic questions, through Mr. TyDi",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Sec. 2 and Sec. 4.1 (Mr. TyDi is built on TyDi QA; same early-2019 Wikipedia dump). Indirect link: keeping only the Mr. TyDi edge is the alternative.",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "TyDi QA (Gold Passage task): A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages",
+  "in_catalogue_upstream_ref": 178,
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "tydiqagoldpassagetaskabenchmarkforinformationseekingquestionansweringintypologicallydiverselanguages",
+  "caveat": "Indirect link: the paper states that the test-A queries ultimately draw from TyDi QA, reached through Mr. TyDi; content (the queries) enters the dataset.",
+  "pending": false
+ },
+ {
+  "edge_id": "E330",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "Arabic news dataset of Alfonse and Gawich (2022) (News: sports, politics, culture, economy, technology)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table (Table 16/17); Table 2",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Arabic news dataset of Alfonse and Gawich (2022)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicnewsdatasetofalfonseandgawich2022",
+  "pending": false
+ },
+ {
+  "edge_id": "E331",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "United Nations Parallel Corpus (Ziemski et al., 2016) (Legal: UN Parliament)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table; Table 2",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "The United Nations Parallel Corpus v1.0 (Ziemski, Junczys-Dowmunt, Pouliquen)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "theunitednationsparallelcorpusv10ziemskijunczysdowmuntpouliquen",
+  "pending": false
+ },
+ {
+  "edge_id": "E332",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "Arabic review datasets of ElSahar and El-Beltagy (2015) (User Reviews: products, hotels, restaurants)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table; Table 2",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Large Arabic Multi-domain Resources for Sentiment Analysis (ElSahar & El-Beltagy, 2015)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "largearabicmultidomainresourcesforsentimentanalysiselsaharelbeltagy2015",
+  "pending": false
+ },
+ {
+  "edge_id": "E333",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "LABR (Aly and Atiya, 2013) (User Reviews: books)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "LABR: A Large Scale Arabic Book Reviews Dataset",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "labralargescalearabicbookreviewsdataset",
+  "pending": false
+ },
+ {
+  "edge_id": "E334",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "CQA-MD, SemEval-2016 Task 3 (Nakov et al., 2016) (Forums: QA websites)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table; Table 2",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "CQA-MD, SemEval-2016 Task 3 (Nakov et al., 2016)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "cqamdsemeval2016task3nakovetal2016",
+  "pending": false
+ },
+ {
+  "edge_id": "E335",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "Stanceosaurus (Zheng et al., 2022) (Twitter; Rumours); attribution to Arabic inferred, table alignment unclear",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table; Table 2 names tweets from Zheng et al. 2022",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Stanceosaurus (Zheng et al., 2022)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "stanceosauruszhengetal2022",
+  "pending": false
+ },
+ {
+  "edge_id": "E336",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "Arabic image captions of ElJundi et al. (2020) (Captions: images)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table; Table 2",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Arabic image captions of ElJundi et al. (2020)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicimagecaptionsofeljundietal2020",
+  "pending": false
+ },
+ {
+  "edge_id": "E337",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "OpenSubtitles2016 (Lison and Tiedemann, 2016) (Captions: movies); attribution to Arabic inferred, table alignment unclear",
+  "version": "2016 edition (part of the corpus name)",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "OpenSubtitles2016 (OPUS)",
+  "version_stated": true,
+  "verification": "verified",
+  "resource_key": "opensubtitles2016opus",
+  "caveat": "Attribution to Arabic is an inference, not a statement of the paper: Appendix A.1 names no language; it rests on Table 16 and on the 27 Movie Subtitles sentences of the Arabic release. version_stated true rests on the edition name OpenSubtitles2016 printed in Table 16 (precedent E114).",
+  "pending": false
+ },
+ {
+  "edge_id": "E338",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "Arabic jokes dataset of Al-Khalifa et al. (2022) (Entertainment: jokes)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Arabic jokes dataset of Al-Khalifa et al. (2022)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicjokesdatasetofalkhalifaetal2022",
+  "pending": false
+ },
+ {
+  "edge_id": "E339",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "ArabicED, Arabic empathetic dialogues (Naous et al., 2020) (Dialogue: open-domain)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table; Table 2",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "ArabicED, Arabic empathetic dialogues (Naous et al., 2020)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arabicedarabicempatheticdialoguesnaousetal2020",
+  "in_catalogue_upstream_ref": 116,
+  "pending": false
+ },
+ {
+  "edge_id": "E340",
+  "ref": 187,
+  "dataset": "ReadMe++",
+  "upstream": "xSID (van der Goot et al., 2021) (Dialogue: task-oriented)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Appendix A source table",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "xSID (van der Goot et al., 2021)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "xsidvandergootetal2021",
+  "pending": false
+ },
+ {
+  "edge_id": "E341",
+  "ref": 195,
+  "dataset": "m-ArenaHard",
+  "upstream": "Arena-Hard-Auto (Li et al., 2024; LMArena)",
+  "version": "not stated in the paper; Hugging Face card: v0.1 (arena-hard-auto-v0.1)",
+  "mode": "T",
+  "quote": "",
+  "where": "Paper Sec. 4 item 1(a) (the 500 English prompts are translated); HF card description",
+  "status": "from the re-checked extraction of 2026-11-22",
+  "canonical": "Arena-Hard-Auto (Li et al., 2024; LMArena)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "arenahardautolietal2024lmarena",
+  "source_language": "English",
+  "source_language_evidence_type": "downstream paper, read 2026-11-23",
+  "source_language_evidence": "Aya Expanse Sec. 4, item 1(a): 'We translate the original 500 English LMARENA (formerly LMSYS) Arena-Hard-Auto prompts'.",
+  "pending": false
+ },
+ {
+  "edge_id": "E342",
+  "ref": 198,
+  "dataset": "SpokenNativQA",
+  "upstream": "MultiNativQA (NativQA: Multilingual Culturally-Aligned Natural Query for LLMs, Hasan et al.; cited as ref [19], arXiv 2407.09823, 2024; formally ACL Findings 2025, pp. 14886 to 14909, DOI 10.18653/v1/2025.findings-acl.770)",
+  "version": "not stated",
+  "mode": "A",
+  "quote": "",
+  "where": "Sec. 2 (adopted MultiNativQA; Arabic and English Qatar test sets, 988 and 2,322 pairs)",
+  "status": "from the re-checked extraction of 2026-11-24",
+  "canonical": "MultiNativQA (Hasan et al., ACL Findings 2025)",
+  "version_stated": false,
+  "verification": "verified",
+  "resource_key": "multinativqahasanetalaclfindings2025",
+  "pending": false
  }
 ]

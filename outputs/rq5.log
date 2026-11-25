@@ -1,0 +1,14 @@
+ok
+location_identified {'yes': '147 (86.5%)', 'no': '20 (11.8%)', 'not established': '3 (1.8%)'}
+access_conditions {'open': '123 (72.4%)', 'gated (automatic)': '8 (4.7%)', 'registration or form': '11 (6.5%)', 'on request': '4 (2.4%)', 'restricted licence only': '5 (2.9%)', 'not stated': '19 (11.2%)'}
+observed_availability {'data files present': '130 (76.5%)', 'location reachable, no data files': '6 (3.5%)', 'location unreachable': '2 (1.2%)', 'not observed': '32 (18.8%)'}
+legacy_access_code {'Repo': '117 (68.8%)', 'Proj': '11 (6.5%)', 'Restr': '23 (13.5%)', 'Paper': '1 (0.6%)', 'Claim': '12 (7.1%)', 'NR': '6 (3.5%)'}
+licence_class {'Std': '25 (14.7%)', 'Std*': '64 (37.6%)', 'Vague': '24 (14.1%)', 'NR': '57 (33.5%)'}
+version_class {'Version number': '35 (20.6%)', 'Edition year or dated release': '7 (4.1%)', 'Continuously updated, no identifier': '5 (2.9%)', 'No version information': '123 (72.4%)'}
+split_kind {'multi': '71 (41.8%)', 'single': '14 (8.2%)', 'cv': '5 (2.9%)', 'none': '80 (47.1%)'}
+location identified x observed availability {'yes': {'data files present': 119, 'location reachable, no data files': 5, 'location unreachable': 2, 'not observed': 21}, 'no': {'data files present': 11, 'location reachable, no data files': 1, 'location unreachable': 0, 'not observed': 8}, 'not established': {'data files present': 0, 'location reachable, no data files': 0, 'location unreachable': 0, 'not observed': 3}}
+new vs old location {'identified, old rule located': 128, 'identified, old rule not located': 19, 'not identified, old rule located': 0, 'not identified, old rule not located': 23}
+funnel new_rule {'all records': '170 (100.0%)', 'location': '119 (70.0%)', 'and standard licence': '82 (48.2%)', 'and split information': '53 (31.2%)', 'and version identifier': '16 (9.4%)'}
+funnel location_identified_only {'all records': '170 (100.0%)', 'location': '147 (86.5%)', 'and standard licence': '88 (51.8%)', 'and split information': '56 (32.9%)', 'and version identifier': '18 (10.6%)'}
+funnel old_rule {'all records': '170 (100.0%)', 'location': '128 (75.3%)', 'and standard licence': '82 (48.2%)', 'and split information': '55 (32.4%)', 'and version identifier': '18 (10.6%)'}
+persistent identifiers: 16 records; {'Hugging Face': 6, 'Zenodo': 6, 'Mendeley Data': 2, 'Kaggle': 1, 'LINDAT/CLARIAH-CZ': 1, 'Science Data Bank': 1} | old rule (zenodo string): 5

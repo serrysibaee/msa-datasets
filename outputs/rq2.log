@@ -1,0 +1,38 @@
+constr {'Nat': 76, 'Der': 28, 'Tr': 19, 'Mix': 40, 'Syn': 7}
+annot {'None': 19, 'Auto': 34, 'Man': 72, 'Semi': 25, 'LLM': 19, 'NR': 1}
+qc_status {'Any': 155, 'None': 15}
+qc_practices {'IAA': 42, 'HUM': 116, 'AUTO': 62, 'FILT': 109, 'GUID': 61, 'NONE': 15, 'NR': 0, 'OTHER_REL': 1}
+qc_practices_old_rule {'IAA': 43, 'HUM': 116, 'AUTO': 62, 'FILT': 109, 'GUID': 61, 'NONE': 15, 'NR': 0}
+qc_more_than_one 117
+nonnative_share {'2020 to 2023': 0.27450980392156865, '2024': 0.275, '2025': 0.5084745762711864, '2026': 0.55}
+synmix_2025 25
+synmix_total 47
+llm_2025 16
+iaa_among_manual 31
+iaa_among_manual_old_rule 32
+hum_among_llm 13
+hum_among_synmix 40
+check_among_tr 14
+filt_among_pt 20
+anyqc_by_role {'PT': 0.9545454545454546, 'TS': 0.872093023255814, 'EB': 0.9578947368421052, 'IT': 1.0}
+anyqc_by_constr {'Nat': (72, 76), 'Tr': (15, 19), 'Der': (24, 28), 'Syn': (6, 7), 'Mix': (38, 40)}
+anyqc_by_annot {'Man': (68, 72), 'Semi': (24, 25), 'LLM': (18, 19), 'Auto': (28, 34), 'None': (17, 19), 'NR': (0, 1)}
+constr_by_role {'PT': {'Nat': 17, 'Der': 4, 'Tr': 1}, 'TS': {'Nat': 45, 'Tr': 5, 'Mix': 14, 'Der': 16, 'Syn': 6}, 'EB': {'Nat': 33, 'Mix': 31, 'Der': 14, 'Tr': 14, 'Syn': 3}, 'IT': {'Nat': 3, 'Mix': 5, 'Tr': 2}}
+annot_by_role {'PT': {'None': 14, 'Auto': 7, 'LLM': 1}, 'TS': {'Auto': 23, 'Man': 40, 'NR': 1, 'Semi': 12, 'LLM': 9, 'None': 1}, 'EB': {'Auto': 13, 'Man': 51, 'None': 3, 'Semi': 17, 'LLM': 11}, 'IT': {'Man': 4, 'Semi': 2, 'LLM': 3, 'None': 1}}
+annot_by_period {'2020 to 2023': {'None': 7, 'Auto': 14, 'Man': 23, 'NR': 1, 'Semi': 5, 'LLM': 1}, '2024': {'None': 7, 'Auto': 6, 'Man': 23, 'Semi': 3, 'LLM': 1}, '2025': {'Auto': 8, 'Man': 21, 'None': 4, 'LLM': 16, 'Semi': 10}, '2026': {'None': 1, 'Auto': 6, 'Semi': 7, 'Man': 5, 'LLM': 1}}
+other_reliability_statistic [{'ref': 52, 'name': 'CASAD', 'annot': 'Man', 'role': 'TS', 'statistic': "Cronbach's alpha 0.804 (internal consistency, not agreement between annotators)"}]
+IAA eligible denominator 35/97 = 36.1% [27.2, 46.0] | all records 42/170 = 24.7% [18.8, 31.7] | IAA records outside the eligible set [98, 104, 106, 131, 146, 181, 188]
+IAA PT eligible 0/0 | all 0/22 = 0.0% [0.0, 14.9]
+IAA IT eligible 1/6 = 16.7% [3.0, 56.4] | all 1/10 = 10.0% [1.8, 40.4]
+IAA TS eligible 27/52 = 51.9% [38.7, 64.9] | all 32/86 = 37.2% [27.7, 47.8]
+IAA EB eligible 25/68 = 36.8% [26.3, 48.6] | all 31/95 = 32.6% [24.0, 42.6]
+insight (i) translated_or_generated all {'n': 26, 'annot': {'Man': 5, 'Semi': 6, 'LLM': 5, 'Auto': 7, 'None': 3}, 'unannotated': 3, 'auto_or_llm_annotated': 12, 'iaa_not_applicable': 15, 'iaa_eligible': 11, 'iaa_all': 4, 'iaa_among_eligible': 2, 'human_validation': 15, 'human_validation_among_eligible': 9}
+insight (i) translated_or_generated benchmarks {'n': 17, 'annot': {'Man': 5, 'Semi': 4, 'LLM': 3, 'Auto': 4, 'None': 1}, 'unannotated': 1, 'auto_or_llm_annotated': 7, 'iaa_not_applicable': 8, 'iaa_eligible': 9, 'iaa_all': 4, 'iaa_among_eligible': 2, 'human_validation': 12, 'human_validation_among_eligible': 8}
+insight (i) translated_or_generated training_data {'n': 9, 'annot': {'Semi': 2, 'LLM': 2, 'Auto': 3, 'None': 2}, 'unannotated': 2, 'auto_or_llm_annotated': 5, 'iaa_not_applicable': 7, 'iaa_eligible': 2, 'iaa_all': 0, 'iaa_among_eligible': 0, 'human_validation': 3, 'human_validation_among_eligible': 1}
+insight (i) native all {'n': 76, 'annot': {'Man': 41, 'Semi': 3, 'LLM': 4, 'Auto': 17, 'None': 11}, 'unannotated': 11, 'auto_or_llm_annotated': 21, 'iaa_not_applicable': 32, 'iaa_eligible': 44, 'iaa_all': 20, 'iaa_among_eligible': 18, 'human_validation': 51, 'human_validation_among_eligible': 37}
+insight (i) native benchmarks {'n': 33, 'annot': {'Man': 25, 'Semi': 1, 'LLM': 2, 'Auto': 4, 'None': 1}, 'unannotated': 1, 'auto_or_llm_annotated': 6, 'iaa_not_applicable': 7, 'iaa_eligible': 26, 'iaa_all': 12, 'iaa_among_eligible': 10, 'human_validation': 25, 'human_validation_among_eligible': 22}
+insight (i) native training_data {'n': 43, 'annot': {'Man': 16, 'Semi': 2, 'LLM': 2, 'Auto': 13, 'None': 10}, 'unannotated': 10, 'auto_or_llm_annotated': 15, 'iaa_not_applicable': 25, 'iaa_eligible': 18, 'iaa_all': 8, 'iaa_among_eligible': 8, 'human_validation': 26, 'human_validation_among_eligible': 15}
+trend generated_translated_or_mixed_share {'2020-2023': '14/51 = 27.5% [17.1, 40.9]', '2024': '11/40 = 27.5% [16.1, 42.8]', '2025': '30/59 = 50.8% [38.4, 63.2]', '2026': '11/20 = 55.0% [34.2, 74.2]'}
+trend any_qc_share {'2020-2023': '41/51 = 80.4% [67.5, 89.0]', '2024': '37/40 = 92.5% [80.1, 97.4]', '2025': '58/59 = 98.3% [91.0, 99.7]', '2026': '19/20 = 95.0% [76.4, 99.1]'}
+trend iaa_share_all_records {'2020-2023': '13/51 = 25.5% [15.5, 38.9]', '2024': '13/40 = 32.5% [20.1, 48.0]', '2025': '14/59 = 23.7% [14.7, 36.0]', '2026': '2/20 = 10.0% [2.8, 30.1]'}
+trend iaa_share_eligible {'2020-2023': '12/28 = 42.9% [26.5, 60.9]', '2024': '12/26 = 46.2% [28.8, 64.5]', '2025': '9/31 = 29.0% [16.1, 46.6]', '2026': '2/12 = 16.7% [4.7, 44.8]'}

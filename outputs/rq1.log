@@ -1,0 +1,51 @@
+{"n_records": 170, "year": {"2020": 13, "2021": 5, "2022": 16, "2023": 17, "2024": 40, "2025": 59, "2026": 20}, "since2024": 119, "role_counts": {"PT": 22, "TS": 86, "EB": 95, "IT": 10}, "multi_role": 43, "eb_2025_26": 55, "peer_reviewed": 145, "acl_anthology": 93, "eb_preprint": 13, "tasks": {"GP": 38, "SUM": 6, "TC": 38, "QA": 47, "MT": 8, "SEM": 7, "SL": 26}, "specialised": 60, "n_with_size": 160, "n_with_size_old_rule": 165, "empty_cells": 11}
+170 included records: 145 peer-reviewed publications, 21 preprint-only records, and 4 repository-only releases
+trend role PT {'2020-2023': '9/51 = 17.6% [9.6, 30.3]', '2024': '6/40 = 15.0% [7.1, 29.1]', '2025': '7/59 = 11.9% [5.9, 22.5]', '2026': '0/20 = 0.0% [0.0, 16.1]'}
+trend role IT {'2020-2023': '0/51 = 0.0% [0.0, 7.0]', '2024': '5/40 = 12.5% [5.5, 26.1]', '2025': '4/59 = 6.8% [2.7, 16.2]', '2026': '1/20 = 5.0% [0.9, 23.6]'}
+trend role TS {'2020-2023': '33/51 = 64.7% [51.0, 76.4]', '2024': '22/40 = 55.0% [39.8, 69.3]', '2025': '23/59 = 39.0% [27.6, 51.7]', '2026': '8/20 = 40.0% [21.9, 61.3]'}
+trend role EB {'2020-2023': '17/51 = 33.3% [22.0, 47.0]', '2024': '23/40 = 57.5% [42.2, 71.5]', '2025': '40/59 = 67.8% [55.1, 78.3]', '2026': '15/20 = 75.0% [53.1, 88.8]'}
+trend preprint_only_share {'2020-2023': '3/51 = 5.9% [2.0, 15.9]', '2024': '6/40 = 15.0% [7.1, 29.1]', '2025': '11/59 = 18.6% [10.7, 30.4]', '2026': '1/20 = 5.0% [0.9, 23.6]'}
+trend peer_reviewed_share {'2020-2023': '47/51 = 92.2% [81.5, 96.9]', '2024': '32/40 = 80.0% [65.2, 89.5]', '2025': '47/59 = 79.7% [67.7, 88.0]', '2026': '19/20 = 95.0% [76.4, 99.1]'}
+trend specialised_domain_share {'2020-2023': '10/51 = 19.6% [11.0, 32.5]', '2024': '14/40 = 35.0% [22.1, 50.5]', '2025': '24/59 = 40.7% [29.1, 53.4]', '2026': '12/20 = 60.0% [38.7, 78.1]'}
+scale family documents {'n': 28, 'median': 11844.0, 'min': 194, 'max': 14000000}
+scale family instructions {'n': 8, 'median': 239997.5, 'min': 5245, 'max': 4500000}
+scale family items {'n': 63, 'median': 5000, 'min': 35, 'max': 270000}
+scale family other {'n': 11, 'median': 14689, 'min': 1381, 'max': 13305056}
+scale family pairs {'n': 26, 'median': 7230.0, 'min': 409, 'max': 30219310}
+scale family storage {'n': 2, 'median': 137427450300.0, 'min': 74854900600, 'max': 200000000000}
+scale family volume {'n': 22, 'median': 4486355943.5, 'min': 7203, 'max': 202379768558}
+scale EB|documents {'n': 8, 'median': 2179.0}
+scale EB|instructions {'n': 2, 'median': 13705.5}
+scale EB|items {'n': 55, 'median': 4199}
+scale EB|other {'n': 6, 'median': 7534.5}
+scale EB|pairs {'n': 15, 'median': 3661}
+scale EB|volume {'n': 1, 'median': 34253}
+scale IT|instructions {'n': 7, 'median': 444995}
+scale IT|items {'n': 1, 'median': 862}
+scale IT|volume {'n': 1, 'median': 1300000000}
+scale PT|documents {'n': 6, 'median': 990091.0}
+scale PT|storage {'n': 2, 'median': 137427450300.0}
+scale PT|volume {'n': 14, 'median': 43570000000.0}
+scale TS|documents {'n': 21, 'median': 3400}
+scale TS|instructions {'n': 1, 'median': 35000}
+scale TS|items {'n': 23, 'median': 10045}
+scale TS|other {'n': 11, 'median': 14689}
+scale TS|pairs {'n': 18, 'median': 15576.0}
+scale TS|volume {'n': 8, 'median': 369174.0}
+scale excluded (value null): [(108, 'Gazelle'), (30, 'Arabic-English cross-language similarity corpus (Aljuaid)'), (61, 'Arabic-ECQA / Arabic-OMCS'), (1, 'Wikidata Demographic Dataset'), (75, 'Wild2MaxDiacs / WikiNewsMaxDiacs'), (142, 'MCLM'), (104, 'ArabicSense'), (95, 'BenchMAX'), (110, 'SHADES'), (15, 'Root-Pattern Morphology Evaluation')]
+scale, whole-resource value included (scope total): []
+scale_old_rule EB|documents {'n': 9, 'median': 3276.0}
+scale_old_rule EB|instructions {'n': 4, 'median': 6013.0}
+scale_old_rule EB|items {'n': 59, 'median': 4757.0}
+scale_old_rule EB|other {'n': 4, 'median': 20400.5}
+scale_old_rule EB|pairs {'n': 14, 'median': 6000.0}
+scale_old_rule EB|volume {'n': 5, 'median': 2026.0}
+scale_old_rule IT|instructions {'n': 6, 'median': 13705.5}
+scale_old_rule PT|documents {'n': 4, 'median': 1925000.0}
+scale_old_rule PT|storage {'n': 7, 'median': 1458060.0}
+scale_old_rule PT|volume {'n': 6, 'median': 118950000000.0}
+scale_old_rule TS|documents {'n': 20, 'median': 12903.0}
+scale_old_rule TS|items {'n': 31, 'median': 6222.0}
+scale_old_rule TS|other {'n': 7, 'median': 28801.0}
+scale_old_rule TS|pairs {'n': 15, 'median': 14689.0}
+scale_old_rule TS|volume {'n': 10, 'median': 173500.0}

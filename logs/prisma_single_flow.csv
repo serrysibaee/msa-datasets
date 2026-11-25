@@ -1,0 +1,447 @@
+paper,ids,routes,duplicate_ids,duplicate_evidence,title,stage,stage_reached_via,criterion,catalogue_ref,catalogue_name
+R001,R001,original search,,,Dial2MSA-Verified: A Multi-Dialect Arabic Social Media Dataset for Neural Machine Translation to Modern Standard Arabic,excluded at title and abstract,R001,IC2 (labelled both MSA and dialects at title and abstract),,
+R002,R002;R289,original search,R289,"R289: same paper (identical title, identical link, or title variant)",SADSLyC: ACorpus for Saudi Arabian Multi-dialect Identification through Song Lyrics,excluded at title and abstract,R002,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R003,R003,original search,,,Web-Based Corpus Compilation of the Emirati Arabic Dialect,excluded at title and abstract,R003,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R004,R004;U026,citation searching;original search,U026,"U026: Aya Collection: candidate paper is ""Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning"", arXiv 2402.06619 = link of the workbook row",Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning,included,R004,,139,Aya Dataset
+R005,R005,original search,,,101 Billion Arabic Words Dataset,included,R005,,36,101 Billion Arabic Words Dataset
+R006,R006,original search,,,"CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages",included,R006,,118,CulturaX
+R007,R007,original search,,,GemmAr: Enhancing LLMs Through Arabic Instruction-Tuning,included,R007,,66,InstAr-500k
+R008,R008,original search,,,2M from Riotu,included,R008,,129,Arabic Books and Research Dataset
+R009,R009,original search,,,Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques,excluded at title and abstract,R009,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R010,R010,original search,,,AREEj: Arabic Relation Extraction with Evidence,included,R010,,112,ArSRED
+R011,R011,original search,,,AlcLaM: Arabic Dialectal Language Model,excluded at title and abstract,R011,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R012,R012,original search,,,From Nile Sands to Digital Hands: Machine Translation of Coptic Texts,included,R012,,133,Coptic MT Corpus
+R013,R013,original search,,,Event-Arguments Extraction Corpus and Modeling using BERT for Arabic,included,R013,,29,Event-Arguments Corpus
+R014,R014,original search,,,Functional Text Dimensions for Arabic Text Classification,included,R014,,81,AFTD Corpus
+R015,R015,original search,,,AuRED: Enabling Arabic Rumor Verification using Evidence from Authorities over Twitter,included,R015,,93,AuRED
+R016,R016,original search,,,Wikidata as a Source of Demographic Information,included,R016,,1,Wikidata Demographic Dataset
+R017,R017,original search,,,Arabic Lexical Substitution: AraLexSubD Dataset and AraLexSub Pipeline,included,R017,,117,AraLexSubD Fin
+R018,R018,original search,,,Exploring State-of-the-Art Models in Arabic NLP: Insights into Multi-Label Text Classification,excluded at title and abstract,R018,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R019,R019,original search,,,Bridging the Kuwaiti Dialect Gap in Natural Language Processing,excluded at title and abstract,R019,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R020,R020,original search,,,MBZUAI-Paris/Darija-SFT-Mixture,excluded at title and abstract,R020,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R021,R021,original search,,,"ACOM: Arabic Comparative Opinion Mining in Social Media Utilizing Word Embedding, Deep Learning Model, & LLM-GPT",excluded at title and abstract,R021,IC2 (labelled both MSA and dialects at title and abstract),,
+R022,R022,original search,,,Designing A Hybrid Deep Learning Methodology for Arabic Text Classification,excluded at title and abstract,R022,not recorded,,
+R023,R023,original search,,,Amina: an Arabic multi-purpose integral news articles dataset,included,R023,,150,AMINA
+R024,R024,original search,,,PARSEME-AR: Arabic reference corpus for multiword expressions using PARSEME annotation guidelines,included,R024,,89,PARSEME-AR
+R025,R025,original search,,,ArEntail: manually-curated Arabic natural language inference dataset from news headlines,included,R025,,119,ArEntail
+R026,R026,original search,,,Stance detection in Arabic with a multi-dialectal cross-domain stance corpus,excluded at title and abstract,R026,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R027,R027,original search,,,ArQuAD: An Expert-Annotated Arabic Machine Reading Comprehension Dataset,included,R027,,120,ArQuAD
+R028,R028,original search,,,Detecting Suicidality in Arabic Tweets Using Machine Learning and Deep Learning Techniques,excluded at title and abstract,R028,IC2 (labelled both MSA and dialects at title and abstract),,
+R029,R029,original search,,,WASM: A Dataset for Hashtag Recommendation for Arabic Tweets,excluded at title and abstract,R029,IC2 (labelled both MSA and dialects at title and abstract),,
+R030,R030,original search,,,ExaAUAC: Arabic Twitter user age prediction corpus based on language and metadata features,excluded at title and abstract,R030,IC2 (labelled both MSA and dialects at title and abstract),,
+R031,R031,original search,,,Hybrid annotation and classification for predicting attitudes towards COVID-19 vaccines for Arabic tweets,excluded at title and abstract,R031,IC2 (labelled both MSA and dialects at title and abstract),,
+R032,R032,original search,,,An Arabic Chatbot Leveraging Encoder-Decoder Architecture Enhanced with BERT,excluded at title and abstract,R032,not recorded,,
+R033,R033;R150,original search,R150,"R150: same paper (identical title, identical link, or title variant)",GLARE: Google Apps Arabic Reviews Dataset,excluded at title and abstract,R033,not recorded,,
+R034,R034,original search,,,Fineweb-Edu-Ar: Machine-translated Corpus to Support Arabic Small Language Models,included,R034,,38,FineWeb-Edu-Ar
+R035,R035;R173;R300,original search,R173;R300,"R173: same paper (identical title, identical link, or title variant) | R300: same paper (identical title, identical link, or title variant)",Tibyan Corpus: Balanced and Comprehensive Error Coverage Corpus Using ChatGPT for Arabic Grammatical Error Correction,included,R035,,40,Tibyan Corpus
+R036,R036;R151,original search,R151,"R151: same paper (identical title, identical link, or title variant)",Gazelle: An Instruction Dataset for Arabic Writing Assistance,included,R036,,108,Gazelle
+R037,R037,original search,,,Computational Approaches to Arabic-English Code-Switching,excluded at title and abstract,R037,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R038,R038,original search,,,HumVI: A Multilingual Dataset for Detecting Violent Incidents Impacting Humanitarian Aid,included,R038,,103,HumVI
+R039,R039,original search,,,"Nâbra, of Syrian Arabic dialects with morphological annotations",excluded at title and abstract,R039,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R040,R040,original search,,,LANS: Large-scale Arabic News Summarization Corpus,included,R040,,25,LANS
+R041,R041,original search,,,IDRISI-D: Arabic and English Datasets and Benchmarks for Lo,excluded at title and abstract,R041,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R042,R042,original search,,,ArTrivia: Harvesting Arabic Wikipedia to Build A New Arabic Question Answering Dataset,included,R042,,42,ArTrivia
+R043,R043,original search,,,ArSarcasMoji Dataset: The Emoji Sentiment Roles in Arabic Ironic Contexts,excluded at title and abstract,R043,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R044,R044,original search,,,ArBanking77: Intent Detection Neural Model and a New Dataset in Modern and Dialectical Arabic,excluded at title and abstract,R044,IC2 (labelled both MSA and dialects at title and abstract),,
+R045,R045,original search,,,Machine Translation of Omani Arabic Dialect from Social Media,excluded at title and abstract,R045,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R046,R046,original search,,,Arabic Fine-Grained Entity Recognition,excluded at title and abstract,R046,IC2 (labelled both MSA and dialects at title and abstract),,
+R047,R047,original search,,,SALMA: Arabic Sense-Annotated Corpus and WSD Benchmarks,included,R047,,97,SALMA
+R048,R048,original search,,,Arabic Topic Classification in the Generative and AutoML Era,included,R048,,19,ArBNTopic
+R049,R049,original search,,,Multi-Parallel Corpus of North Levantine Arabic,excluded at title and abstract,R049,IC2 (labelled both MSA and dialects at title and abstract),,
+R050,R050,original search,,,A Data-Driven Exploration of a New Islamic Fatwas Dataset for Arabic NLP Tasks,included,R050,,48,Fatwaset
+R051,R051,original search,,,Q8VaxStance: Dataset Labeling System for Stance Detection towards Vaccines in Kuwaiti Dialect,excluded at title and abstract,R051,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R052,R052,original search,,,Deep learning for Arabic healthcare: MedicalBot,excluded at title and abstract,R052,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R053,R053,original search,,,Generation of Arabic Commonsense Explanations,included,R053,,61,Arabic-ECQA / Arabic-OMCS
+R054,R054,original search,,,Improving the Polarity of Text through word2vec Embedding for Primary Classical Arabic Sentiment Analysis,included,R054,,52,CASAD
+R055,R055,original search,,,Multi-Domain Dataset for Moroccan Arabic Dialect Sentiment Analysis in Social Networks,excluded at title and abstract,R055,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R056,R056,original search,,,Sentimental Analysis of Arabic Tweets related to COVID-19 using AraBERT model,excluded at full text,R056,not recorded,,
+R057,R057,original search,,,AGS: Arabic GPT Summarization Corpus,included,R057,,55,AGS
+R058,R058,original search,,,Hindawi Books Dataset,excluded at title and abstract,R058,IC2 (labelled both MSA and dialects at title and abstract),,
+R059,R059,original search,,,ArPanEmo: An Open-Source Dataset for Fine-Grained Emotion Recognition in Arabic Online Content during COVID-19 Pandemic,excluded at title and abstract,R059,IC2 (labelled both MSA and dialects at title and abstract),,
+R060,R060,original search,,,A Large and Diverse Arabic Corpus for Large Language Models,excluded at title and abstract,R060,IC2 (labelled both MSA and dialects at title and abstract),,
+R061,R061,original search,,,The bigscience roots corpus: A 1.6 tb composite multilingual dataset.,included,R061,,105,BigScience ROOTS Corpus
+R062,R062,original search,,,ArabicText-2022,included,R062,,122,ArabicText-2022
+R063,R063,original search,,,ZAEBUC: An Annotated Arabic-English Bilingual Writer Corpus,included,R063,,87,ZAEBUC
+R064,R064,original search,,,ArMATH: a Dataset for Solving Arabic Math Word Problems,included,R064,,22,ArMATH
+R065,R065,original search,,,Challenging the Transformer-based models with a Classical Arabic dataset: Quran and Hadith,excluded at full text,R065,EC3,,
+R066,R066,original search,,,The Arabic Parallel Gender Corpus 2.0: Extensions and Analyses,included,R066,,23,APGC v2.0
+R067,R067,original search,,,ArMIS - The Arabic Misogyny and Sexism Corpus with Annotator Subjective Disagreements,excluded at full text,R067,IC2,,
+R068,R068,original search,,,The Bahrain Corpus A Multi-genre Corpus of Bahraini Arabic,excluded at title and abstract,R068,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R069,R069,original search,,,Camel Treebank: An Open Multi-genre Arabic Dependency Treebank,included,R069,,88,CamelTB
+R070,R070,original search,,,Wojood: Nested Arabic Named Entity Corpus and Recognition using BERT,included,R070,,96,Wojood
+R071,R071,original search,,,Towards a Broad Coverage Named Entity Resource: A Data-Efficient Approach for Many Diverse Languages,excluded at title and abstract,R071,IC2 (labelled both MSA and dialects at title and abstract),,
+R072,R072,original search,,,The Multilingual Microblog Translation Corpus: Improving and Evaluating Translation of User-Generated Text,excluded at title and abstract,R072,IC2 (labelled both MSA and dialects at title and abstract),,
+R073,R073,original search,,,CAraNER: The COVID-19 Arabic Named Entity Corpus,included,R073,,13,CAraNER
+R074,R074;R076,original search,R076,"R076: same paper (identical title, identical link, or title variant)",Mawqif: A Multi-label Arabic Dataset for Target-specific Stance Detection,excluded at title and abstract,R074,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R075,R075,original search,,,Maknuune: A Large Open Palestinian Arabic Lexicon,excluded at title and abstract,R075,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R077,R077,original search,,,"Gulf Arabic Diacritization: Guidelines, Initial Dataset, and Results",excluded at title and abstract,R077,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R078,R078,original search,,,SPIRAL: SPellIng eRror Parallel Corpus for Arabic Language,included,R078,,6,SPIRAL
+R079,R079,original search,,,"The design, construction and evaluation of annotated Arabic cyberbullying corpus",excluded at title and abstract,R079,IC2 (labelled both MSA and dialects at title and abstract),,
+R080,R080,original search,,,The Large Annotated Corpus for the Arabic Language (LACAL),included,R080,,148,LACAL
+R081,R081,original search,,,MAC: An Open and Free Moroccan Arabic Corpus for Sentiment Analysis,excluded at title and abstract,R081,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R082,R082,original search,,,Automatic Text Summarization for Moroccan Arabic Dialect Using an Artificial Intelligence Approach,excluded at title and abstract,R082,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R083,R083,original search,,,Neural Machine Translation of Low Resource Languages: Application to Transcriptions of Tunisian Dialect,excluded at title and abstract,R083,IC2 (labelled both MSA and dialects at title and abstract),,
+R084,R084,original search,,,Construction and Exploitation of an Algerian Corpus for Opinion and Emotion Analysis,excluded at title and abstract,R084,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R085,R085,original search,,,WikiMulti: A Corpus for Cross-Lingual Summarization,included,R085,,145,WikiMulti
+R086,R086,original search,,,Arabic fake news detection in social media Based on AraBERT,excluded at title and abstract,R086,IC2 (labelled both MSA and dialects at title and abstract),,
+R087,R087,original search,,,Kaw¯ arith: an Arabic Twitter Corpus for Crisis Events,excluded at title and abstract,R087,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R088,R088,original search,,,Arabic Emoji Sentiment Lexicon (Arab-ESL): A Comparison between Arabic and European Emoji Sentiment Lexicons,excluded at title and abstract,R088,not recorded,,
+R089,R089,original search,,,ArCOV19-Rumors: Arabic COVID-19 Twitter Dataset for Misinformation Detection,excluded at title and abstract,R089,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R090,R090,original search,,,Arabic Offensive Language on Twitter: Analysis and Experiments,excluded at title and abstract,R090,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R091,R091,original search,,,Adult Content Detection on Arabic Twitter: Analysis and Experiments,excluded at title and abstract,R091,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R092,R092,original search,,,UL2C: Mapping User Locations to Countries on Arabic Twitter,excluded at title and abstract,R092,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R093,R093,original search,,,Let-Mi: An Arabic Levantine Twitter Dataset for Misogynistic Language,excluded at title and abstract,R093,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R094,R094,original search,,,Introducing A large Tunisian Arabizi Dialectal Dataset for Sentiment Analysis,excluded at title and abstract,R094,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R095,R095;U009,citation searching;original search,U009,U009: AraFacts: same Anthology id 2021.wanlp-1.26,AraFacts: The First Large Arabic Dataset of Naturally-Occurring Professionally-Verified Claims,included,U009,,171,AraFacts
+R096,R096,original search,,,SNAD Arabic Dataset for Deep Learning,included,R096,,43,SNAD
+R097,R097,original search,,,An Arabic Multi-source News Corpus: Experimenting on Single-document Extractive Summarization,included,R097,,65,ANT Corpus v2.1
+R098,R098,original search,,,A Moroccan News Articles Dataset (MNAD) For Arabic Text Categorization,excluded at title and abstract,R098,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R099,R099,original search,,,Exploratory Data Analysis and Classification of a New Arabic Online Extremism Dataset,excluded at title and abstract,R099,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R100,R100,original search,,,Region-level arabic dialect identification using deep learning models,excluded at title and abstract,R100,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R101,R101;U066,citation searching;original search,U066,"U066: Habibi: same title (LREC 2020), similarity 0.99",Habibi- a multi Dialect multi National Arabic Song Lyrics Corpus,excluded at full text,U066,IC2,,
+R102,R102,original search,,,AR-ASAG An ARabic Dataset for Automatic Short Answer Grading Evaluation,included,R102,,124,AR-ASAG
+R103,R103,original search,,,ALarge-Scale Leveled Readability Lexicon for Standard Arabic,included,R103,,9,Arabic Readability Lexicon
+R104,R104,original search,,,Cairo Student Code-Switch (CSCS) Corpus: AnAnnotated Egyptian Arabic-English Corpus,excluded at title and abstract,R104,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R105,R105,original search,,,ASpelling Correction Corpus for Multiple Arabic Dialects,excluded at title and abstract,R105,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R106,R106,original search,,,ArzEn: A Speech Corpus for Code-switched Egyptian Arabic-English,excluded at title and abstract,R106,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R107,R107,original search,,,AMulti-Platform Arabic News Comment Dataset for Offensive Language Detection,excluded at title and abstract,R107,IC2 (labelled both MSA and dialects at title and abstract),,
+R108,R108,original search,,,DAICT: ADialectal Arabic Irony Corpus Extracted from Twitter,excluded at title and abstract,R108,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R109,R109,original search,,,"FloDusTA: Saudi Tweets Dataset for Flood, Dust Storm, and Traffic Accident Events",excluded at title and abstract,R109,IC2 (labelled both MSA and dialects at title and abstract),,
+R110,R110,original search,,,LinCE: A Centralized Benchmark for Linguistic Code-switching Evaluation,excluded at title and abstract,R110,IC2 (labelled both MSA and dialects at title and abstract),,
+R111,R111,original search,,,TArC: Tunisian Arabish Corpus First complete release,excluded at title and abstract,R111,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R112,R112,original search,,,ATopic-Aligned Multilingual Corpus of Wikipedia Articles for Studying Information Asymmetry in Low Resource Languages,excluded at full text,R112,not recorded,,
+R113,R113,original search,,,Identifying Sentiments in Algerian Code-switched User-generated Comments,excluded at title and abstract,R113,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R114,R114,original search,,,Empathy-driven Arabic Conversational Chatbot,included,R114,,116,Arabic Empathetic Chatbot Dataset
+R115,R115,original search,,,QADI: Arabic Dialect Identification in the Wild,excluded at title and abstract,R115,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R116,R116,original search,,,"An academic Arabic corpus for plagiarism detection: design, construction and experimentation",included,R116,,14,JUPlag
+R117,R117,original search,,,Arabic-English Corpus for Cross-Language Textual Similarity Detection,included,R117,,30,Arabic-English cross-language similarity corpus (Aljuaid)
+R118,R118,original search,,,CC100-Arabic Dataset,included,R118,,67,CC100-Arabic
+R119,R119;U099,citation searching;original search,U099,U099: OSIAN: same Anthology id W19-4619,OSIAN: Open Source International Arabic News Corpus - Preparation and Integration into the CLARIN-infrastructure,excluded at full text,R119,IC4,,
+R120,R120,original search,,,Atlas-Chat: Adapting Large Language Models for Low-Resource Moroccan Arabic Dialect,excluded at title and abstract,R120,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R121,R121,original search,,,ATHAR: A High-Quality and Diverse Dataset for Classical Arabic to English Translation,excluded at full text,R121,EC3,,
+R122,R122,original search,,,Automated essay scoring in Arabic: a dataset and analysis of a BERT-based system,included,R122,,83,AR-AES
+R123,R123,original search,,,Sina at FigNews 2024: Multilingual Datasets Annotated with Bias and Propaganda,included,R123,,71,FigNews 2024 (Sina)
+R124,R124,original search,,,Arabic Diacritics in the Wild: Exploiting Opportunities for Improved Diacritization,included,R124,,75,Wild2MaxDiacs / WikiNewsMaxDiacs
+R125,R125;R299,original search,R299,"R299: same paper (identical title, identical link, or title variant)",ThatiAR: Subjectivity Detection in Arabic News Sentences,included,R125,,144,ThatiAR
+R126,R126;R238,original search,R238,"R238: same paper (identical title, identical link, or title variant)",DarijaBanking: A New Resource for Overcoming Language Barriers in Banking Intent Detection for Moroccan Arabic Speakers,excluded at title and abstract,R126,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R127,R127,original search,,,MentalQA: An Annotated Arabic Corpus for Questions and Answers of Mental Healthcare,included,R127,,27,MentalQA
+R128,R128,original search,,,The SAMER Arabic Text Simplification Corpus,included,R128,,24,SAMER Corpus
+R129,R129,original search,,,GeniL: A Multilingual Dataset on Generalizing Language,excluded at title and abstract,R129,IC2 (labelled both MSA and dialects at title and abstract),,
+R130,R130,original search,,,ArabicaQA: A Comprehensive Dataset for Arabic Question Answering,included,R130,,2,ArabicaQA
+R131,R131,original search,,,BiMediX: Bilingual Medical Mixture of Experts LLM,included,R131,,125,BiMed1.3M
+R132,R132,original search,,,SemRel2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages,excluded at title and abstract,R132,IC2 (labelled both MSA and dialects at title and abstract),,
+R133,R133;U034,citation searching;original search,U034,U034: CIDAR: same arXiv id 2402.03177,CIDAR: Culturally Relevant Instruction Dataset For Arabic,included,U034,,161,CIDAR
+R134,R134,original search,,,MultiMUC: Multilingual Template Filling on MUC-4,included,R134,,82,MultiMUC
+R135,R135,original search,,,Sentiment Analysis Dataset in Moroccan Dialect: Bridging the Gap Between Arabic and Latin Scripted dialect,excluded at title and abstract,R135,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R136,R136,original search,,,A Benchmark Arabic Dataset for Commonsense Explanation,included,R136,,12,Arabic Commonsense Explanation
+R137,R137,original search,,,Toward Micro-Dialect Identification in Diaglossic and Code-Switched Environments,excluded at title and abstract,R137,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R138,R138,original search,,,LEBANONUPRISING: a thorough study of Lebanese tweets,excluded at title and abstract,R138,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R139,R139,original search,,,I3rab: A New Arabic Dependency Treebank Based on Arabic Grammatical Theory,included,R139,,90,I3rab
+R140,R140,original search,,,SenWave: Monitoring the Global Sentiments under the COVID-19 Pandemic,excluded at title and abstract,R140,IC2 (labelled both MSA and dialects at title and abstract),,
+R141,R141,original search,,,Stance Prediction and Claim Verification: An Arabic Perspective,included,R141,,101,Arabic Stance & Claim Veriﬁcation Corpus
+R142,R142,original search,,,TUNIZI: a Tunisian Arabizi sentiment analysis Dataset,excluded at title and abstract,R142,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R143,R143,original search,,,Large Arabic Twitter Dataset on COVID-19,included,R143,,37,COVID-19 Arabic Twitter Dataset
+R144,R144,original search,,,ARAACOM: ARAbic Algerian Corpus for Opinion Mining,excluded at title and abstract,R144,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R145,R145,original search,,,"ArzEn-MultiGenre: An aligned parallel dataset of Egyptian Arabic song lyrics, novels, and subtitles, with English translations",excluded at title and abstract,R145,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R146,R146,original search,,,Pearl: A Multimodal Culturally-Aware Arabic Instruction Dataset,excluded at title and abstract,R146,IC2 (labelled both MSA and dialects at title and abstract),,
+R147,R147;R260,original search,R260,"R260: same paper (identical title, identical link, or title variant)",A Multidialectal Dataset of Arabic Proverbs for LLM Benchmarking,excluded at title and abstract,R147,not recorded,,
+R148,R148;R280;U109,citation searching;original search,R280;U109,"R280: same paper (identical title, identical link, or title variant) | U109: Palm: same title and Anthology id 2025.acl-long.1579 (workbook rows 149 and 281; R280 is a workbook duplicate of R148)",Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs,included,U109,,162,Palm
+R149,R149;R242,original search,R242,"R242: same paper (identical title, identical link, or title variant)",Dialect2SQL: A Novel Text-to-SQL Dataset for Arabic Dialects with a Focus on Moroccan Darija,excluded at title and abstract,R149,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R152,R152;R263;R312,original search,R263;R312,"R263: same paper (identical title, identical link, or title variant) | R312: same paper (identical title, identical link, or title variant)",Arabic Dataset for LLM Safeguard Evaluation,included,R152,,54,Arabic LLM Safeguard Dataset
+R153,R153,original search,,,ARCOQ: Arabic Closest Opposite Questions Dataset,included,R153,,130,ARCOQ
+R154,R154,original search,,,OSN-MDAD: Machine Translation Dataset for Arabic Multi-Dialectal Conversations on Online Social Media,excluded at title and abstract,R154,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R155,R155;R208,original search,R208,"R208: same paper (identical title, identical link, or title variant)",From Guidelines to Practice: A New Paradigm for Arabic Language Model Evaluation,included,R155,,138,ADMD (Arabic Depth Mini Dataset)
+R156,R156;R224,original search,R224,"R224: same paper (identical title, identical link, or title variant)",AraFinNews,included,R156,,73,AraFinNews
+R157,R157;R209,original search,R209,"R209: same paper (identical title, identical link, or title variant)",ALARB: An Arabic Legal Argument Reasoning Benchmark,included,R157,,5,ALARB
+R158,R158,original search,,,ArabJobs: A Multinational Corpus of Arabic Job Ads,excluded at title and abstract,R158,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R159,R159,original search,,,Moderating Harm: Benchmarking Large Language Models for Cyberbullying Detection in YouTube Comments,excluded at title and abstract,R159,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R160,R160;R212;R258,original search,R212;R258,"R212: same paper (identical title, identical link, or title variant) | R258: same paper (identical title, identical link, or title variant)",An Annotated Corpus of Arabic Tweets for Hate Speech Analysis,excluded at title and abstract,R160,not recorded,,
+R161,R161,original search,,,Proper Noun Diacritization for Arabic Wikipedia: A Benchmark Dataset,excluded at title and abstract,R161,IC2 (labelled both MSA and dialects at title and abstract),,
+R162,R162;R228,original search,R228,"R228: same paper (identical title, identical link, or title variant)",A Large and Balanced Corpus for Fine-grained Arabic Readability Assessment,included,R162,,76,BAREC
+R163,R163;R215,original search,R215,"R215: same paper (identical title, identical link, or title variant)",Commonsense Reasoning in Arab Culture,included,R163,,132,ArabCulture Commonsense
+R164,R164,original search,,,"MultiProSE: A Multi-label Arabic Dataset for Propaganda, Sentiment, and Emotion Detection",excluded at title and abstract,R164,IC2 (labelled both MSA and dialects at title and abstract),,
+R165,R165;R216,original search,R216,"R216: same paper (identical title, identical link, or title variant)",Towards the Development of Balanced Synthetic Data for Correcting Grammatical Errors in Arabic: An Approach Based on Error Tagging Model and Synthetic Data Generation Model,included,R165,,41,ArabGEC synthetic data
+R166,R166,original search,,,From Arabic Text to Puzzles: LLM-Driven Development of Arabic Educational Crosswords,included,R166,,152,Arabic-Clue-Instruct
+R167,R167;R251,original search,R251,"R251: same paper (identical title, identical link, or title variant)","Fann or Flop: A Multigenre, Multiera Benchmark for Arabic Poetry Understanding in LLMs",included,R167,,8,Fann or Flop
+R168,R168,original search,,,Egy summarize,excluded at title and abstract,R168,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R169,R169,original search,,,Egy islamic,excluded at title and abstract,R169,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R170,R170,original search,,,Multidialect QnA,excluded at title and abstract,R170,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R171,R171;R239,original search,R239,"R239: same paper (identical title, identical link, or title variant)",DEAST: A dataset for English-Arabic scientific translation and vice versa,included,R171,,72,DEAST
+R172,R172;R178;R218,original search,R178;R218,"R178: same paper (identical title, identical link, or title variant) | R218: same paper (identical title, identical link, or title variant)",The Arabic AI Fingerprint: Stylometric Analysis and Detection of Large Language Models Text,included,R172,,11,Arabic AI Fingerprint (Detection Dataset)
+R255,R174;R255,original search,R174,"R174: same paper (identical title, identical link, or title variant)",Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation,included,R255,,140,Global MMLU
+R175,R175;R290,original search,R290,"R290: same paper (identical title, identical link, or title variant)",Arabic Short-Text Dataset for Sentiment Analysis of Tourism and Leisure Events,included,R175,,60,Arabic Short-Text Dataset for Sentiment Analysis of Tourism and Leisure Events
+R176,R176;R243,original search,R243,"R243: same paper (identical title, identical link, or title variant)",“Diwan”: Constructing the Largest Annotated Corpus for Arabic Poetry,included,R176,,10,Diwan
+R177,R177;R288,original search,R288,"R288: same paper (identical title, identical link, or title variant)",Sadeed: Advancing Arabic Diacritization Through Small Language Model,excluded at full text,R177,IC2,,
+R179,R179;R253,original search,R253,"R253: same paper (identical title, identical link, or title variant)",Sacred or Synthetic? Evaluating LLM Reliability and Abstention for Religious Questions,included,R179,,56,Sacred or Synthetic?
+R180,R180,original search,,,Context-Aware Dialectal Arabic Machine Translation with Interactive Region and Register Selection,excluded at title and abstract,R180,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R181,R181,original search,,,Instruction-Guided Poetry Generation in Arabic and Its Dialects,excluded at title and abstract,R181,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R182,R182,original search,,,Legal case documents: A comprehensive dataset for Arabic natural language processing research and applications,included,R182,,149,Legal Case Documents (ALCD)
+R183,R183,original search,,,Alexandria: A Multi-Domain Dialectal Arabic Machine Translation Dataset for Culturally Inclusive and Linguistically Diverse LLMs,excluded at title and abstract,R183,IC2 (labelled both MSA and dialects at title and abstract),,
+R184,R184,original search,,,Beyond MCQ: An Open-Ended Arabic Cultural QA Benchmark with Dialect Variants,excluded at title and abstract,R184,IC2 (labelled both MSA and dialects at title and abstract),,
+R185,R185,original search,,,Parameter Efficient Fine Tuning Llama 3.1 for Answering Arabic Legal Questions: A Case Study on Jordanian Laws,included,R185,,80,Jordanian Laws QA
+R186,R186,original search,,,"Benchmarking Commercial ASR Systems on Code-Switching Speech: Arabic, Persian, and German",excluded at title and abstract,R186,IC2 (labelled both MSA and dialects at title and abstract),,
+R187,R187,original search,,,Cohesion-6K: An Arabic Dataset for Analyzing Social Cohesion and Conflict in Online Discourse,excluded at title and abstract,R187,IC2 (labelled both MSA and dialects at title and abstract),,
+R188,R188,original search,,,DIALECTALARABICMMLU: Benchmarking Dialectal Capabilities in Arabic and Multilingual Language Models,excluded at title and abstract,R188,IC2 (labelled both MSA and dialects at title and abstract),,
+R189,R189,original search,,,JobArabi: An Arabic Corpus and Analysis of Job Announcements from Social Media,excluded at title and abstract,R189,IC2 (labelled both MSA and dialects at title and abstract),,
+R190,R190,original search,,,LAILA: A Large Trait-Based Dataset for Arabic Automated Essay Scoring,excluded at title and abstract,R190,IC2 (labelled both MSA and dialects at title and abstract),,
+R191,R191,original search,,,MedAraBench: Large-Scale Arabic Medical Question Answering Dataset and Benchmark,included,R191,,4,MedAraBench
+R192,R192,original search,,,Morphemes Without Borders: Evaluating Root–Pattern Morphology in Arabic Tokenizers and LLMs,included,R192,,15,Root-Pattern Morphology Evaluation
+R193,R193,original search,,,MuDRiC: Multi-Dialect Reasoning for Arabic Commonsense Validation,excluded at title and abstract,R193,IC2 (labelled both MSA and dialects at title and abstract),,
+R194,R194,original search,,,"Nahw: A Comprehensive Benchmark of Arabic Grammar Understanding, Error Detection, Correction, and Explanation",included,R194,,113,Nahw
+R195,R195,original search,,,Are Arabic Benchmarks Reliable? QIMMA’s Quality-First Approach to LLM Evaluation,excluded at title and abstract,R195,IC2 (labelled both MSA and dialects at title and abstract),,
+R196,R196,original search,,,SAHM: A Benchmark for Arabic Financial and Shari’ah-Compliant Reasoning,included,R196,,74,SAHM
+R197,R197,original search,,,Tarab: A Multi-Dialect Corpus of Arabic Lyrics and Poetry,excluded at title and abstract,R197,IC2 (labelled both MSA and dialects at title and abstract),,
+R198,R198,original search,,,ADAB: Arabic Dataset for Automated Politeness Benchmarking - A Large-Scale Resource for Computational Sociopragmatics,excluded at title and abstract,R198,IC2 (labelled both MSA and dialects at title and abstract),,
+R199,R199,original search,,,AraREQ: A Dataset and End-to-End system for Conflict Detection and Resolution in Software Requirements,included,R199,,92,AraREQ
+R200,R200,original search,,,ArabiCCR: A commercial Arabic ruling court cases dataset with judicial decisions,included,R200,,26,ArabiCCR
+R201,R201,original search,,,MirathQA: A dataset for evaluating large language models on Hanbali Islamic inheritance reasoning tasks,included,R201,,34,MirathQA
+R202,R202,original search,,,QurSci-Onto: A Hierarchical Ontology and Dataset for Scientific Exegesis in the Quran,included,R202,,128,QurSci-Onto
+R203,R203,original search,,,Alyah ⭐️: Toward Robust Evaluation of Emirati Dialect Capabilities in Arabic LLMs,excluded at title and abstract,R203,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R204,R204,original search,,,NeoAraBERT: A Modern Foundation Model for Arabic Embeddings with Diacritics-Aware Tokenization and POS-Targeted Masking,included,R204,,3,Muradif
+R205,R205,original search,,,"4FACTORS Arabic Native-Written Sample Corpus: Modern Standard Arabic, Palestinian Levantine and Egyptian (150 items)",excluded at title and abstract,R205,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R206,R206,original search,,,Telco-GAIA: Bilingual Benchmark for Agents in Telecom Domain,included,R206,,100,Telco-GAIA
+R207,R207,original search,,,"3LM: Bridging Arabic, STEM, and Code through Benchmarking",included,R207,,64,3LM
+R210,R210,original search,,,ALHD: A Large-Scale and Multigenre Benchmark Dataset for Arabic LLM-Generated Text Detection,excluded at title and abstract,R210,IC2 (labelled both MSA and dialects at title and abstract),,
+R211,R211,original search,,,Transfer Learning-Based Automatic Sentiment Annotationof a Twitter-Based Arabic Mental Illness (AMI) Dataset,excluded at title and abstract,R211,IC2 (labelled both MSA and dialects at title and abstract),,
+R213,R213,original search,,,AI Text Detectors and the Misclassification of Slightly Polished Arabic Text,included,R213,,35,Ar-APT
+R214,R214,original search,,,Prompt Engineering Techniques for Context-dependent Text-to-SQL in Arabic,excluded at title and abstract,R214,IC2 (labelled both MSA and dialects at title and abstract),,
+R217,R217,original search,,,An Exploration of Knowledge Editing for Arabic,excluded at full text,R217,not recorded,,
+R219,R219,original search,,,ArabicSense: A Benchmark for Evaluating Commonsense Reasoning in Arabic with Large Language Models,included,R219,,104,ArabicSense
+R220,R220;R221,original search,R221,"R221: same paper (identical title, identical link, or title variant)",NileChat: Towards Linguistically Diverse and Culturally Aware LLMs for Local Communities,excluded at title and abstract,R220,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R222,R222,original search,,,Capturing Intra-Dialectal Variation in Qatari Arabic: A Corpus of Cultural and Gender Dimensions,excluded at title and abstract,R222,IC2 (labelled both MSA and dialects at title and abstract),,
+R223,R223,original search,,,Dhati+: Fine-tuned Large Language Models for Arabic Subjectivity Evaluation,excluded at title and abstract,R223,IC2 (labelled both MSA and dialects at title and abstract),,
+R225,R225,original search,,,AraLingBench A Human-Annotated Benchmark for Evaluating Arabic Linguistic Capabilities of Large Language Models,included,R225,,151,AraLingBench
+R226,R226,original search,,,AraTable: Benchmarking LLMs’ Reasoning and Understanding of Arabic Tabular Data,included,R226,,44,AraTable
+R227,R227,original search,,,Enhancing Arabic Automated Essay Scoring with Synthetic Data and Error Injection,included,R227,,127,Arabic AES Synthetic Dataset
+R229,R229;R294,original search,R294,"R294: same paper (identical title, identical link, or title variant)",Fleurs-SLU: A Massively Multilingual Benchmark for Spoken Language Understanding,included,R229,,135,Fleurs-SLU
+R230,R230,original search,,,BenchMAX: A Comprehensive Multilingual Evaluation Suite for Large Language Models,included,R230,,95,BenchMAX
+R231,R231,original search,,,Multilingual Retrieval Augmented Generation for Culturally-Sensitive Tasks: A Benchmark for Cross-lingual Robustness,included,R231,,106,BordIRLines
+R232,R232,original search,,,BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages,excluded at title and abstract,R232,IC2 (labelled both MSA and dialects at title and abstract),,
+R233,R233,original search,,,AraSim: Optimizing Arabic Dialect Translation in Children’s Literature with LLMs and Similarity Scores,excluded at title and abstract,R233,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R234,R234,original search,,,CaLMQA: Exploring culturally specific long-form question answering across 23 languages,included,R234,,53,CaLMQA
+R235,R235,original search,,,CARE: Multilingual Human Preference Learning for Cultural Awareness,included,R235,,85,CARE
+R236,R236,original search,,,CARMA: COMPREHENSIVE AUTOMATICALLY-ANNOTATED REDDIT MENTAL HEALTH DATASET FOR ARABIC,excluded at title and abstract,R236,IC2 (labelled both MSA and dialects at title and abstract),,
+R237,R237,original search,,,SIDON: FAST AND ROBUST OPEN-SOURCE MULTILINGUAL SPEECH RESTORATION FOR LARGE-SCALE DATASET CLEANSING,excluded at full text,R237,IC1 (attributed from extraction cells),,
+R240,R240,original search,,,Déjà Vu: Multilingual LLM Evaluation through the Lens of Machine Translation Evaluation,excluded at full text,R240,IC1 (attributed from extraction cells),,
+R241,R241,original search,,,A Speech-enabled Fixed-phrase Translator for Healthcare Accessibilit,excluded at title and abstract,R241,IC2 (labelled both MSA and dialects at title and abstract),,
+R244,R244,original search,,,DocHPLT: A Massively Multilingual Document-Level Translation Dataset,included,R244,,121,DocHPLT
+R245,R245,original search,,,ARE WE ON THE RIGHT WAY FOR ASSESSING DOCUMENT RETRIEVAL-AUGMENTED GENERATION?,included,R245,,137,Double-Bench
+R246,R246,original search,,,Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts,excluded at title and abstract,R246,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R247,R247,original search,,,EHSAN: Leveraging ChatGPT in a Hybrid Framework for Arabic AspectBased Sentiment Analysis in Healthcare,excluded at title and abstract,R247,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R248,R248,original search,,,Leveraging large language models for detecting and preserving emotions in quran translations,excluded at full text,R248,EC3,,
+R249,R249,original search,,,EmoHopeSpeech: An Annotated Dataset of Emotions and Hope Speech in English and Arabic,excluded at title and abstract,R249,IC2 (labelled both MSA and dialects at title and abstract),,
+R250,R250,original search,,,Will It Still Be True Tomorrow? Multilingual Evergreen Question Classification to Improve Trustworthy QA,included,R250,,126,EverGreenQA
+R252,R252,original search,,,Enhancing Multilingual LLM Pretraining with Model-Based Data Selection,excluded at title and abstract,R252,IC2 (labelled both MSA and dialects at title and abstract),,
+R254,R254,original search,,,GATmath and GATLc: Comprehensive benchmarks for evaluating Arabic large language models,included,R254,,18,GATmath & GATLc
+R256,R256,original search,,,Global PIQA: Evaluating Commonsense Reasoning Across 100+ Languages and Cultures,excluded at title and abstract,R256,IC2 (labelled both MSA and dialects at title and abstract),,
+R257,R257,original search,,,HALA Technical Report: Building Arabic-Centric Instruction & Translation Models at Scale,included,R257,,91,HALA
+R259,R259;U064,citation searching;original search,U064,"U064: HPLT v2: same title ""An Expanded Massive Multilingual Dataset for High-Performance Language Technologies"" (ACL 2025)",An Expanded Massive Multilingual Dataset for High-Performance Language Technologies (HPLT),included,U064,,192,HPLT v2
+R261,R261,original search,,,Judging Quality Across Languages: A Multilingual Approach to Pretraining Data Filtering with Language Models,excluded at full text,R261,IC1 (attributed from extraction cells),,
+R262,R262,original search,,,Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation,included,R262,,134,Kaleidoscope
+R264,R264,original search,,,"M2Lingual: Enhancing Multilingual, Multi-Turn Instruction Alignment in Large Language Models",excluded at title and abstract,R264,IC2 (labelled both MSA and dialects at title and abstract),,
+R265,R265,original search,,,M-ABSA: A Multilingual Dataset for Aspect-Based Sentiment Analysis,excluded at title and abstract,R265,IC2 (labelled both MSA and dialects at title and abstract),,
+R266,R266,original search,,,MAPS: A Multilingual Benchmark for Agent Performance and Security,excluded at title and abstract,R266,IC2 (labelled both MSA and dialects at title and abstract),,
+R267,R267,original search,,,Ma’aks: manually-curated parallel dataset for Arabic text sentiment swap,included,R267,,114,Ma’aks
+R268,R268,original search,,,MedArabiQ: Benchmarking Large Language Models on Arabic Medical Tasks,included,R268,,69,MedArabiQ
+R269,R269,original search,,,MegaWika 2: A More Comprehensive Multilingual Collection of Articles and their Sources,excluded at title and abstract,R269,IC2 (labelled both MSA and dialects at title and abstract),,
+R270,R270,original search,,,How Much Do LLMs Hallucinate across Languages? On Realistic Multilingual Estimation of LLM Hallucination,included,R270,,146,How Much Do LLMs Hallucinate across Languages?
+R271,R271,original search,,,"MIRACL-VISION: A Large, multilingual, visual document retrieval benchmark",included,R271,,123,MIRACL-VISION
+R272,R272,original search,,,MM-EVAL: A Multilingual Meta-Evaluation Benchmark for LLM-as-a-Judge and Reward Models,included,R272,,143,MM-Eval
+R273,R273,original search,,,M-RewardBench: Evaluating Reward Models in Multilingual Settings,included,R273,,86,M-RewardBench
+R274,R274,original search,,,Wasm: A Pipeline for Constructing Structured Arabic Interleaved Multimodal Corpora,excluded at title and abstract,R274,IC2 (labelled both MSA and dialects at title and abstract),,
+R275,R275,original search,,,MultiWikiQA: A Reading Comprehension Benchmark in 300+ Languages,included,R275,,141,MultiWikiQA
+R276,R276,original search,,,MVL-SIB: A Massively Multilingual Vision-Language Benchmark for Cross-Modal Topical Matching,excluded at title and abstract,R276,IC2 (labelled both MSA and dialects at title and abstract),,
+R277,R277,original search,,,NADI 2025: The First Multidialectal Arabic Speech Processing Shared Task,excluded at title and abstract,R277,IC2 (labelled both MSA and dialects at title and abstract),,
+R278,R278,original search,,,Arabic Topic Classification Corpus of the Nakba Short Stories,excluded at title and abstract,R278,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R279,R279,original search,,,Linguistic Generalizability of Test-Time Scaling in Mathematical Reasoning,included,R279,,142,MCLM
+R281,R281,original search,,,Poly-FEVER: A Multilingual Fact Verification Benchmark for Hallucination Detection in Large Language Models,included,R281,,153,Poly-FEVER
+R282,R282,original search,,,PalmX 2025: The First Shared Task on Benchmarking LLMs on Arabic and Islamic Culture,included,R282,,46,PalmX 2025
+R283,R283;R284,original search,R284,"R284: same paper (identical title, identical link, or title variant)",PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages,excluded at title and abstract,R283,IC2 (labelled both MSA and dialects at title and abstract),,
+R285,R285,original search,,,News Without Borders: Domain Adaptation of Multilingual Sentence Embeddings for Cross-lingual News Recommendation,included,R285,,155,PolyNews
+R286,R286,original search,,,"When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA",included,R286,,131,PsiloQA
+R287,R287,original search,,,Quran-Ayah-Corpus: A Multi-Reciter Arabic Quranic Speech Dataset,excluded at full text,R287,EC3,,
+R291,R291,original search,,,Beyond Cairo: Sa’idi Egyptian Arabic Literary Corpus Construction and Analysis,excluded at title and abstract,R291,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R292,R292,original search,,,SemEval-2025 Task 11: Bridging the Gap in Text-Based Emotion Detection,excluded at title and abstract,R292,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R293,R293,original search,,,SHADES: Towards a Multilingual Assessment of Stereotypes in Large Language Models,included,R293,,110,SHADES
+R295,R295,original search,,,Banyan: Improved Representation Learning with Explicit Structure,excluded at title and abstract,R295,IC2 (labelled both MSA and dialects at title and abstract),,
+R296,R296,original search,,,SMOL: Professionally translated parallel data for 115 under-represented languages,excluded at title and abstract,R296,IC2 (labelled both MSA and dialects at title and abstract),,
+R297,R297,original search,,,SpokenNativQA: Multilingual Everyday Spoken Queries for LLMs,included,R297,,198,SpokenNativQA
+R298,R298,original search,,,Mutarjim: Advancing Bidirectional Arabic-English Translation with a Small Language Model,included,R298,,94,Tarjama-25
+R301,R301,original search,,,"Tiny QA Benchmark++: Ultra-Lightweight, Synthetic Multilingual Dataset Generation & Smoke-Tests for Continuous LLM Evaluation",included,R301,,102,Tiny QA Benchmark++
+R302,R302,original search,,,How Well Do LLMs Understand Tunisian Arabic?,excluded at title and abstract,R302,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R303,R303,original search,,,"Making, not Taking, the Best of N",excluded at full text,R303,IC1 (attributed from extraction cells),,
+R304,R304,original search,,,WASIL: In-the-Wild Arabic Spoken Interactions with LLMs,excluded at title and abstract,R304,IC2 (labelled both MSA and dialects at title and abstract),,
+R305,R305,original search,,,MT24++: Expanding the Language Coverage of WMT24 to 55 Languages & Dialects,excluded at title and abstract,R305,IC2 (labelled both MSA and dialects at title and abstract),,
+R306,R306,original search,,,X-ALMA: Plug & Play Modules and Adaptive Rejection for Quality Translation at Scale,excluded at full text,R306,IC1 (attributed from extraction cells),,
+R307,R307,original search,,,XRAG: Cross-lingual Retrieval-Augmented Generation,included,R307,,107,XRAG
+R308,R308,original search,,,MedQA-MA: A Moroccan Arabic medical question-answering dataset for virtual healthcare assistants and large language models,excluded at title and abstract,R308,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R309,R309,original search,,,SmolKalam: Ensemble Quality-Filtered Translation at Scale for High Quality Arabic Post-Training Data,included,R309,,39,SmolKalam
+R310,R310,original search,,,AraEventCoref: An Arabic Event Coreference Dataset andLLM Benchmarks,included,R310,,21,AraEventCoref
+R311,R311,original search,,,ARAFA: An LLM Generated Arabic Fact-Checking Dataset,included,R311,,98,ARAFA
+R313,R313,original search,,,AraSafe: Benchmarking Safety in Arabic LLMs,excluded at title and abstract,R313,IC2 (labelled both MSA and dialects at title and abstract),,
+R314,R314,original search,,,OntologyRAG-Q: Resource Development and Benchmarking for Retrieval-Augmented Question Answering in Qur’anic Tafsir,included,R314,,7,OntologyRAG-Q
+R315,R315,original search,,,From Words to Proverbs: Evaluating LLMs’ Linguistic and Cultural Competence in Saudi Dialects with Absher,excluded at title and abstract,R315,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R316,R316,original search,,,AraSTEM: A Native Arabic Multiple Choice Question Benchmark for Evaluating LLMs Knowledge In STEM Subjects,included,R316,,115,AraSTEM
+R317,R317,original search,,,MAWARITH: A Dataset and Benchmark for Legal Inheritance Reasoning with LLMs,included,R317,,63,MAWARITH
+R318,R318,original search,,,MizanQA: A Benchmark for Multi-Answer Moroccan Legal QA,excluded at title and abstract,R318,"EC3 (Kind label Dialect; derived, decision not recorded)",,
+R319,R319,original search,,,AraHalluEval: A Fine-grained Hallucination Evaluation Framework for Arabic LLMs,included,R319,,16,AraHalluEval
+R320,R320,original search,,,WojoodRelations: Arabic Relation Extraction Corpus and Modeling,included,R320,,154,WojoodRelations
+X01,X01,extended search,,,ArabicWeb24 (documented public release),included,X01,,156,ArabicWeb24
+X02,X02,extended search,,,"Mix, MinHash, and Match: Cross-Source Agreement for Multilingual Pretraining Datasets",included,X02,,157,AraMix
+X03,X03,extended search,,,ArabicWeb-Edu: Educational Quality Data for Arabic LLM Training,included,X03,,158,ArabicWeb-Edu (seed set)
+X04,X04,extended search,,,FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language,included,X04,,159,FineWeb-2 (Arabic section)
+X05,X05,extended search,,,AMCrawl (ArabicNLP 2025) [resource name as written in the eligibility log; the paper title is not recorded],included,X05,,168,AMCrawl
+X06,X06,extended search,,,CuAra (arXiv 2510.13481) [resource name as written in the eligibility log; the paper title is not recorded],included,X06,,169,CuAra
+U001,U001,citation searching,,,1.5 Billion Words Arabic Corpus (Abu El-Khair),excluded at title and abstract,U001,IC4,,
+U002,U002,citation searching,,,A Leveled Reading Corpus of Modern Standard Arabic,excluded at title and abstract,U002,IC4,,
+U003,U003,citation searching,,,A7'ta (A7׳ta): Data on a monolingual Arabic parallel corpus for grammar checking,excluded at title and abstract,U003,IC4,,
+U004,U004,citation searching,,,ANAD: Arabic News Article Dataset,included,U004,,164,ANAD
+U005,U005,citation searching,,,"AQAD: 17,000+ Arabic Questions for Machine Comprehension of Text",not retrieved,U005,EC5,,
+U006,U006,citation searching,,,"Alhafni et al. (2023) Arabic GEC system outputs (incl. ChatGPT), EMNLP 2023",included,U006,,170,"Arabic GED labels and GEC outputs (Alhafni et al., 2023)"
+U007,U007,citation searching,,,An Arabic Dependency Treebank in the Travel Domain,excluded at title and abstract,U007,IC4,,
+U008,U008,citation searching,,,AraBench: Benchmarking Dialectal Arabic-English Machine Translation,excluded at full text,U008,IC2,,
+U010,U010,citation searching,,,AraMed: Arabic Medical Question Answering corpus,included,U010,,165,AraMed
+U011,U011,citation searching,,,AraNPCC: The Arabic Newspaper COVID-19 Corpus,included,U011,,166,AraNPCC
+U012,U012,citation searching,,,Arabic 100k Reviews,excluded at title and abstract,U012,IC4,,
+U013,U013,citation searching,,,Arabic Gigaword Fifth Edition (LDC2011T11),excluded at title and abstract,U013,IC4,,
+U014,U014,citation searching,,,Arabic Learner Corpus (ALC),excluded at title and abstract,U014,IC4,,
+U015,U015,citation searching,,,Arabic Parallel Gender Corpus v1.0,excluded at title and abstract,U015,IC4,,
+U016,U016,citation searching,,,Arabic Poem Comprehensive Dataset (APCD),excluded at title and abstract,U016,IC4,,
+U017,U017,citation searching,,,"Arabic Reading Comprehension Benchmarks Created Semiautomatically (Biltawi, Awajan, Tedmori, ACIT 2020)",excluded at full text,U017,IC5,,
+U018,U018,citation searching,,,Arabic Reading Comprehension Dataset (ARCD),excluded at title and abstract,U018,IC4,,
+U019,U019,citation searching,,,Arabic in Business and Management Corpora (ABMC),excluded at title and abstract,U019,IC4,,
+U020,U020,citation searching,,,ArabicMMLU,included,U020,,160,ArabicMMLU
+U021,U021,citation searching,,,ArabicWeb16: A New Crawl for Today's Arabic Web,excluded at title and abstract,U021,IC4,,
+U022,U022,citation searching,,,Arabic_Text_Summarization,excluded at full text,U022,IC4,,
+U023,U023,citation searching,,,Arramooz (Arabic Dictionary for Morphological Analysis),excluded at title and abstract,U023,IC4,,
+U024,U024,citation searching,,,AuFIN: Authority FINding in Arabic Twitter test collection,included,U024,,197,AuFIN
+U025,U025,citation searching,,,AuSTR: Authority Stance towards Rumors (Arabic tweets),included,U025,,172,AuSTR
+U027,U027,citation searching,,,BLEnD: A Benchmark for LLMs on Everyday Knowledge in Diverse Cultures and Languages,included,U027,,190,BLEnD
+U028,U028,citation searching,,,BRAD 1.0: Books Reviews in Arabic Dataset,excluded at title and abstract,U028,IC4,,
+U029,U029;U042,citation searching,U042,"U042: Curras + Baladi, LREC 2022 (2022.lrec-1.82); screener note ""Same paper as U042""","Baladi (Lebanese Arabic corpus, released with Curras in the Levantine Corpus)",excluded at title and abstract,U029,EC3,,
+U030,U030,citation searching,,,Basic Travel Expression Corpus (BTEC),excluded at title and abstract,U030,IC4,,
+U031,U031,citation searching,,,BorderLines,included,U031,,194,BorderLines
+U032,U032,citation searching,,,Buckwalter Arabic Morphological Analyzer Version 2.0 (LDC2004L02),excluded at title and abstract,U032,IC4,,
+U033,U033,citation searching,,,C4 (Colossal Clean Crawled Corpus); multilingual variant mC4,excluded at full text,U033,EC3,,
+U035,U035,citation searching,,,CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims,excluded at title and abstract,U035,EC3,,
+U036,U036,citation searching,,,Chinese Do-Not-Answer (CDNA),excluded at title and abstract,U036,EC3,,
+U037,U037,citation searching,,,"Classical Arabic Poetry: Classification based on Era (Orabi, El Rifai & Elnagar, 2020)",excluded at full text,U037,IC1,,
+U038,U038,citation searching,,,"Cleaned Tashkeela diacritization benchmark (Fadel et al. 2019, 'Arabic Text Diacritization Using Deep Neural Networks')",excluded at title and abstract,U038,IC4,,
+U039,U039,citation searching,,,Coptic SCRIPTORIUM,excluded at full text,U039,IC1,,
+U040,U040,citation searching,,,CulturalBench,excluded at title and abstract,U040,EC3,,
+U041,U041,citation searching,,,CultureBank,excluded at title and abstract,U041,EC3,,
+U043,U043,citation searching,,,DAWQAS: A Dataset for Arabic Why Question Answering System,excluded at title and abstract,U043,IC4,,
+U044,U044,citation searching,,,Dahoas/synthetic-instruct-gptj-pairwise (synthetic pairwise preference dataset),excluded at title and abstract,U044,EC3,,
+U045,U045,citation searching,,,DocVQA: A Dataset for VQA on Document Images,excluded at title and abstract,U045,EC3,,
+U046,U046,citation searching,,,Dronology requirements dataset (University of Notre Dame),excluded at title and abstract,U046,EC3,,
+U047,U047,citation searching,,,EAPCOUNT,excluded at title and abstract,U047,IC4,,
+U048,U048,citation searching,,,"EASC: Essex Arabic Summaries Corpus (El-Haj, Kruschwitz, Fox)",excluded at title and abstract,U048,IC4,,
+U049,U049,citation searching,,,ECQA (Explanations for CommonsenseQA),excluded at title and abstract,U049,EC3,,
+U050,U050,citation searching,,,"EmpatheticDialogues (Towards Empathetic Open-domain Conversation Models, Rashkin et al. 2019)",excluded at title and abstract,U050,EC3,,
+U051,U051,citation searching,,,FAVA / FavaBench (Fine-grained Hallucination Detection and Editing),excluded at title and abstract,U051,EC3,,
+U052,U052,citation searching,,,FEVER: Fact Extraction and VERification,excluded at title and abstract,U052,EC3,,
+U053,U053,citation searching,,,FIGNEWS 2024 Shared Task corpus (News Media Narratives / Israel War on Gaza),included,U053,,193,FIGNEWS 2024
+U054,U054,citation searching,,,FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech,excluded at full text,U054,IC1,,
+U055,U055,citation searching,,,FLORES-200 (NLLB),included,U055,,196,FLORES-101
+U056,U056,citation searching,,,Farasa WikiNews segmentation test set,excluded at title and abstract,U056,IC4,,
+U057,U057,citation searching,,,FinePDFs,included,U057,,177,FinePDFs (Arabic section)
+U058,U058,citation searching,,,FineWeb-Edu,excluded at title and abstract,U058,EC3,,
+U059,U059,citation searching,,,"GDELT: Global Database of Events, Language, and Tone (Event Database)",excluded at title and abstract,U059,IC1,,
+U060,U060,citation searching,,,GPQA: A Graduate-Level Google-Proof Q&A Benchmark,excluded at title and abstract,U060,EC3,,
+U061,U061,citation searching,,,"GRE closest-opposite questions (Mohammad, Dorr & Hirst)",excluded at title and abstract,U061,EC3,,
+U062,U062,citation searching,,,GlobalVoices parallel corpus (OPUS collection),excluded at full text,U062,IC4,,
+U063,U063,citation searching,,,HARD (Hotel Arabic-Reviews Dataset),excluded at title and abstract,U063,IC4,,
+U065,U065;U075;U084;U107;U117,citation searching,U075;U084;U107;U117,"U075: ElSahar and El-Beltagy, CICLing 2015, DOI 10.1007/978-3-319-18117-2_2 | U084: same CICLing 2015 paper | U107: same CICLing 2015 paper (DOI link form) | U117: same CICLing 2015 paper (DOI link form)",HTL - hotel reviews dataset from 'Building Large Arabic Multi-domain Resources for Sentiment Analysis',excluded at title and abstract,U065,IC4,,
+U067,U067;U161,citation searching,U161,"U161: ChatDoctor paper, arXiv 2303.14070",HealthCareMagic-100k (patient-doctor dialogues used in ChatDoctor),excluded at title and abstract,U067,EC3,,
+U068,U068,citation searching,,,Hermes-3 Dataset (Nous Research),excluded at title and abstract,U068,EC3,,
+U069,U069;U079,citation searching,U079,"U079: EvalPlus paper (HumanEval+ and MBPP+); screener note ""same paper on file""",HumanEval+ (EvalPlus: 'Is Your Code Generated by ChatGPT Really Correct?'),excluded at title and abstract,U069,EC3,,
+U070,U070,citation searching,,,IFEval (Instruction-Following Evaluation for Large Language Models),excluded at title and abstract,U070,EC3,,
+U071,U071,citation searching,,,Jamalon Arabic Books Dataset (Kaggle),excluded at title and abstract,U071,IC4,,
+U072,U072,citation searching,,,LABR: A Large Scale Arabic Book Reviews Dataset,excluded at title and abstract,U072,IC4,,
+U073,U073,citation searching,,,LK Hadith Corpus (Leeds University and King Saud University Hadith Corpus),excluded at title and abstract,U073,EC3,,
+U074,U074,citation searching,,,LaMini-instruction,excluded at title and abstract,U074,EC3,,
+U076,U076,citation searching,,,LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code,excluded at title and abstract,U076,EC3,,
+U077,U077,citation searching,,,MAFAND-MT (Masakhane Anglo & Franco African News Dataset),excluded at title and abstract,U077,EC3,,
+U078,U078,citation searching,,,"MATH-500 (500-problem test subset of MATH, from OpenAI 'Let's Verify Step by Step')",excluded at title and abstract,U078,EC3,,
+U080,U080,citation searching,,,MGSM: Multilingual Grade School Math,excluded at title and abstract,U080,EC3,,
+U081,U081,citation searching,,,MIRACL: A Multilingual Retrieval Dataset Covering 18 Diverse Languages,included,U081,,184,MIRACL
+U082,U082,citation searching,,,MMLU (Measuring Massive Multitask Language Understanding),excluded at title and abstract,U082,EC3,,
+U083,U083,citation searching,,,MMLongBench-Doc,excluded at title and abstract,U083,EC3,,
+U085,U085,citation searching,,,MT-Bench,excluded at title and abstract,U085,EC3,,
+U086,U086,citation searching,,,MUC-4 (Fourth Message Understanding Conference) corpus,excluded at title and abstract,U086,EC3,,
+U087,U087,citation searching,,,MasakhaNEWS: News Topic Classification for African languages,excluded at title and abstract,U087,EC3,,
+U088,U088,citation searching,,,Math23K,excluded at title and abstract,U088,EC3,,
+U089,U089,citation searching,,,MedMCQA,excluded at title and abstract,U089,EC3,,
+U090,U090,citation searching,,,"MedQA: 'What Disease does this Patient Have?' (medical-exam QA, incl. USMLE)",excluded at title and abstract,U090,EC3,,
+U091,U091,citation searching,,,Medical Meadow (MedAlpaca training data collection),excluded at title and abstract,U091,EC3,,
+U092,U092,citation searching,,,MedicationQA (MedInfo 2019),excluded at title and abstract,U092,EC3,,
+U093,U093,citation searching,,,"Mintaka: A Complex, Natural, and Multilingual Dataset for End-to-End Question Answering",included,U093,,185,Mintaka
+U094,U094,citation searching,,,"MultiUN: A Multilingual Corpus from United Nation Documents (Eisele & Chen, 2010)",excluded at title and abstract,U094,IC4,,
+U095,U095,citation searching,,,Natural Questions,excluded at title and abstract,U095,EC3,,
+U096,U096,citation searching,,,Nexusflow NexusRaven API/function-calling evaluation,excluded at title and abstract,U096,EC3,,
+U097,U097,citation searching,,,OPENCOSS requirements set,excluded at title and abstract,U097,EC3,,
+U098,U098,citation searching,,,OSCAR (Open Super-large Crawled Aggregated coRpus),included,U098,,191,OSCAR 22.01
+U100,U100,citation searching,,,Open Mind Common Sense (OMCS),excluded at title and abstract,U100,EC3,,
+U101,U101,citation searching,,,OpenAI MMMLU (Multilingual MMLU),excluded at title and abstract,U101,IC4,,
+U102,U102,citation searching,,,OpenITI Corpus (Open Islamicate Texts Initiative machine-readable corpus),excluded at title and abstract,U102,IC4,,
+U103,U103,citation searching,,,OpenOrca (open reproduction of Microsoft's Orca FLAN/GPT-4 augmented dataset),excluded at title and abstract,U103,EC3,,
+U104,U104,citation searching,,,OpenSubtitles2016 (OPUS),excluded at title and abstract,U104,IC4,,
+U105,U105,citation searching,,,"OpenSubtitles2018 (OPUS), English-Arabic",excluded at title and abstract,U105,IC4,,
+U106,U106,citation searching,,,PMC-LLaMA instruction data (MedC-I / pmc_llama_instructions),excluded at title and abstract,U106,EC3,,
+U108,U108,citation searching,,,PURE: A Dataset of Public Requirements Documents,excluded at title and abstract,U108,EC3,,
+U110,U110,citation searching,,,"Penn Arabic Treebank (ATB), LDC",excluded at title and abstract,U110,IC4,,
+U111,U111,citation searching,,,Penn Arabic Treebank Part 3 (ATB3); current LDC edition: Arabic Treebank Part 3 v3.2 (LDC2010T08),excluded at title and abstract,U111,IC4,,
+U112,U112,citation searching,,,Prague Arabic Dependency Treebank (PADT),excluded at title and abstract,U112,IC4,,
+U113,U113,citation searching,,,PubMedQA,excluded at title and abstract,U113,EC3,,
+U114,U114,citation searching,,,QALB: Qatar Arabic Language Bank (error-correction corpus and shared tasks),excluded at title and abstract,U114,IC4,,
+U115,U115,citation searching,,,Qabas: An Open-Source Arabic Lexicographic Database,excluded at full text,U115,IC3,,
+U116,U116;U127,citation searching,U127,"U127: RED-FM and SREDFM, ACL 2023, DOI 10.18653/v1/2023.acl-long.237; catalogue record 186 ""RED-FM / SRED-FM""",RED-FM: a Filtered and Multilingual Relation Extraction Dataset,included,U116,,186,RED-FM / SRED-FM
+U118,U118,citation searching,,,RULER: What's the Real Context Size of Your Long-Context Language Models?,excluded at title and abstract,U118,EC3,,
+U119,U119,citation searching,,,ReAlign-Alpaca (Alpaca responses reformatted by the ReAlign method),excluded at title and abstract,U119,EC3,,
+U120,U120,citation searching,,,ReadMe++,included,U120,,187,ReadMe++
+U121,U121,citation searching,,,RewardBench,excluded at title and abstract,U121,EC3,,
+U122,U122,citation searching,,,S2ORC: The Semantic Scholar Open Research Corpus,excluded at title and abstract,U122,EC3,,
+U123,U123,citation searching,,,SANAD: Single-label Arabic News Articles Dataset,excluded at title and abstract,U123,IC4,,
+U124,U124,citation searching,,,SCP-116K,excluded at title and abstract,U124,EC3,,
+U125,U125,citation searching,,,SIB-200,included,U125,,176,SIB-200
+U126,U126,citation searching,,,SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization,excluded at title and abstract,U126,EC3,,
+U128,U128,citation searching,,,Sahih Al-Bukhari dataset (Abdelghany et al. 2020),excluded at full text,U128,EC3,,
+U129,U129,citation searching,,,Saudi Arabia Real Estate (AQAR) - property listings scraped from sa.aqar.fm,excluded at title and abstract,U129,IC4,,
+U130,U130,citation searching,,,Saudi Arabia Used Cars Dataset (scraped from syarah.com),excluded at title and abstract,U130,IC4,,
+U131,U131,citation searching,,,SciFact,excluded at title and abstract,U131,EC3,,
+U132,U132,citation searching,,,SemEval-2020 Task 4: Commonsense Validation and Explanation (ComVE),excluded at title and abstract,U132,EC3,,
+U133,U133,citation searching,,,SlideVQA,excluded at title and abstract,U133,EC3,,
+U134,U134,citation searching,,,SmolTalk2,excluded at full text,U134,IC4,,
+U135,U135,citation searching,,,"Software requirement conflict/duplicate pairs (Malik et al., 2023)",excluded at title and abstract,U135,EC3,,
+U136,U136,citation searching,,,TREC 2017 LiveQA Medical Task dataset (LiveQA-Med),excluded at title and abstract,U136,EC3,,
+U137,U137,citation searching,,,Tashkeela: Novel corpus of Arabic vocalized texts,excluded at title and abstract,U137,IC4,,
+U138,U138,citation searching,,,"The Arabic Ontology (Jarrar, Applied Ontology 2021)",excluded at full text,U138,IC3,,
+U139,U139,citation searching,,,The Belebele Benchmark,included,U139,,175,Belebele
+U140,U140,citation searching,,,The BiGGen Bench: A Principled Benchmark for Fine-grained Evaluation of Language Models with Language Models,excluded at full text,U140,IC2,,
+U141,U141,citation searching,,,The Flan Collection,excluded at full text,U141,IC2,,
+U142,U142,citation searching,,,The Multilingual Corpus of World's Constitutions (MCWC),included,U142,,188,MCWC
+U143,U143,citation searching,,,"The Quran Dataset (Kaggle, imrankhan197)",excluded at title and abstract,U143,IC4,,
+U144,U144,citation searching,,,The Quranic Arabic Corpus,excluded at title and abstract,U144,IC4,,
+U145,U145,citation searching,,,"The United Nations Parallel Corpus v1.0 (Ziemski, Junczys-Dowmunt, Pouliquen)",excluded at title and abstract,U145,IC4,,
+U146,U146,citation searching,,,Tiny QA Benchmark (original 52-item English core),excluded at title and abstract,U146,EC3,,
+U147,U147,citation searching,,,TruthfulQA: Measuring How Models Mimic Human Falsehoods,excluded at title and abstract,U147,EC3,,
+U148,U148,citation searching,,,Tulu 3 SFT Mixture,excluded at title and abstract,U148,EC1,,
+U149,U149,citation searching,,,TyDi QA (Gold Passage task): A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages,included,U149,,178,TyDi QA
+U150,U150,citation searching,,,"WIT3: Web Inventory of Transcribed and Translated Talks (TED talks corpus, IWSLT)",excluded at title and abstract,U150,IC4,,
+U151,U151,citation searching,,,WMT-News (OPUS parallel corpus of WMT news test sets),excluded at title and abstract,U151,EC3,,
+U152,U152,citation searching,,,"WikiNews Arabic diacritization test set (Darwish et al., 2017)",excluded at title and abstract,U152,IC4,,
+U153,U153,citation searching,,,WildGuardTest (split of WildGuardMix),excluded at title and abstract,U153,EC3,,
+U154,U154,citation searching,,,"Word Embeddings for Arabic Sentiment Analysis datasets (Altowayan & Tao, 2016; ar-embeddings repository)",excluded at title and abstract,U154,IC4,,
+U155,U155,citation searching,,,WorldVistA EHR requirements document (commonly used via the PURE dataset),excluded at title and abstract,U155,EC3,,
+U156,U156,citation searching,,,XL-Sum (Arabic subset),included,U156,,181,XL-Sum
+U157,U157,citation searching,,,XLEL-WD: Cross-lingual Event Linking to Wikidata (event dictionary),included,U157,,189,XLEL-WD
+U158,U158,citation searching,,,XQuAD: Cross-lingual Question Answering Dataset,included,U158,,180,XQuAD
+U159,U159,citation searching,,,XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalization,excluded at title and abstract,U159,EC1,,
+U160,U160,citation searching,,,databricks-dolly-15k,excluded at title and abstract,U160,EC3,,
+U162,U162,citation searching,,,m-ArenaHard (multilingual Arena-Hard-Auto),included,U162,,195,m-ArenaHard
+U163,U163,citation searching,,,mC4 (multilingual C4),included,U163,,182,mC4
+U164,U164,citation searching,,,xP3 (Crosslingual Public Pool of Prompts),excluded at full text,U164,EC1,,
+N165,N165,citation searching,,,AlGhafa Evaluation Benchmark for Arabic Language Models,included,N165,,174,AlGhafa
+N166,N166,citation searching,,,AraTrust: An Evaluation of Trustworthiness for LLMs in Arabic,included,N166,,163,AraTrust
+N167,N167,citation searching,,,MLQA: Evaluating Cross-lingual Extractive Question Answering,included,N167,,179,MLQA
+N168,N168,citation searching,,,MADLAD-400: A Multilingual And Document-Level Large Audited Dataset,included,N168,,183,MADLAD-400
