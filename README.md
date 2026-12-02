@@ -315,3 +315,17 @@ bash run_all.sh
 Code: MIT. Catalogue, codebook, logs, and documentation: CC BY 4.0. The supporting passages are short quotations from the cited papers and remain under their authors' copyright. To add a dataset or report an error, please open an issue.
 
 Please cite the paper (see `CITATION.cff`). The publication details and DOI will be added here once available.
+
+```bibtex
+@article{202612.0219,
+	doi = {10.20944/preprints202612.0219.v1},
+	url = {https://doi.org/10.20944/preprints202612.0219.v1},
+	year = 2026,
+	month = {December},
+	publisher = {Preprints},
+	author = {Serry Sibaee and Hasan Akhras and Adel Ammar and Wadii Boulila},
+	title = {Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review Across the Data Lifecycle},
+	journal = {Preprints}
+}
+
+```
