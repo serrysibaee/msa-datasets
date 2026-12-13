@@ -1,7 +1,7 @@
 """Reporting-completeness score (nine indicators) on the recoded catalogue.
 Run from the repository root:  python3 scripts/completeness.py
 Writes completeness_stats.json and fig/rq5_completeness.(pdf|png).
-The counting unit is the RECORD (note 15). Nothing is tied to a record count.
+The counting unit is the RECORD. Nothing is tied to a record count.
 
 DEFINITIONS (the indicator functions live in msa_common.indicators)
  1 Size reported              size_rec.reported == 'yes' AND size_rec.arabic_figure_stated
@@ -22,14 +22,11 @@ DEFINITIONS (the indicator functions live in msa_common.indicators)
 
 Indicator share   = records meeting the indicator / records to which it applies; the
                     denominator is stated for every indicator ('share_detail').
-Score (new rule)  = indicators met out of those applicable to the record: integer met,
+Score             = indicators met out of those applicable to the record: integer met,
                     integer applicable, and the percentage 100 * met / applicable.
-Score (old rule)  = the previous 0 to 9 count with the previous definitions (size from
-                    sup_percode, annotation point given to 'None', variety code, access
-                    code Repo or Proj); kept under the suffix '_old_rule'.
 Complete record   = meets all applicable indicators ('all9' keeps its name; the number of
                     these with nine applicable indicators is given).
-Periods (note 17) = 2020-2023, 2024, 2025, 2026 (legacy keys keep the label '2020-23').
+Periods           = 2020-2023, 2024, 2025, 2026.
 """
 import json, statistics as st, sys, os
 from collections import Counter, defaultdict
@@ -40,7 +37,7 @@ import numpy as np
 c=json.load(open("data/catalogue.json")); by={m['ref']:m for m in c}; N=len(c)
 P=json.load(open("data/sup_percode.json"))
 qc=K.qc_sets(json.load(open("data/qc_sup.json")),c); A=K.access_sets(json.load(open("data/access_sup.json")),c)
-IND=K.indicators(by,P,qc,A); IND_OLD=K.indicators_old(by,P,qc,A); NI=len(IND)
+IND=K.indicators(by,P,qc,A); NI=len(IND)
 RO=K.role_list(c); rr=defaultdict(list)
 for r in by:
     for x in K.roles(by[r]): rr[x].append(r)
@@ -48,9 +45,8 @@ r1=lambda x,d=1: round(x,d)+0.0      # +0.0 turns -0.0 into 0.0
 # ---- per-record scores
 met={r:K.score(IND,r)[0] for r in by}; app={r:K.score(IND,r)[1] for r in by}
 pctr={r:100*met[r]/app[r] for r in by}
-old={r:K.score(IND_OLD,r)[0] for r in by}
 S={'n_records':N,'unit':'records','n_indicators':NI}
-S['definitions']={n:d for n,_,_,_,d in IND}; S['definitions_old_rule']={n:d for n,_,_,_,d in IND_OLD}
+S['definitions']={n:d for n,_,_,_,d in IND}
 # ---- indicator shares over eligible denominators
 def detail(ind,refs):
     out={}
@@ -61,19 +57,16 @@ def detail(ind,refs):
     return out
 S['share_detail']=detail(IND,list(by))
 S['share']={n:v['share'] for n,v in S['share_detail'].items()}
-S['share_old_rule']={n:v['share'] for n,v in detail(IND_OLD,list(by)).items()}
-S['share_detail_old_rule']=detail(IND_OLD,list(by))
 # size indicator: the rule used and the two alternatives
 S['size_indicator']={'used: reported and Arabic figure stated where needed':sum(1 for m in c if K.size_reported_new(m)),
                      'alternative: reported only':sum(1 for m in c if K.size_reported_only(m)),
                      'alternative: printed total':sum(1 for m in c if K.size_printed_total(m)),
-                     'old rule: sup_percode Quantity reported':sum(1 for r in by if P[str(r)]['size']=='Quantity reported'),
                      'n':N,
                      'not met under the rule used':[{'ref':m['ref'],'name':m['name']} for m in c if not K.size_reported_new(m)],
                      'met with size_rec.value null':[{'ref':m['ref'],'name':m['name']} for m in c if K.size_reported_new(m) and m['size_rec']['value'] is None]}
 S['annotation_not_applicable']={'n':sum(1 for r in by if app[r]<NI),'by_role':{x:sum(1 for r in rr[x] if app[r]<NI) for x in RO},
                                 'refs':sorted(r for r in by if app[r]<NI)}
-# ---- score, new rule
+# ---- score
 sc=list(met.values()); pc=list(pctr.values())
 S['mean']=r1(st.mean(sc),2); S['median']=st.median(sc); S['dist']=dict(sorted(Counter(sc).items()))
 S['mean_applicable']=r1(st.mean(app.values()),2)
@@ -93,13 +86,13 @@ S['mean_pct_by_role']={x:r1(st.mean(pctr[r] for r in rr[x]),1) for x in RO if rr
 S['median_pct_by_role']={x:r1(st.median(pctr[r] for r in rr[x]),1) for x in RO if rr[x]}
 def role_shares(ind):
     return {x:{n:K.pct(sum(1 for r in rr[x] if a(r) and f(r)),sum(1 for r in rr[x] if a(r))) for n,_,f,a,_ in ind} for x in RO if rr[x]}
-S['share_by_role']=role_shares(IND); S['share_by_role_old_rule']=role_shares(IND_OLD)
+S['share_by_role']=role_shares(IND)
 S['share_by_role_detail']={x:detail(IND,rr[x]) for x in RO if rr[x]}
 RAW={x:{n:(100*sum(1 for r in rr[x] if a(r) and f(r))/sum(1 for r in rr[x] if a(r)) if any(a(r) for r in rr[x]) else float('nan')) for n,_,f,a,_ in IND} for x in RO}
-per=lambda y:'2020-23' if K.period(y)=='2020-2023' else K.period(y)      # legacy label of the single binning
+per=lambda y:'2020-23' if K.period(y)=='2020-2023' else K.period(y)      # label of the first bin
 pp=defaultdict(list); ppo=defaultdict(list); ppp=defaultdict(list)
 for r in by:
-    k=per(by[r]['year']); pp[k].append(met[r]); ppo[k].append(old[r]); ppp[k].append(pctr[r])
+    k=per(by[r]['year']); pp[k].append(met[r]); ppp[k].append(pctr[r])
 PK=[per(p[:4]) for p in K.PERIODS]
 S['median_by_period']={k:st.median(pp[k]) for k in PK if pp[k]}; S['mean_by_period']={k:r1(st.mean(pp[k]),2) for k in PK if pp[k]}
 S['mean_pct_by_period']={p:r1(st.mean(ppp[per(p[:4])]),1) for p in K.PERIODS if ppp[per(p[:4])]}
@@ -107,21 +100,8 @@ S['median_pct_by_period']={p:r1(st.median(ppp[per(p[:4])]),1) for p in K.PERIODS
 S['n_by_period']={p:len(ppp[per(p[:4])]) for p in K.PERIODS}
 assert sum(S['n_by_period'].values())==N
 S['missing_8']=[(by[r]['name'],[n for n,_,f,a,_ in IND if a(r) and not f(r)]) for r in by if app[r]-met[r]==1]   # one applicable indicator missing
-# ---- score, old rule
-so=list(old.values())
-S['mean_old_rule']=r1(st.mean(so),2); S['median_old_rule']=st.median(so); S['dist_old_rule']=dict(sorted(Counter(so).items()))
-S['mean_pct_old_rule']=r1(100*st.mean(so)/NI,1)
-assert sum(S['dist_old_rule'].values())==N
-S['all9_old_rule']=sum(1 for v in so if v==NI); S['ge7_old_rule']=sum(1 for v in so if v>=7); S['le4_old_rule']=sum(1 for v in so if v<=4)
-S['all9_old_rule_list']=[{'ref':r,'name':by[r]['name']} for r in sorted(by,key=lambda r:by[r]['name'].lower()) if old[r]==NI]
-S['max_old_rule']=max(so); S['at_max_old_rule']=[by[r]['name'] for r in by if old[r]==max(so)]
-S['mean_by_role_old_rule']={x:r1(st.mean(old[r] for r in rr[x]),2) for x in RO if rr[x]}
-S['median_by_period_old_rule']={k:st.median(ppo[k]) for k in PK if ppo[k]}; S['mean_by_period_old_rule']={k:r1(st.mean(ppo[k]),2) for k in PK if ppo[k]}
-S['missing_8_old_rule']=[(by[r]['name'],[n for n,_,f,_,_ in IND_OLD if not f(r)]) for r in by if old[r]==NI-1]
-# ---- effect of the change on the role comparison (note 13a)
-# intermediate variants isolate the not-applicable rule from the changed indicator definitions:
-#   new definitions, 'None' given the annotation point, out of nine (the old treatment of 'None')
-#   new definitions, 'None' not given the point, out of nine
+# ---- effect of the not-applicable rule on the role comparison
+# variants score every record out of nine: 'None' given the annotation point, or not given it
 ann=[n for n,_,_,_,_ in IND].index('Annotation method reported')
 def variant(r,none_gets_point):
     v=sum(1 for i,(n,_,f,a,_) in enumerate(IND) if i!=ann and f(r))
@@ -132,22 +112,17 @@ for x in RO:
     if not rr[x]: continue
     g=rr[x]
     rc[x]={'n':len(g),'annotation_not_applicable':sum(1 for r in g if app[r]<NI),
-           'old_rule_mean_count':r1(st.mean(old[r] for r in g),2),'old_rule_mean_pct':r1(100*st.mean(old[r] for r in g)/NI,1),
+           
            'new_definitions_none_gets_point_mean_pct':r1(100*st.mean(variant(r,True) for r in g)/NI,1),
            'new_definitions_none_gets_no_point_mean_pct':r1(100*st.mean(variant(r,False) for r in g)/NI,1),
            'new_rule_mean_met':r1(st.mean(met[r] for r in g),2),'new_rule_mean_applicable':r1(st.mean(app[r] for r in g),2),
            'new_rule_mean_pct':r1(st.mean(pctr[r] for r in g),1)}
     # differences are taken on the unrounded means
-    rc[x]['change_pct_points_new_minus_old']=r1(st.mean(pctr[r] for r in g)-100*st.mean(old[r] for r in g)/NI,1)
-    rc[x]['effect_of_changed_definitions_pct_points']=r1(100*st.mean(variant(r,True) for r in g)/NI-100*st.mean(old[r] for r in g)/NI,1)
     rc[x]['effect_of_not_applicable_rule_pct_points']=r1(st.mean(pctr[r] for r in g)-100*st.mean(variant(r,True) for r in g)/NI,1)
 S['role_comparison']=rc
-S['role_ranking_old_rule']=sorted(rc,key=lambda x:-rc[x]['old_rule_mean_pct'])
 S['role_ranking_new_rule']=sorted(rc,key=lambda x:-rc[x]['new_rule_mean_pct'])
-_o=[100*st.mean(old[r] for r in rr[x])/NI for x in rc]; _n=[st.mean(pctr[r] for r in rr[x]) for x in rc]; _i=[100*st.mean(variant(r,True) for r in rr[x])/NI for x in rc]
-S['role_gap_max_minus_min_pct_points']={'old_rule':r1(max(_o)-min(_o),1),'new_definitions_none_gets_point':r1(max(_i)-min(_i),1),'new_rule':r1(max(_n)-min(_n),1)}
-S['records_score_changed']={'met_count_higher_than_old':sum(1 for r in by if met[r]>old[r]),'met_count_lower_than_old':sum(1 for r in by if met[r]<old[r]),
-                            'met_count_equal':sum(1 for r in by if met[r]==old[r])}
+_n=[st.mean(pctr[r] for r in rr[x]) for x in rc]; _i=[100*st.mean(variant(r,True) for r in rr[x])/NI for x in rc]
+S['role_gap_max_minus_min_pct_points']={'new_definitions_none_gets_point':r1(max(_i)-min(_i),1),'new_rule':r1(max(_n)-min(_n),1)}
 json.dump(S,open('outputs/completeness_stats.json','w'),indent=1); print(json.dumps(S,indent=1))
 # figure
 INK,INK2,GRID="#0b0b0b","#52514e","#e4e3df"

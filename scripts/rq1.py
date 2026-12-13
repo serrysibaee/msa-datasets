@@ -1,14 +1,14 @@
 """RQ1 analysis: composition of the catalogue (years, roles, channels, tasks, domains, scale)
 and the two RQ1 figures. Run from the repository root:  python3 scripts/rq1.py
 
-The counting unit is the RECORD (review note 15). Nothing is tied to a record count.
+The counting unit is the RECORD. Nothing is tied to a record count.
 
 DEFINITIONS
-Channel summary (note 15)
+Channel summary
     peer-reviewed publications = records whose channel is neither 'Preprint only' nor
     'Data repository only'; preprint-only records = channel 'Preprint only';
     repository-only releases = channel 'Data repository only'. The three sum to N.
-Scale (note 6)
+Scale
     Every scale statistic is computed from size_rec: the number is size_rec.value and
     the unit family is size_rec.unit_family. The workbook Size string is not used.
     For multilingual and bilingual records the value is the Arabic part when the source
@@ -21,14 +21,9 @@ Scale (note 6)
     the medians without them are given under 'scale_excl_scope_total'.
     The previous result (first number parsed from the workbook Size string, family
     guessed from the Unit and Size strings, cells with n >= 3 only) is kept under
-    'scale_old_rule' and 'n_with_size_old_rule'.
-Trends (note 17)
+Trends
     One period binning: 2020-2023, 2024, 2025, 2026. Every trend share is given as
-    count, n, share and a 95% Wilson interval per bin under 'trends'. The earlier
-    two-group keys (ts_share_early, ts_share_late, eb_share_late, preprint_share_2020_23,
-    preprint_share_2024_26, specialised_early, specialised_late) keep their previous
-    definition for comparison only and are listed under 'legacy_binning_keys'; they do
-    not follow the single binning and should not be cited as trends.
+    count, n, share and a 95% Wilson interval per bin under 'trends'.
 """
 import json, re, statistics, os, sys
 from collections import Counter, defaultdict
@@ -125,10 +120,8 @@ is_spec = lambda m: bool(spec & set(doms(m)))
 S["specialised"] = sum(1 for m in cat if is_spec(m))
 S["specialised_early"] = sum(1 for m in cat if is_spec(m) and int(m["year"]) <= 2023)
 S["specialised_late"] = sum(1 for m in cat if is_spec(m) and int(m["year"]) >= 2025)
-S["legacy_binning_keys"] = ["ts_share_early", "ts_share_late", "eb_share_late", "preprint_share_2020_23",
-                            "preprint_share_2024_26", "specialised_early", "specialised_late"]
 
-# ---------- trends: one binning, count / n / share / 95% Wilson interval per bin (note 17) ----------
+# ---------- trends: one binning, count / n / share / 95% Wilson interval per bin ----------
 S["period_counts"] = dict(Counter(K.period_of(m) for m in cat))
 S["period_counts"] = {p: S["period_counts"].get(p, 0) for p in K.PERIODS}
 assert sum(S["period_counts"].values()) == N
@@ -141,7 +134,7 @@ S["trends"] = {
     "task_share": {t: K.trend(cat, lambda m, t=t: m["task"] == t) for t in sorted(tc, key=lambda t: -tc[t])},
 }
 
-# ---------- scale (note 6): from size_rec only ----------
+# ---------- scale: from size_rec only ----------
 def cell(recs):
     v = [m["size_rec"]["value"] for m in recs]
     return {"n": len(v), "median": statistics.median(v), "min": min(v), "max": max(v),
@@ -179,34 +172,6 @@ S["scale_excl_scope_total"] = {"by_family": fam_x, "by_role_family": rf_x}
 S["scale_definition"] = ("size_rec.value with size_rec.unit_family; value null excluded; Arabic part for multilingual "
                          "records when stated (scope 'arabic'); medians within one unit family only")
 
-# ---------- scale, old rule (kept for the change report): first quantity parsed from the workbook string ----------
-MUL = {"k": 1e3, "thousand": 1e3, "m": 1e6, "million": 1e6, "b": 1e9, "billion": 1e9, "t": 1e12, "trillion": 1e12}
-def first_qty(s):
-    s = re.sub(r"(?i)not (verified|specified)\s*/?", " ", s).replace("\u2009", " ")
-    m = re.search(r"(\d[\d,]*\.?\d*)\s*(trillion|billion|million|thousand|[kKmMbBtT](?![a-z]))?", s)
-    if not m: return None
-    v = float(m.group(1).replace(",", ""))
-    if m.group(2): v *= MUL[m.group(2).lower()]
-    return v
-def unit_family(u, s):
-    t = (u + " " + s).lower()
-    if re.search(r"\bgb\b|\btb\b|bytes", t): return "storage"
-    if re.search(r"token|word", t) and not re.search(r"question|pair|sentence|lemma", t): return "volume"
-    if re.search(r"instruction|dialog|conversation|interaction|prompt-completion", t): return "instructions"
-    if re.search(r"question|prompt|item|instance|sample|problem|task|query|claim|test", t): return "items"
-    if re.search(r"sentence|pair", t): return "pairs"
-    if re.search(r"document|article|record|tweet|essay|dissertation|post|title|page|case|verse|ayah|file", t): return "documents"
-    return "other"
-sz = []
-for m in cat:
-    s, u = str(m.get("xl", {}).get("Size", "")), str(m.get("xl", {}).get("Unit", ""))
-    q = first_qty(s)
-    if q is None: continue
-    for r in roles(m): sz.append((r, unit_family(u, s), q, m["name"]))
-groups = defaultdict(list)
-for r, f, q, n in sz: groups[(r, f)].append(q)
-S["scale_old_rule"] = {f"{r}|{f}": {"n": len(v), "median": statistics.median(v)} for (r, f), v in groups.items() if len(v) >= 3}
-S["n_with_size_old_rule"] = len({n for _, _, _, n in sz})
 json.dump(S, open("outputs/rq1_stats.json", "w"), indent=1, default=str)
 
 # ---------- Figure A: 2x2 overview (Hajjaji-style) ----------
@@ -238,8 +203,7 @@ b.legend(handles=[Patch(color=C["PT"], label="Peer-reviewed"), Patch(color=C["IT
 b.spines[["top", "right"]].set_visible(False); b.set_xlim(0, max(vals) * 1.18)
 # (c) task families (reasoning is a separate capability flag, R3; hatched overlay = flagged records)
 c = ax[1, 0]
-torder = ["QA", "TC", "GP", "SL", "SEM", "MT", "SUM"]
-torder += sorted(t for t in tc if t not in torder)   # any other task code present in the data
+torder = sorted(tc, key=lambda t: -tc[t])   # task families sorted by record count
 tv = [tc.get(t, 0) for t in torder]
 rsn = Counter(m["task"] for m in cat if m.get("reasoning", "none") != "none")
 rv = [rsn.get(t, 0) for t in torder]
@@ -294,7 +258,7 @@ zero = [(DOM.get(k, k), RNAME[r]) for k in rows_ for r in ROLES if dr[k].get(r, 
 S["empty_cells"] = len(zero); S["empty_list"] = zero
 json.dump(S, open("outputs/rq1_stats.json", "w"), indent=1, default=str)
 print(json.dumps({k: S[k] for k in ["n_records", "year", "since2024", "role_counts", "multi_role", "eb_2025_26", "peer_reviewed",
-      "acl_anthology", "eb_preprint", "tasks", "specialised", "n_with_size", "n_with_size_old_rule", "empty_cells"]}, default=str))
+      "acl_anthology", "eb_preprint", "tasks", "specialised", "n_with_size", "empty_cells"]}, default=str))
 print(S["channel_summary_text"])
 def _f(d): return f"{d['count']}/{d['n']}" + (f" = {100*d['share']:.1f}% [{100*d['ci95_low']:.1f}, {100*d['ci95_high']:.1f}]" if d["n"] else "")
 for r in ROLES: print("trend role", r, {p: _f(v) for p, v in S["trends"]["role_share"][r].items()})
@@ -304,4 +268,3 @@ for k, v in sorted(S["scale_by_family"].items()): print("scale family", k, {x: v
 for k, v in sorted(S["scale"].items()): print("scale", k, {x: v[x] for x in ("n", "median")})
 print("scale excluded (value null):", [(e["ref"], e["name"]) for e in S["scale_excluded"]])
 print("scale, whole-resource value included (scope total):", [(e["ref"], e["name"]) for e in S["scale_scope_total_included"]])
-for k, v in sorted(S["scale_old_rule"].items()): print("scale_old_rule", k, v)

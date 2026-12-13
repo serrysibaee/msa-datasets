@@ -1,0 +1,882 @@
+[
+ {
+  "ref": 29,
+  "field": "msa_evidence.detail",
+  "old": "",
+  "new": "hedged statement noted",
+  "basis": "AuRED: an automatic language-identification figure is not evidence under the codebook; a seeded sample of the release was read (37 of 40 rows MSA). PARSEME-AR: the source rule applies in addition to the statement. Hedged statements marked.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "decision",
+  "old": "Official Saudi fiqh textbooks are the inference list material; the case statements are written problem descriptions like MAWARITH. Not shown by file.",
+  "new": "Sample: 25 of 25 cases MSA fiqh prose (descriptions and answers; occasional Quranic quotation inside explanations): above 75 percent. Sources: Saudi secondary-school Faraid textbook solutions 142, almwareeth.com 83, two fiqh books 17.",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_dialect",
+  "old": "not sampled",
+  "new": "0",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_file",
+  "old": "Mendeley 10.17632/7jhycpbdpw.4 (xlsx and csv; no per-file URL readable)",
+  "new": "Mendeley 10.17632/7jhycpbdpw.4, Mirath Dataset_final.csv (242 cases)",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_msa",
+  "old": "not sampled",
+  "new": "25",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_other",
+  "old": "",
+  "new": "0",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_seed",
+  "old": "none",
+  "new": "11",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 34,
+  "field": "sample_size",
+  "old": "none",
+  "new": "25 rows (random cases, seed 11)",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 38,
+  "field": "msa_evidence_code",
+  "old": "statement",
+  "new": "statement+sample",
+  "basis": "FineWeb-Edu-Ar: Hugging Face access conditions accepted on 2026-12-13 and a seeded sample of 40 rows read (39 MSA, 1 other).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 44,
+  "field": "msa_evidence.decision",
+  "old": "The annotated dataset (questions and statements) is MSA 20 of 20 as the authors state. The table contents, which are inp",
+  "new": "Statement (authors) and sample: questions 20 of 20 MSA; table content at least 94.2 percent MSA by characters: above 75",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 44,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 44,
+  "field": "msa_evidence.sample_dialect",
+  "old": "0 in questions; about 8 of 20 table rows colloquial (HARD hotel reviews table)",
+  "new": "HARD hotel-reviews table 1,781 characters (2.5 percent); with SA_Aqar and UsedCarsSA 5.8 percent",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 44,
+  "field": "msa_evidence.sample_msa",
+  "old": "Questions 20 of 20; table cells about 10 of 20",
+  "new": "Questions 20 of 20; tables 70,673 Arabic characters of which 94.2 percent outside the three colloquial-leaning source ta",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 44,
+  "field": "msa_evidence.sample_size",
+  "old": "Questions: 20 random read; Tables: 20 random lines read",
+  "new": "Questions: 20 random; tables actually used (Tables(40 rows only).zip, 41 CSV tables): share by Arabic characters",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 56,
+  "field": "msa_evidence.decision",
+  "old": "Questions and answers MSA in all 66 rows; the one source-quotation column is classical. MSA fields 5 of 6 per row: above",
+  "new": "Sample by characters: questions, answers and source statements are modern fiqh prose in MSA (about 100 percent), with sh",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 56,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 56,
+  "field": "msa_evidence.sample_msa",
+  "old": "66 questions and 66 answer sets (MSA fiqh register)",
+  "new": "83,992 Arabic characters in all columns, all in the modern scholarly register (the statement column is the Kuwaiti Fiqh",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 56,
+  "field": "msa_evidence.sample_other",
+  "old": "statement_original column: classical quoted text in every row",
+  "new": "short embedded hadith quotations, a small fraction of the characters",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 56,
+  "field": "msa_evidence.sample_size",
+  "old": "66 rows",
+  "new": "73 rows (first rows), share by Arabic characters",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.decision",
+  "old": "Sibling release by the same authors: MSA 24 of 25. MAWARITH files themselves not opened.",
+  "new": "Sample of the authors' own release: 30 of 30 templated case statements MSA: above 75 percent.",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.sample_file",
+  "old": "MAWARITH GitLab release not reachable on the inspection date (403). Read instead: github bouchekif/inheritance_evaluation, the same group earlie",
+  "new": "GitLab nlpresearcher/mawarith, predictions/zero_shot/*.json (the 500 test cases with their question text; raw training d",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.sample_msa",
+  "old": "24",
+  "new": "30",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.sample_other",
+  "old": "1 line quoting a Quranic verse inside a justification",
+  "new": "0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.sample_seed",
+  "old": "1",
+  "new": "7",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 63,
+  "field": "msa_evidence.sample_size",
+  "old": "120 random lines, first 25 read",
+  "new": "30 rows (random 30 of 500, seed 7)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 76,
+  "field": "msa_evidence.counts",
+  "old": "Classical sources 2,575 of 69,441 sentences = 3.7%; rule-covered modern sources (Emarati Curriculum 13,365, Hindawi 13,1",
+  "new": "Release statistics (CAMeL-Lab/BAREC-Shared-Task-2025-sent, train 54,845 sentences) by source: pre-modern or Classical so",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 76,
+  "field": "msa_evidence.decision",
+  "old": "Classical 3.7%. Rule-covered under IC2+the inference list: earlier 40,000 (curriculum, Hindawi, Wikipedia, constitutions, WikiNews, UDH",
+  "new": "Counts: MSA by sentence count at least 93.1 percent (51,069 of 54,845, counting every pre-modern, Bible, poem and subtit",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 80,
+  "field": "msa_evidence.sample_size/sample_other",
+  "old": "120 random, first 20 read; 17 legal rows / 3 rows ... not counted",
+  "new": "17 rows (...) / 0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 81,
+  "field": "msa_evidence.decision",
+  "old": "MSA strict 28 of 37 = 75.7%; MSA framed incl. mixed 32 of 37 = 86%. Above 75% on both counts but on the boundary. f",
+  "new": "Sample: 65 of 77 texts MSA (84.4 percent strict; 89.6 percent by dominant variety), 5 dialect, 3 classical, 4 mixed: abo",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 81,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 81,
+  "field": "msa_evidence.sample_dialect",
+  "old": "3 (jokes category)",
+  "new": "5 (jokes category)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 81,
+  "field": "msa_evidence.sample_msa",
+  "old": "28",
+  "new": "65",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 81,
+  "field": "msa_evidence.sample_other",
+  "old": "2 classical (poetry), 4 mixed (reviews and jokes with colloquial touches)",
+  "new": "3 classical (poetry), 4 mixed (reviews and jokes with a colloquial touch)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 81,
+  "field": "msa_evidence.sample_size",
+  "old": "37 complete texts (12 at file start, 25 at byte offset 800000)",
+  "new": "77 complete texts (12 at file start, 25 at byte offset 800000, 40 at offset 300)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 89,
+  "field": "msa_evidence_code",
+  "old": "statement",
+  "new": "statement+rule",
+  "basis": "AuRED: an automatic language-identification figure is not evidence under the codebook; a seeded sample of the release was read (37 of 40 rows MSA). PARSEME-AR: the source rule applies in addition to the statement. Hedged statements marked.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 93,
+  "field": "msa_evidence_code",
+  "old": "counts",
+  "new": "sample",
+  "basis": "AuRED: an automatic language-identification figure is not evidence under the codebook; a seeded sample of the release was read (37 of 40 rows MSA). PARSEME-AR: the source rule applies in addition to the statement. Hedged statements marked.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 94,
+  "field": "msa_evidence.decision",
+  "old": "Strict MSA 25 of 40 = 62.5%; MSA plus mixed 72.5%; Classical 27.5%. Below 75% on both counts. The reader notes the MSA/C",
+  "new": "Sample: at least 229 of 250 rows MSA (91.6 percent) on the strict reading; the first slice (offset 0) is a single religi",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 94,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 94,
+  "field": "msa_evidence.sample_msa",
+  "old": "ours: 25 + 4 mixed MSA-base (the mixed-row rule) at offset 0; 30 of 30 at offset 3000. Reviewer A: 84 MSA, 5 mixed, 1 Classical of 90.",
+  "new": "229 (at least)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 94,
+  "field": "msa_evidence.sample_other",
+  "old": "11 rows at offset 0 labelled Classical by us (scholastic fatwa prose); reviewer A labelled 1 of 90 Classical. Even count",
+  "new": "at most 21 rows of religious or legal prose first labelled classical; under the standard-register rule most of these are",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 94,
+  "field": "msa_evidence.sample_seed",
+  "old": "offset 0",
+  "new": "slices at stated offsets",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 94,
+  "field": "msa_evidence.sample_size",
+  "old": "40 at offset 0 (ours) + 30 at offset 3000 (ours, 2026-12-07) + reviewer A 90 rows at offsets 0, 2500, 4500 + reviewer B",
+  "new": "250 rows over four slices (offsets 0, 2500, 3000, 4500; two readers)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 108,
+  "field": "msa_evidence.counts",
+  "old": "",
+  "new": "Release: 5 jsonl files of 40 records each (200 records); dialect-inflected text appears only in the 40 Text_Refinement i",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 108,
+  "field": "msa_evidence.decision",
+  "old": "Across the files read MSA 48 of 70 = 69% of records, but Text Refinement is 14% of the release by size and its dialectal",
+  "new": "Counts and sample: MSA share by record at least 80 percent (160 of 200 records carry no dialect; the 40 refinement input",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 108,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 118,
+  "field": "msa_evidence.decision",
+  "old": "Strict MSA 22 of 30 = 73%; MSA-framed 29 of 30 = 97%; dialect rows 0. Same boundary type as mC4 and FinePDFs: depends on",
+  "new": "Sample (third-party copy yiyic/CulturaX_ar_train of the Arabic section; the official release is gated): 58 of 60 rows MS",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 118,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-07",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 118,
+  "field": "msa_evidence.sample_dialect",
+  "old": "0 (one mixed row holds a single colloquial quote)",
+  "new": "0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 118,
+  "field": "msa_evidence.sample_msa",
+  "old": "22 strict",
+  "new": "58 (MSA base; 50 strict)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 118,
+  "field": "msa_evidence.sample_other",
+  "old": "1 classical (hadith), 7 mixed with an MSA base (English fragments, spam, Quranic or hadith quotes, one colloquial quote)",
+  "new": "2 classical (hadith fragments)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 118,
+  "field": "msa_evidence.sample_size",
+  "old": "30 rows at offsets 1000 and 60000",
+  "new": "60 rows (30 at offsets 1000 and 60000, 30 at offset 400000)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 125,
+  "field": "msa_evidence.decision",
+  "old": "Preview 5 of 5 MSA from the same translation pipeline; the 1.3M set itself not opened.",
+  "new": "Sample of a sibling release of the same translation pipeline: 30 of 30 rows MSA; the 1.3M set itself is not released. In",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 125,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-07",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 125,
+  "field": "msa_evidence.sample_file",
+  "old": "HF BiMediX org: BiMed1.3M itself not found as a dataset; sibling eval sets (medqa-test_arabic etc.) are parquet only; 5",
+  "new": "HF BiMediX/medqa-test_arabic (sibling release of the same translation pipeline); BiMed1.3M itself is announced but not r",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 125,
+  "field": "msa_evidence.sample_msa",
+  "old": "5",
+  "new": "30",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 125,
+  "field": "msa_evidence.sample_other",
+  "old": "",
+  "new": "0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 125,
+  "field": "msa_evidence.sample_size",
+  "old": "5 preview rows (sibling release)",
+  "new": "30 rows (5 preview rows; rows 600 to 624)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 133,
+  "field": "msa_evidence.sample_size/sample_other",
+  "old": "120 random lines, first 25 read / 4 tokenised ... not counted",
+  "new": "21 rows (...) / 0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 154,
+  "field": "msa_evidence.detail",
+  "old": "",
+  "new": "hedged statement noted",
+  "basis": "AuRED: an automatic language-identification figure is not evidence under the codebook; a seeded sample of the release was read (37 of 40 rows MSA). PARSEME-AR: the source rule applies in addition to the statement. Hedged statements marked.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 162,
+  "field": "msa_evidence.decision",
+  "old": "75.8%: above 75% by 0.8 points; derived from the authors count of the dialectal part",
+  "new": "Counts: 17,411 pairs of which 4,211 dialect instructions (Sec. 3.4): MSA 13,200 = 75.8 percent; Table D.1 gives 3,968 di",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 165,
+  "field": "msa_evidence.detail",
+  "old": "",
+  "new": "hedged statement noted",
+  "basis": "AuRED: an automatic language-identification figure is not evidence under the codebook; a seeded sample of the release was read (37 of 40 rows MSA). PARSEME-AR: the source rule applies in addition to the statement. Hedged statements marked.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 171,
+  "field": "acc3.observed_availability",
+  "old": "not observed",
+  "new": "data files present",
+  "basis": "Five open releases (AraFacts, TyDi QA, MLQA, FLORES-101, LAILA) opened by H. Akhras on 2026-12-13: data files present.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "decision",
+  "old": "about 89%: above 75%",
+  "new": "Whole file: 153 of 171 rumor tweets MSA (89.5 percent), 18 dialectal; at least 10 authority tweets also dialectal: above 75 percent. The authors' 2024 journal paper on the extended AuSTR states MSA authority tweets versus dialectal user tweets.",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_date",
+  "old": "",
+  "new": "2026-11-22",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_dialect",
+  "old": "",
+  "new": "18",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_file",
+  "old": "",
+  "new": "GitHub release of the ECIR 2023 paper (rumor tweets, rumor_text column)",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_msa",
+  "old": "",
+  "new": "153",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_other",
+  "old": "",
+  "new": "0",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_seed",
+  "old": "",
+  "new": "whole file",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 172,
+  "field": "sample_size",
+  "old": "",
+  "new": "171 rows (all rumor tweets of the release)",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 177,
+  "field": "msa_evidence.decision",
+  "old": "Strict MSA 17 of 23 = 74%; MSA-framed (mixed rows have MSA base) 23 of 23; no dialect row. Above 75% on MSA-framed count",
+  "new": "Sample: 23 of 23 documents MSA by dominant variety, no dialect row (documents are long; each viewer page holds one docum",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 177,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 177,
+  "field": "msa_evidence.sample_msa",
+  "old": "17",
+  "new": "23 (MSA base; 17 without English sections or classical quotes)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 177,
+  "field": "msa_evidence.sample_other",
+  "old": "6 mixed (Arabic with English sections or classical quotes; one with Egyptian speech in quotes)",
+  "new": "0 (6 rows carry English sections or classical quotes inside an MSA document)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 178,
+  "field": "acc3.observed_availability",
+  "old": "not observed",
+  "new": "data files present",
+  "basis": "Five open releases (AraFacts, TyDi QA, MLQA, FLORES-101, LAILA) opened by H. Akhras on 2026-12-13: data files present.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 179,
+  "field": "acc3.observed_availability",
+  "old": "not observed",
+  "new": "data files present",
+  "basis": "Five open releases (AraFacts, TyDi QA, MLQA, FLORES-101, LAILA) opened by H. Akhras on 2026-12-13: data files present.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 182,
+  "field": "msa_evidence.decision",
+  "old": "Strict MSA 41 of 60 = 68%; MSA-framed about 87%; dialect-only rows 3 of 60 = 5%. Above 75% on the MSA-framed count",
+  "new": "Sample: 85 of 90 rows MSA by dominant variety (94.4 percent), 4 dialect-only rows (4.4 percent), 1 classical: above 75 p",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 182,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-06",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 182,
+  "field": "msa_evidence.sample_dialect",
+  "old": "3",
+  "new": "4",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 182,
+  "field": "msa_evidence.sample_msa",
+  "old": "41 strict; about 52 MSA-framed (11 of 15 mixed rows have an MSA base)",
+  "new": "85 (MSA base; 61 free of any foreign fragment)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 182,
+  "field": "msa_evidence.sample_other",
+  "old": "1 classical, 15 mixed (MSA with foreign passages, dialect quotes, or spam)",
+  "new": "1 classical",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 182,
+  "field": "msa_evidence.sample_size",
+  "old": "60 (20 at offsets 0, 400000, 900000)",
+  "new": "90 rows (20 at offsets 0, 400000, 900000; 30 at offset 650000)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 183,
+  "field": "msa_evidence.decision",
+  "old": "Strict MSA 10 of 15 = 67%; MSA-framed 14 of 15 = 93%; dialect rows 0. Small sample, same boundary type as mC4. Provision",
+  "new": "Sample (third-party copy ymoslem/MADLAD-Arabic-Clean of the ar clean split): 40 of 40 rows MSA by dominant variety, no d",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 183,
+  "field": "msa_evidence.sample_date",
+  "old": "2026-12-07",
+  "new": "2026-12-08",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 183,
+  "field": "msa_evidence.sample_dialect",
+  "old": "0 (one mixed row has colloquial plus English terms)",
+  "new": "0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 183,
+  "field": "msa_evidence.sample_msa",
+  "old": "10 strict",
+  "new": "40 (MSA base; 13 with Latin-script fragments)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 183,
+  "field": "msa_evidence.sample_other",
+  "old": "5 mixed with an MSA base (English or French labels, spam)",
+  "new": "0",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 183,
+  "field": "msa_evidence.sample_size",
+  "old": "15 rows at offset 50000",
+  "new": "40 rows (15 at offset 50000, 25 at offset 4000000)",
+  "basis": "Final sample readings of 8 December 2026 written into the sample fields and decision texts of thirteen records.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 196,
+  "field": "acc3.observed_availability",
+  "old": "not observed",
+  "new": "data files present",
+  "basis": "Five open releases (AraFacts, TyDi QA, MLQA, FLORES-101, LAILA) opened by H. Akhras on 2026-12-13: data files present.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "decision",
+  "old": "about 87%: above 75%",
+  "new": "Whole file: 130 of 150 rumor tweets MSA (86.7 percent), 17 clearly dialectal and 3 probable counted as dialect: above 75 percent.",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_date",
+  "old": "",
+  "new": "2026-11-23",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_dialect",
+  "old": "",
+  "new": "20",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_file",
+  "old": "",
+  "new": "GitHub Fatima-Haouari/AuFIN data/rumors.json, tweet_text (150 tweets)",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_msa",
+  "old": "",
+  "new": "130",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_other",
+  "old": "",
+  "new": "0",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_seed",
+  "old": "",
+  "new": "whole file; re-read seed 19701",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 197,
+  "field": "sample_size",
+  "old": "",
+  "new": "150 rows (all rumor tweets); re-read of 20 rows (seed 19701) on 2026-12-08: 19 MSA, 1 dialect",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "decision",
+  "old": "about 98%: above 75%",
+  "new": "Whole file: 459 of 466 questions MSA (98.5 percent), 2 clearly dialectal (one Egyptian), 5 mixed rows counted as other: above 75 percent.",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_date",
+  "old": "",
+  "new": "2026-11-24",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_dialect",
+  "old": "",
+  "new": "2",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_file",
+  "old": "",
+  "new": "HF QCRI/SpokenNativQA, Arabic test split, question field (466 questions read); re-read of 20 rows of Arabic-ASR-Azure/test (seed 19801) on 2026-12-08: 20 MSA",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_msa",
+  "old": "",
+  "new": "459",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_other",
+  "old": "",
+  "new": "5",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_seed",
+  "old": "",
+  "new": "whole file; re-read seed 19801",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 198,
+  "field": "sample_size",
+  "old": "",
+  "new": "466 rows (all Arabic questions)",
+  "basis": "Sample readings already recorded in the reading notes written into the sample fields (MirathQA, AuSTR, AuFIN, SpokenNativQA).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 211,
+  "field": "acc3.observed_availability",
+  "old": "not observed",
+  "new": "data files present",
+  "basis": "Five open releases (AraFacts, TyDi QA, MLQA, FLORES-101, LAILA) opened by H. Akhras on 2026-12-13: data files present.",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 211,
+  "field": "origin (data/origin_sup.json EXIST)",
+  "old": "not coded",
+  "new": "EXIST",
+  "basis": "Codebook rule: a record with a verified reuse link is coded under the origin \"existing datasets\" (LAILA, ACQAD).",
+  "date": "2026-12-13"
+ },
+ {
+  "ref": 224,
+  "field": "origin (data/origin_sup.json EXIST)",
+  "old": "not coded",
+  "new": "EXIST",
+  "basis": "Codebook rule: a record with a verified reuse link is coded under the origin \"existing datasets\" (LAILA, ACQAD).",
+  "date": "2026-12-13"
+ }
+]

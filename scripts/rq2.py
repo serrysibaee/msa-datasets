@@ -1,8 +1,8 @@
 """RQ2 analysis: construction, annotation, quality control. Run from the repository root:  python3 scripts/rq2.py
-The counting unit is the RECORD (note 15). Nothing is tied to a record count.
+The counting unit is the RECORD. Nothing is tied to a record count.
 
 DEFINITIONS
-Inter-annotator agreement (note 13b)
+Inter-annotator agreement
     IAA = records in the IAA list of qc_sup.json that report agreement BETWEEN annotators.
     Records in msa_common.IAA_NOT_BETWEEN_ANNOTATORS (ref 52, CASAD: Cronbach's alpha 0.804
     is an internal-consistency statistic) are removed in the script logic and reported
@@ -14,13 +14,13 @@ Inter-annotator agreement (note 13b)
 Any QC practice
     HUM | IAA | other reliability statistic | FILT | AUTO | GUID (identical to the old
     union, so a record moved out of IAA still counts as naming a QC practice).
-Insight (i) (note 13c)
+Insight (i)
     'Translated or generated' = constr in ('Tr', 'Syn'); 'native' = constr == 'Nat';
     'training data' = records without the EB role; 'benchmarks' = records with the EB role.
     For each group the script outputs the annotation breakdown and the IAA-eligible
     denominator (annot in 'Man', 'Semi'); records with annot 'None', 'Auto' or 'LLM' are
     not eligible for inter-annotator agreement.
-Trends (note 17)
+Trends
     One binning: 2020-2023, 2024, 2025, 2026; count, n, share and 95% Wilson interval per
     bin under 'trends'. 'Generated, translated or mixed' = constr in ('Tr', 'Syn', 'Mix').
 """
@@ -40,10 +40,9 @@ cat = json.load(open("data/catalogue.json")); byref = {m["ref"]: m for m in cat}
 qc_file = json.load(open("data/qc_sup.json"))
 N = len(cat)
 Q = K.qc_sets(qc_file, cat)                         # IAA with the exclusion list applied
-qc = {k: sorted(Q[k]) for k in ["IAA", "HUM", "AUTO", "FILT", "GUID"]}   # new rule (lists, as before)
+qc = {k: sorted(Q[k]) for k in ["IAA", "HUM", "AUTO", "FILT", "GUID"]}
 for k in qc_file:
     if k not in qc: qc[k] = sorted(Q[k])
-qc_old = {k: sorted(set(v) & {m["ref"] for m in cat}) for k, v in qc_file.items()}   # as stored
 INK, INK2, GRID, NRG = "#0b0b0b", "#52514e", "#e4e3df", "#b9b8b2"
 SL = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5, "axes.edgecolor": INK2,
@@ -57,12 +56,12 @@ PER = ["2020 to 2023", "2024", "2025", "2026"]
 CON = ["Nat", "Tr", "Der", "Syn", "Mix"]
 CON += sorted({m["constr"] for m in cat} - set(CON))   # any other code present
 CONL = {"Nat": "Native collection", "Tr": "Translated or adapted", "Der": "Derived from existing resources",
-        "Syn": "Synthetic or LLM-generated", "Mix": "Mixed", "NR": "Not reported"}
+        "Syn": "Synthetic or model-generated", "Mix": "Mixed", "NR": "Not reported"}
 CONC = {c: (SL + [NRG] * len(CON))[i] for i, c in enumerate(CON)}
 ANN = ["Man", "Semi", "LLM", "Auto", "None"]
 ANN += sorted({m["annot"] for m in cat} - set(ANN))   # any other code present
-ANNL = {"Man": "Manual", "Semi": "Semi-automatic", "LLM": "LLM-assisted", "Auto": "Automatic",
-        "None": "None (raw text)", "NR": "Not reported"}
+ANNL = {"Man": "Manual", "Semi": "Semi-automatic", "LLM": "Model-assisted", "Auto": "Automatic",
+        "None": "None (no label layer)", "NR": "Not reported"}
 ANNC = {c: (SL + [NRG] * len(ANN))[i] for i, c in enumerate(ANN)}
 anyq = Q["ANY"]
 def qcs(m):
@@ -77,12 +76,10 @@ S["qc_status"] = dict(Counter(qcs(m) for m in cat))
 assert sum(S["constr"].values()) == N and sum(S["annot"].values()) == N and sum(S["qc_status"].values()) == N
 S["qc_practices"] = {k: len(v) for k, v in qc.items()}
 S["qc_practices"]["OTHER_REL"] = len(Q["OTHER_REL"])
-S["qc_practices_old_rule"] = {k: len(v) for k, v in qc_old.items()}
 PRACT = ["IAA", "HUM", "AUTO", "FILT", "GUID"]
 # a record moved from IAA to 'other reliability statistic' keeps that practice in the count of practices
 S["qc_more_than_one"] = sum(1 for m in cat if sum(m["ref"] in Q[k] for k in PRACT + ["OTHER_REL"]) > 1)
 S["qc_more_than_one_excl_other_reliability"] = sum(1 for m in cat if sum(m["ref"] in Q[k] for k in PRACT) > 1)
-S["qc_more_than_one_old_rule"] = sum(1 for m in cat if sum(m["ref"] in qc_old[k] for k in PRACT) > 1)
 # non-native share per period
 nonnat = {"Tr", "Syn", "Mix"}
 pc = defaultdict(Counter)
@@ -106,7 +103,6 @@ S["anyqc_by_role"] = {r: rq[r]["Any"] / rq[r]["n"] for r in rq}
 S["anyqc_by_role_counts"] = K.by_role(cat, lambda m: qcs(m) == "Any", ROLES)
 man = [m for m in cat if m["annot"] == "Man"]
 S["iaa_among_manual"] = sum(1 for m in man if m["ref"] in Q["IAA"])
-S["iaa_among_manual_old_rule"] = sum(1 for m in man if m["ref"] in Q["IAA_RAW"])
 S["n_manual"] = len(man)
 llm = [m for m in cat if m["annot"] == "LLM"]
 S["hum_among_llm"] = sum(1 for m in llm if m["ref"] in qc["HUM"])
@@ -120,9 +116,8 @@ S["filt_among_pt"] = sum(1 for m in pt if m["ref"] in qc["FILT"])
 S["anyqc_by_constr"] = {c: (sum(1 for m in cat if m["constr"] == c and qcs(m) == "Any"), S["constr"].get(c, 0)) for c in CON}
 S["anyqc_by_annot"] = {a: (sum(1 for m in cat if m["annot"] == a and qcs(m) == "Any"), S["annot"].get(a, 0)) for a in ANN}
 
-# ---------- inter-annotator agreement: two denominators (note 13b) ----------
+# ---------- inter-annotator agreement: two denominators ----------
 in_iaa = lambda m: m["ref"] in Q["IAA"]
-in_iaa_raw = lambda m: m["ref"] in Q["IAA_RAW"]
 elig = [m for m in cat if K.iaa_eligible(m)]
 def iaa_block(recs, pred):
     e = [m for m in recs if K.iaa_eligible(m)]
@@ -132,12 +127,10 @@ def iaa_block(recs, pred):
 S["iaa"] = {
     "definition": "agreement between annotators only; eligible = annot in ('Man', 'Semi')",
     "excluded_from_iaa": {str(r): {"name": n, "reason": why} for r, (n, why) in K.IAA_NOT_BETWEEN_ANNOTATORS.items() if r in Q["OTHER_REL"]},
-    "n_iaa": len(Q["IAA"]), "n_iaa_old_rule": len(Q["IAA_RAW"]),
+    "n_iaa": len(Q["IAA"]),
     "n_eligible": len(elig), "eligible_by_annot": dict(Counter(m["annot"] for m in elig)),
     "overall": iaa_block(cat, in_iaa),
-    "overall_old_rule": iaa_block(cat, in_iaa_raw),
     "by_role": {r: iaa_block([m for m in cat if r in roles(m)], in_iaa) for r in ROLES},
-    "by_role_old_rule": {r: iaa_block([m for m in cat if r in roles(m)], in_iaa_raw) for r in ROLES},
     "by_annot": {a: K.share_ci(sum(1 for m in cat if m["annot"] == a and in_iaa(m)), S["annot"].get(a, 0)) for a in ANN},
     "by_constr": {c: K.share_ci(sum(1 for m in cat if m["constr"] == c and in_iaa(m)), S["constr"].get(c, 0)) for c in CON},
     "by_constr_eligible": {c: K.share_ci(sum(1 for m in elig if m["constr"] == c and in_iaa(m)), sum(1 for m in elig if m["constr"] == c)) for c in CON},
@@ -145,7 +138,7 @@ S["iaa"] = {
 S["other_reliability_statistic"] = [{"ref": r, "name": byref[r]["name"], "annot": byref[r]["annot"], "role": byref[r]["role"],
                                      "statistic": K.IAA_NOT_BETWEEN_ANNOTATORS[r][1]} for r in sorted(Q["OTHER_REL"])]
 
-# ---------- insight (i): eligible denominators (note 13c) ----------
+# ---------- insight (i): eligible denominators ----------
 def grp(recs):
     e = [m for m in recs if K.iaa_eligible(m)]
     ab = Counter(m["annot"] for m in recs)
@@ -165,7 +158,7 @@ S["insight_i"] = {
     "native": {"all": grp(nat), "benchmarks": grp([m for m in nat if isEB(m)]), "training_data": grp([m for m in nat if not isEB(m)])},
 }
 
-# ---------- trends: one binning with Wilson intervals (note 17) ----------
+# ---------- trends: one binning with Wilson intervals ----------
 S["period_counts"] = {p: sum(1 for m in cat if K.period_of(m) == p) for p in K.PERIODS}
 assert sum(S["period_counts"].values()) == N
 S["trends"] = {
@@ -261,8 +254,8 @@ for ci, t in enumerate(["Construction method", "Annotation method", "Quality con
 ax.set_xlim(-0.75, 2.75); ax.set_ylim(H + 2, -9); ax.axis("off")
 fig.savefig("outputs/fig/rq2_flow.pdf", bbox_inches="tight"); fig.savefig("outputs/fig/rq2_flow.png", dpi=170, bbox_inches="tight")
 
-for k in ["constr", "annot", "qc_status", "qc_practices", "qc_practices_old_rule", "qc_more_than_one", "nonnative_share", "synmix_2025",
-          "synmix_total", "llm_2025", "iaa_among_manual", "iaa_among_manual_old_rule", "hum_among_llm", "hum_among_synmix", "check_among_tr",
+for k in ["constr", "annot", "qc_status", "qc_practices", "qc_more_than_one", "nonnative_share", "synmix_2025",
+          "synmix_total", "llm_2025", "iaa_among_manual", "hum_among_llm", "hum_among_synmix", "check_among_tr",
           "filt_among_pt", "anyqc_by_role", "anyqc_by_constr", "anyqc_by_annot", "constr_by_role", "annot_by_role", "annot_by_period",
           "other_reliability_statistic"]:
     print(k, S[k])

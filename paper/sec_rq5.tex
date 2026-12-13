@@ -1,0 +1,38 @@
+\section{RQ5: Availability, licensing, and reuse readiness}
+\label{sec:rq5}
+
+Availability is reported as three separate fields, because a paper that names a location, a location whose files are present, and an access condition that allows download are three different facts (Table~\ref{tab:rq5_access3}). A location of the data is identified by the paper or the authors' card for 157 records (89.7 percent; this set differs from the 157 records whose availability was observed below, since 12 observed locations were found by the reviewers rather than given by the paper, and 12 identified locations were not observed); 17 papers state that the data are or will be available without giving a location, and for one the paper and the release could not be matched. The access conditions are open for 136 records (77.7 percent), gated by an automatic click-through for 8, by a registration or form for 10, and on request for 3; 4 releases are open only under a restrictive licence, and 14 papers state no condition. The availability of the files was observed at the release for 157 records between 3 November and 13 December 2026: data files were present for 147 records, the location was reachable but held no data files for 7, and the location was unreachable for 3; the remaining 18 records (10.3 percent) were not observed because the release is behind a registration, a form, or a request (10), the paper gives no location (3), or the download target on the location page was not recorded (5) (Section~\ref{sec:verification}). Two figures therefore describe retrievability and should not be confused: data files were found for 147 records (84.0 percent) counting every location the reviewers reached, including 11 locations not given by the paper, whereas 136 records (77.7 percent) have both an identified location and files present at it, which is the condition used in the funnel below.
+
+\input{tables/tab_rq5_access3}
+
+\subsection{Licences, versions, and splits}
+
+A standard licence (a Creative Commons, Apache, MIT, or similar public licence) applies to 96 records (54.9 percent), but it is stated in the paper for only 29 (16.6 percent); for 67 records it appears only in the repository named by the paper. Twenty-one records carry non-standard or vague terms, and for 58 records (33.1 percent) no licence was found in the paper or the release (Table~\ref{tab:rq5_access}). A version identifier (a version number, an edition year, or a dated release) is given for 45 records (25.7 percent); 5 releases are continuously updated without an identifier, and 125 (71.4 percent) carry no version information. A persistent identifier of the data release (a DOI or handle at Zenodo, Hugging Face, Mendeley Data, Kaggle, or LINDAT) exists for 17 records (9.7 percent). Split information is given for 98 records (56.0 percent): 77 release multiple named splits, 16 a single split, and 5 define cross-validation folds; 77 records (44.0 percent) give no split, which is expected for pre-training corpora (3 of 19 give one) but less so for benchmarks (70 of 105 give one) and task-specific datasets (64 of 92).
+
+\input{tables/tab_rq5_access}
+
+\subsection{Reuse readiness}
+
+The funnel in Figure~\ref{fig:rq5}a applies the four conditions in sequence to the 157 records whose availability was observed: 136 (86.6 percent) have an identified location with files present, 92 of these (58.6 percent) also have a standard licence, 61 (38.9 percent) also give split information, and 20 (12.7 percent) also carry a version identifier. Over all 175 records the same stages are 136, 92, 61, and 20 (77.7, 52.6, 34.9, and 11.4 percent); the records not observed are counted as not meeting the first stage, so the two denominators bound the result. The 20 records that meet all four conditions are listed in Table~\ref{tab:readiness_all4}: counting each record under every role it holds, 15 hold the benchmark role, 12 the task-specific role, 2 are pre-training corpora, and 1 is an instruction-tuning dataset, and 11 of the 20 were published in 2025 or 2026. The conditions fall away at different stages for different roles (Figure~\ref{fig:rq5}b): pre-training corpora have an identified location (17 of 19) and often a version (9 of 19) but rarely a split (3 of 19); benchmarks and task-specific datasets have locations (96 of 105 and 82 of 92) and splits (70 and 64), but standard licences for only 66 and 45 of them and versions for 22 and 26.
+
+\input{tables/tab_readiness_all4}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/rq5_readiness.pdf}
+\caption{Reuse readiness: (a) the four conditions applied in sequence to the 157 records whose availability was observed; (b) each condition by lifecycle role.}
+\label{fig:rq5}
+\end{figure}
+
+Over time, the location, the files, and the licence improve while the version does not: an identified location with files present rises from 59.6 percent of the records of 2020 to 2023 (28 of 47) to 93.5 percent in 2025 (58 of 62) and 84.0 percent in 2026 (21 of 25), and a standard licence from 34.0 percent (16 of 47) to 69.4 percent in 2025 (43 of 62) and 60.0 percent in 2026 (15 of 25); split information stays between 48.0 and 59.7 percent, a version identifier falls from 29.8 percent (14 of 47) to 25.8 percent in 2025 (16 of 62) and 16.0 percent in 2026 (4 of 25), and a persistent identifier rises from 1 record of 47 to 9 of 62 in 2025 and 4 of 25 in 2026.
+
+\subsection{Reporting completeness}
+
+Nine reporting indicators, drawn from the five research questions, were scored for every record: size reported, construction method reported, annotation method reported (applicable to the 160 records with a label layer), a quality-control practice named, the source identifies MSA, the source of the text named concretely (a specific corpus, site, institution, or dataset rather than a generic description, which is stricter than the origin category of Table~\ref{tab:rq4_origins}), a data location identified, a standard licence, and split information. Figure~\ref{fig:complete}a gives the share of records meeting each indicator by role, and Figure~\ref{fig:complete}b the distribution of the score. The construction method is reported by every record and the size by 172 of 175, the annotation method by 159 of the 160 records to which it applies, and a quality-control practice by 161; the indicators that fail most often are the identification of MSA (62 of 175), a standard licence (96), and split information (98). The records meet 7.0 of the applicable indicators on average (78.9 percent; median 77.8 percent); 18 records (10.3 percent) meet every applicable indicator, 120 meet at least seven, and 8 meet four or fewer. Pre-training corpora score lowest (73.2 percent on average), mainly for the split and the variety, and the three other roles score between 80.2 and 82.1 percent.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/rq5_completeness.pdf}
+\caption{Reporting completeness: (a) share of records meeting each indicator, by lifecycle role (the annotation indicator is scored over the records to which it applies); (b) number of indicators met per record.}
+\label{fig:complete}
+\end{figure}

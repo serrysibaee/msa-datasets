@@ -1,0 +1,31 @@
+{
+ "identified": 498,
+ "identified_by": {
+  "search": 329,
+  "citation": 169
+ },
+ "duplicates": 48,
+ "screened": 450,
+ "excluded_title_abstract": 183,
+ "excluded_title_abstract_by_criterion": {
+  "EC3": 130,
+  "not": 6,
+  "IC4": 44,
+  "IC1": 1,
+  "EC1": 2
+ },
+ "reports_sought": 267,
+ "not_retrieved": 0,
+ "assessed": 267,
+ "excluded_full_text": 92,
+ "excluded_full_text_by_criterion": {
+  "IC2": 59,
+  "EC1": 6,
+  "EC3": 10,
+  "IC4": 4,
+  "IC1": 10,
+  "IC5": 1,
+  "IC3": 2
+ },
+ "included": 175
+}

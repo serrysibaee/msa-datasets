@@ -1,0 +1,110 @@
+%% Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle
+%% ACM Computing Surveys. Build for the page count: \documentclass[acmsmall,screen,review]{acmart}
+%% Build for submission (single column): \documentclass[manuscript,screen,review]{acmart}
+\documentclass[acmsmall,screen,review]{acmart}
+
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{pifont}
+\newcommand{\cmark}{\ding{51}}
+\newcommand{\xmark}{\ding{55}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\AtBeginDocument{%
+  \providecommand\BibTeX{{\normalfont B\kern-0.5em{\scshape i\kern-0.25em b}\kern-0.8em\TeX}}}
+
+\setcopyright{acmlicensed}
+\copyrightyear{2026}
+\acmYear{2026}
+\acmDOI{XXXXXXX.XXXXXXX}
+\acmJournal{CSUR}
+\acmVolume{1}
+\acmNumber{1}
+\acmArticle{1}
+\acmMonth{12}
+
+\citestyle{acmnumeric}
+
+\begin{document}
+
+\title{Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle}
+
+\author{Serry Sibaee}
+\orcid{0009-0009-5649-4111}
+\authornote{Corresponding author.}
+\email{ssibaee@psu.edu.sa}
+\affiliation{%
+  \institution{Robotics and Internet of Things Laboratory (RIOTU), Prince Sultan University}
+  \city{Riyadh}
+  \country{Saudi Arabia}}
+
+\author{Hasan Akhras}
+\orcid{0009-0005-6775-547X}
+\email{hasanakhras3@outlook.com}
+\affiliation{%
+  \institution{Robotics and Internet of Things Laboratory (RIOTU), Prince Sultan University}
+  \city{Riyadh}
+  \country{Saudi Arabia}}
+
+\author{Adel Ammar}
+\orcid{0000-0003-0795-132X}
+\email{aammar@psu.edu.sa}
+\affiliation{%
+  \institution{Robotics and Internet of Things Laboratory (RIOTU), Prince Sultan University}
+  \city{Riyadh}
+  \country{Saudi Arabia}}
+
+\author{Wadii Boulila}
+\orcid{0000-0003-2133-0757}
+\email{wboulila@psu.edu.sa}
+\affiliation{%
+  \institution{Robotics and Internet of Things Laboratory (RIOTU), Prince Sultan University}
+  \city{Riyadh}
+  \country{Saudi Arabia}}
+
+\renewcommand{\shortauthors}{Sibaee et al.}
+
+\begin{abstract}
+Modern Standard Arabic (MSA) datasets underpin every stage of Arabic language-model building, yet they are scattered and rarely compared. Following PRISMA 2020, this review screened 450 records and catalogued 175 Arabic dataset records (2020 to 2026) assessed for MSA coverage against recorded evidence. Records are organised by lifecycle role and analysed for trends, construction and quality control, variety documentation, provenance, and reuse readiness. Benchmarks lead the recent growth, although task-specific datasets lead among records whose authors document the variety; translated and multilingual releases rarely document their Arabic section; and licences, splits, versions, and agreement statistics remain the main reporting gaps.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+   <concept>
+       <concept_id>10010147.10010178.10010179</concept_id>
+       <concept_desc>Computing methodologies~Natural language processing</concept_desc>
+       <concept_significance>500</concept_significance>
+       </concept>
+   <concept>
+       <concept_id>10002951.10003227.10003351</concept_id>
+       <concept_desc>Information systems~Data mining</concept_desc>
+       <concept_significance>100</concept_significance>
+       </concept>
+ </ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Computing methodologies~Natural language processing}
+\ccsdesc[100]{Information systems~Data mining}
+
+\keywords{Modern Standard Arabic, datasets, systematic review, pre-training corpora, instruction tuning, benchmarks, data provenance, reusability}
+
+\maketitle
+
+\input{sec_intro}
+\input{sec_methods}
+\input{sec_rq1}
+\input{sec_rq2}
+\input{sec_rq3}
+\input{sec_rq4}
+\input{sec_rq5}
+\input{sec_discussion}
+\input{sec_conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs_methods,refs_datasets}
+
+\end{document}

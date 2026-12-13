@@ -6,14 +6,11 @@ q1  Does the source identify MSA in the released data?  'yes' | 'partly' | 'no'
 q2  Are other varieties present?  'yes, stated' | 'yes, evident' | 'no, stated' | 'not stated'
 q3  Can users distinguish the varieties in the record (for a multilingual resource, in its Arabic section)?
     'yes' | 'no' | 'not determined' | 'not applicable'
-Names MSA (new rule)   : q1 in ('yes', 'partly'); always reported with the split
+Names MSA              : q1 in ('yes', 'partly'); always reported with the split
                          yes / partly / no.
-Names MSA (old rule)   : variety code in ('MSA', 'MSA+V', 'MSA+L'); kept under '_old_rule'.
-Separation (new rule)  : q3, reported next to q2 (cross-table q2 x q3).
-Separation (old rule)  : variety code == 'MSA+V' (names MSA alongside another Arabic
-                         variety); kept under '_old_rule'.
-Tiers                  : msa_tier as coded (corrected tiers).
-Trends (note 17)       : one binning 2020-2023, 2024, 2025, 2026; count, n, share and
+Separation             : q3, reported next to q2 (cross-table q2 x q3).
+Evidence               : msa_evidence_code (statement / counts / rule / sample).
+Trends       : one binning 2020-2023, 2024, 2025, 2026; count, n, share and
                          95% Wilson interval per bin.
 """
 import json, os, sys
@@ -35,7 +32,6 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5, "axes.edgec
 V = K.variety_class
 roles = K.roles
 ROLES = K.role_list(cat)
-named = set(K.NAMED_OLD)
 c = Counter(V(m) for m in cat)
 q1 = lambda m: m["var3"]["q1"]; q2 = lambda m: m["var3"]["q2"]; q3 = lambda m: m["var3"]["q3"]
 
@@ -50,20 +46,12 @@ for k in ("variety", "q1", "q2", "q3"):
 S["names_msa"] = K.share_ci(sum(1 for m in cat if K.names_msa(m)), N)
 S["names_msa"]["yes"] = S["q1"]["yes"]["count"]; S["names_msa"]["partly"] = S["q1"]["partly"]["count"]; S["names_msa"]["no"] = S["q1"]["no"]["count"]
 S["names_msa_yes_only"] = K.share_ci(S["q1"]["yes"]["count"], N)
-S["names_msa_old_rule"] = K.share_ci(sum(1 for m in cat if K.names_msa_old(m)), N)
-S["names_msa_new_vs_old"] = {f"new {a} | old {b}": sum(1 for m in cat if K.names_msa(m) == (a == "named") and K.names_msa_old(m) == (b == "named"))
-                             for a in ("named", "not named") for b in ("named", "not named")}
-assert sum(S["names_msa_new_vs_old"].values()) == N
-S["names_msa_changed"] = {"named under the new rule only": sorted(m["ref"] for m in cat if K.names_msa(m) and not K.names_msa_old(m)),
-                          "named under the old rule only": sorted(m["ref"] for m in cat if not K.names_msa(m) and K.names_msa_old(m))}
 def split_q1(recs):
     k = Counter(q1(m) for m in recs); n = len(recs)
     d = K.share_ci(k["yes"] + k["partly"], n); d.update({"yes": k["yes"], "partly": k["partly"], "no": k["no"]}); return d
 S["names_msa_by_role"] = {r: split_q1([m for m in cat if r in roles(m)]) for r in ROLES}
-S["names_msa_by_role_old_rule"] = K.by_role(cat, K.names_msa_old, ROLES)
 S["names_msa_by_period"] = {p: split_q1([m for m in cat if K.period_of(m) == p]) for p in K.PERIODS}
-S["names_msa_by_period_old_rule"] = K.trend(cat, K.names_msa_old)
-S["names_msa_by_tier"] = {t: split_q1([m for m in cat if m["msa_tier"] == t]) for t in K.counts(cat, lambda m: m["msa_tier"], K.TIER_ORDER)}
+S["names_msa_by_evidence_group"] = {g: split_q1([m for m in cat if K.evidence_group(m) == g]) for g in K.EVIDENCE_GROUPS}
 # separation
 S["separation"] = {"definition": "q3: can users distinguish varieties in the record (for a multilingual resource, in its Arabic section)", "q3": S["q3"],
                    "q3_yes": K.share_ci(S["q3"]["yes"]["count"], N),
@@ -71,27 +59,28 @@ S["separation"] = {"definition": "q3: can users distinguish varieties in the rec
 n_other = S["separation"]["other_varieties_present"]["count"]
 S["separation"]["q3_yes_among_other_varieties_present"] = K.share_ci(
     sum(1 for m in cat if q2(m) in ("yes, stated", "yes, evident") and q3(m) == "yes"), n_other)
-S["separation_old_rule"] = K.share_ci(c["MSA+V"], N)
 S["q2_by_q3"] = {a: {b: sum(1 for m in cat if q2(m) == a and q3(m) == b) for b in K.counts(cat, q3, K.Q3_ORDER)} for a in K.counts(cat, q2, K.Q2_ORDER)}
 S["q1_by_q2"] = {a: {b: sum(1 for m in cat if q1(m) == a and q2(m) == b) for b in K.counts(cat, q2, K.Q2_ORDER)} for a in K.counts(cat, q1, K.Q1_ORDER)}
 S["q1_by_q3"] = {a: {b: sum(1 for m in cat if q1(m) == a and q3(m) == b) for b in K.counts(cat, q3, K.Q3_ORDER)} for a in K.counts(cat, q1, K.Q1_ORDER)}
 assert sum(v for d in S["q2_by_q3"].values() for v in d.values()) == N
 S["q3_by_role"] = {r: K.counts([m for m in cat if r in roles(m)], q3, K.Q3_ORDER) for r in ROLES}
 S["q2_by_role"] = {r: K.counts([m for m in cat if r in roles(m)], q2, K.Q2_ORDER) for r in ROLES}
-# tiers
-S["tiers"] = K.with_shares(K.counts(cat, lambda m: m["msa_tier"], K.TIER_ORDER), N)
-assert sum(v["count"] for v in S["tiers"].values()) == N
-S["tiers_by_role"] = {r: K.counts([m for m in cat if r in roles(m)], lambda m: m["msa_tier"], K.TIER_ORDER) for r in ROLES}
-S["tier_by_variety"] = {t: dict(Counter(V(m) for m in cat if m["msa_tier"] == t)) for t in S["tiers"]}
+# MSA evidence: every record is included with MSA above 75 percent of its Arabic text; this is the kind of evidence
+S["evidence_codes"] = K.with_shares(K.counts(cat, K.evidence_code, K.EVIDENCE_ORDER), N)
+assert sum(v["count"] for v in S["evidence_codes"].values()) == N
+S["evidence_kinds"] = {k: K.share_ci(sum(1 for m in cat if k in K.evidence_kinds(m)), N) for k in K.EVIDENCE_KINDS}
+S["evidence_groups"] = K.with_shares(K.counts(cat, K.evidence_group, K.EVIDENCE_GROUPS), N)
+S["evidence_groups_by_role"] = {r: K.counts([m for m in cat if r in roles(m)], K.evidence_group, K.EVIDENCE_GROUPS) for r in ROLES}
+S["evidence_third_party_copy"] = K.share_ci(sum(1 for m in cat if str(m.get("msa_evidence_third_party_copy", "")).startswith("yes")), N)
+S["evidence_group_by_variety"] = {g: dict(Counter(V(m) for m in cat if K.evidence_group(m) == g)) for g in K.EVIDENCE_GROUPS}
 S["multilingual_records"] = K.share_ci(sum(1 for m in cat if K.is_multilingual(m)), N)
 S["trends"] = {
     "names_msa_share": K.trend(cat, K.names_msa),
     "names_msa_yes_only_share": K.trend(cat, lambda m: q1(m) == "yes"),
-    "names_msa_share_old_rule": K.trend(cat, K.names_msa_old),
     "other_varieties_present_share": K.trend(cat, lambda m: q2(m) in ("yes, stated", "yes, evident")),
     "distinguishable_share_q3_yes": K.trend(cat, lambda m: q3(m) == "yes"),
-    "verified_or_inferred_tier_share": K.trend(cat, lambda m: m["msa_tier"] in ("Verified", "Inferred")),
-    "uncertain_tier_share": K.trend(cat, lambda m: m["msa_tier"] == "Uncertain"),
+    "evidence_by_authors_share": K.trend(cat, lambda m: K.evidence_group(m) == "authors"),
+    "evidence_sample_present_share": K.trend(cat, lambda m: "sample" in K.evidence_kinds(m)),
     "multilingual_share": K.trend(cat, K.is_multilingual),
 }
 S["period_counts"] = {p: sum(1 for m in cat if K.period_of(m) == p) for p in K.PERIODS}
@@ -153,11 +142,10 @@ fig.savefig("outputs/fig/rq3_variety.pdf", bbox_inches="tight"); fig.savefig("ou
 
 def _f(d): return f"{d['count']}/{d['n']}" + (f" = {100*d['share']:.1f}% [{100*d['ci95_low']:.1f}, {100*d['ci95_high']:.1f}]" if d["n"] else "")
 print("ok", dict(c))
-print("q1", {k: v["count"] for k, v in S["q1"].items()}, "| names MSA (yes + partly)", _f(S["names_msa"]), "| old rule", _f(S["names_msa_old_rule"]))
-print("new vs old", S["names_msa_new_vs_old"])
+print("q1", {k: v["count"] for k, v in S["q1"].items()}, "| names MSA (yes + partly)", _f(S["names_msa"]))
 print("q2", {k: v["count"] for k, v in S["q2"].items()}); print("q3", {k: v["count"] for k, v in S["q3"].items()})
 print("q2 x q3", S["q2_by_q3"])
-print("separation old rule (MSA+V)", _f(S["separation_old_rule"]), "| q3 yes", _f(S["separation"]["q3_yes"]))
-print("tiers", {k: v["count"] for k, v in S["tiers"].items()})
-for r in ROLES: print("names MSA", r, _f(S["names_msa_by_role"][r]), {k: S["names_msa_by_role"][r][k] for k in ("yes", "partly", "no")}, "| old", _f(S["names_msa_by_role_old_rule"][r]))
-for p in K.PERIODS: print("names MSA", p, _f(S["names_msa_by_period"][p]), {k: S["names_msa_by_period"][p][k] for k in ("yes", "partly", "no")}, "| old", _f(S["names_msa_by_period_old_rule"][p]))
+print("q3 yes", _f(S["separation"]["q3_yes"]))
+print("evidence groups", {k: v["count"] for k, v in S["evidence_groups"].items()}, "| kinds", {k: v["count"] for k, v in S["evidence_kinds"].items()})
+for r in ROLES: print("names MSA", r, _f(S["names_msa_by_role"][r]), {k: S["names_msa_by_role"][r][k] for k in ("yes", "partly", "no")})
+for p in K.PERIODS: print("names MSA", p, _f(S["names_msa_by_period"][p]), {k: S["names_msa_by_period"][p][k] for k in ("yes", "partly", "no")})

@@ -1,0 +1,62 @@
+%% Online supplement to: Modern Standard Arabic Datasets in the Foundation-Model Era:
+%% A Systematic Review across the Data Lifecycle (ACM Computing Surveys). Not part of the 35-page limit.
+\documentclass[acmsmall,screen,review,nonacm]{acmart}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{pifont}
+\newcommand{\cmark}{\ding{51}}
+\newcommand{\xmark}{\ding{55}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\citestyle{acmnumeric}
+\makeatletter\def\NAT@cmprs{\z@}\makeatother % list every citation number (no ranges written with a dash)
+\settopmatter{printacmref=false}
+\setcopyright{none}
+
+\begin{document}
+\title{Online Supplement: Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle}
+\author{Serry Sibaee}
+\author{Hasan Akhras}
+\author{Adel Ammar}
+\author{Wadii Boulila}
+\affiliation{%
+  \institution{Robotics and Internet of Things Laboratory (RIOTU), Prince Sultan University}
+  \city{Riyadh}
+  \country{Saudi Arabia}}
+\renewcommand{\shortauthors}{Sibaee et al.}
+\begin{abstract}
+This supplement accompanies the review and lists the full catalogue of the 175 records with their references, the per-record documentation codes and the reuse links, the records excluded at full text, the PRISMA 2020 checklist, and the extended versions of the tables of Sections 5 to 8 with the references of every row. Table, figure, and reference numbers in this supplement are its own: its reference list covers every record of the catalogue and is numbered from 1, independently of the reference list of the main text, which refers to the supplement by name. The catalogue, the screening ledger, the codebook, and the scripts are released in the repository named in the main text.
+\end{abstract}
+\maketitle
+
+\input{supp/catalogue}
+\clearpage
+\input{supp/appendix_sup}
+\clearpage
+
+\section{Records excluded at full text}
+\label{app:excluded}
+\input{supp/tab_excluded_fulltext}
+\clearpage
+
+
+\section{PRISMA 2020 checklist}
+\label{app:prisma}
+\input{supp/prisma_checklist}
+\clearpage
+
+\section{Extended tables with references}
+\label{app:extended}
+The tables of this section repeat the summary tables of the main text and add, for every row, the references of the records counted in it.
+\input{supp/tab_rq2_qc}
+\input{supp/tab_rq3_variety}
+\input{supp/tab_rq3_questions}
+\input{supp/tab_rq4_origins}
+\input{supp/tab_rq5_access3}
+\input{supp/tab_rq5_access}
+
+\clearpage
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs_methods,refs_datasets}
+\end{document}

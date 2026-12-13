@@ -1,6 +1,6 @@
 """Generate appendix_sup.tex: (B) per-record documentation codes with the
 completeness score, and (C) the reuse links (verified and pending). Run from the repository root:  python3 scripts/appendix_sup.py   (writes outputs/appendix_sup.tex)
-The counting unit is the RECORD (note 15); captions say 'records'.
+The counting unit is the RECORD; captions say 'records'.
 
 DEFINITIONS
 Score      : the completeness score of completeness.py, taken from the same functions
@@ -84,7 +84,7 @@ The two tables of this appendix complement Table~\ref{tab:catalogue} with the pe
 \end{longtable}
 }
 """).replace("@@N@@", str(len(cat))).replace("@@NIND@@", str(n_ind)).replace("@@NATXT@@",
-    "" if not n_na else f", and {n_ind - 1} to the {n_na} unannotated corpora, for which the annotation-method indicator is not applicable")
+    "" if not n_na else f", and {n_ind - 1} to the {n_na} records with no label layer, for which the annotation-method indicator is not applicable")
 
 _np = sum(1 for e in E if e["verification"] == "pending")
 _ptxt = "no link" if _np == 0 else ("one pending link that is kept from the first extraction without a passage" if _np == 1 else f"{_np} pending links without a passage")

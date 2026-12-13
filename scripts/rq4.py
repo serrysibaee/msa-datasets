@@ -1,8 +1,8 @@
 """RQ4: provenance and reuse. The reuse network is read from the edge list
 provenance/reuse_edges.json. Every edge carries 'verification' ('verified' or
 'pending') and 'resource_key'; translation links (mode T) carry 'source_language'.
-Origin coding comes from origin_sup.json as before.
-Run from the repository root:  python3 scripts/rq4.py. The counting unit is the RECORD (note 15).
+Origin coding comes from origin_sup.json.
+Run from the repository root:  python3 scripts/rq4.py. The counting unit is the RECORD.
 
 DEFINITIONS
 link                : one edge (one upstream dataset named separately by the paper)
@@ -12,16 +12,14 @@ verified / pending  : edge field 'verification'; verified and pending links are 
 record with reuse   : a record with at least one edge (any verification); the verified
                       headline uses records with at least one verified edge
 distinct upstream   : distinct 'resource_key' values (the ElSahar and El-Beltagy 2015 names and
-                      RED-FM / SRED-FM share one key each); the previous rule (distinct
-                      normalised canonical names) is kept under '..._old_rule' keys
+                      RED-FM / SRED-FM share one key each)
 distinct pair       : distinct (record, resource_key) combinations
-reused by 2 or more : resources named by two or more DISTINCT records (previous rule, two or
-                      more edges, kept under '..._old_rule')
+reused by 2 or more : resources named by two or more DISTINCT records
 in-catalogue link   : an edge that carries 'in_catalogue_upstream_ref'; in-catalogue pairs are
                       the SET of distinct (upstream record, downstream record) pairs
 version stated      : edge with version_stated is True
 translation source  : split of the mode-T links by the edge field 'source_language'
-Trend (note 17)     : share of records with at least one reuse link per period, one
+Trend     : share of records with at least one reuse link per period, one
                       binning 2020-2023, 2024, 2025, 2026, with 95% Wilson intervals.
 Roles               : every role string present in the data is accepted.
 """
@@ -69,7 +67,6 @@ def res_counts(EE):
     return lk, rr
 ups, ups_recs = res_counts(E)
 ups_v, ups_recs_v = res_counts(EV)
-ups_old = Counter(norm(e["canonical"]) for e in E)              # previous rule: canonical names, counted on edges
 upname = {e["resource_key"]: e["canonical"] for e in E if norm(e["canonical"]) == e["resource_key"]}   # label of a merged resource: its own canonical
 for e in E: upname.setdefault(e["resource_key"], e["canonical"])
 incat = [e for e in E if "in_catalogue_upstream_ref" in e]
@@ -111,8 +108,6 @@ S["translation_source_language"] = dict(sorted(tr_split.items()))
 S["translation_english_or_multilingual"] = tr_split.get("English", 0) + tr_split.get("multilingual including English", 0)
 S["translation_source_evidence_type"] = dict(Counter(e.get("source_language_evidence_type", "") for e in TR))
 # previous definitions, kept for comparison
-S["distinct_upstream_old_rule"] = len(ups_old)
-S["upstream_reused_by_2plus_old_rule"] = sum(1 for v in ups_old.values() if v > 1)
 # alignment of origin set EXIST with the network (codebook: at least one verified link)
 ex = org.get("EXIST", set())
 S["exist_check"] = {"EXIST_without_verified_link": sorted(ex - set(vrefs)), "verified_link_records_not_in_EXIST": sorted(set(vrefs) - ex)}
@@ -158,7 +153,7 @@ a = ax[0, 0]
 cats = [("Names the upstream datasets it builds on\n(at least one verified link)", len(vrefs), "#4a4a4a")]
 if len(netrefs) > len(vrefs):
     cats.append(("Only a pending link\n(not verified)", len(netrefs) - len(vrefs), "#c9c9c9"))
-cats.append(("No recorded reuse link (mostly original collection,\nor resources only in auxiliary roles)", len(cat) - len(netrefs), "#9aa5b1"))
+cats.append(("No recorded reuse link (original collection, or\nupstream data that does not enter the release)", len(cat) - len(netrefs), "#9aa5b1"))
 y = range(len(cats))[::-1]
 a.barh(list(y), [c[1] for c in cats], color=[c[2] for c in cats], height=0.58)
 for yi, c in zip(y, cats):

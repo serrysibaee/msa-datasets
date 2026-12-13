@@ -1,0 +1,63 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Arabic is the official language of 22 countries and is spoken by more than 400 million people. It is commonly described through three varieties: Classical Arabic, Modern Standard Arabic (MSA), and Dialectal Arabic~\cite{guellil2019arabic}. MSA is the standardised variety of writing, education, news, and formal communication, and it is the variety on which this review focuses. Arabic is also morphologically rich and has long been described as under-resourced in comparison with English~\cite{antoun-etal-2020-arabert}, which makes the availability, documentation, and reusability of MSA datasets a central concern for Arabic natural language processing (NLP).
+
+Demand for such data has grown on two fronts. Arabic-centric large language models (LLMs) have moved beyond the encoder models and first-generation generative models such as AraBERT, Jais, and ALLaM~\cite{antoun-etal-2020-arabert,sengupta2023jais,bari2025allam}: Jais~2 trains 8B and 70B models from scratch with an Arabic-centric vocabulary~\cite{anwar2026jais2familyarabiccentric}, and Fanar~2.0 continually pre-trains Gemma-3-27B on about 120 billion curated tokens~\cite{fanarteam2026fanar2}. At the same time, general multilingual foundation models cover Arabic natively, including Gemma~4, trained on more than 140 languages~\cite{gemmateam2026gemma4report,googledeepmind2026gemma4card}, and Qwen3.5, which extends its coverage to 201 languages and dialects~\cite{alibabacloud2026qwen35}. Both lines of work consume Arabic data at every stage: pre-training corpora supply linguistic and world knowledge, instruction-tuning and preference data shape interaction with users, task-specific datasets train and test models on defined problems, and evaluation benchmarks measure the result. These four roles form the data lifecycle of a model, and they depend on one another, because benchmarks are often carved from training data and instruction sets are often translated from existing resources.
+
+MSA datasets are nevertheless dispersed across publication venues, repositories, and formats, and they differ in domain, size, annotation process, licence, and availability. A researcher who wants to select, compare, or reuse a resource has to reconstruct this information paper by paper, and a reader of model reports has no simple way to see which data the field rests on. Existing surveys cover parts of this picture, as Section~\ref{sec:related} shows.
+
+Following the PRISMA 2020 statement~\cite{page2021prisma}, we screened 450 records and built a catalogue of 175 records that introduce a new Arabic dataset, or a new annotation layer over Arabic text, between 2020 and 2026, and whose released text is more than 75 percent MSA by evidence recorded for each record. The contributions are as follows.
+\begin{itemize}
+    \item A systematic catalogue of 175 Arabic dataset records assessed for MSA coverage, built with a documented search and screening protocol in which every inclusion rests on one of four recorded kinds of evidence for MSA coverage (an authors' statement, counts by variety, a documented source rule, or a sample of the released data read by the reviewers), with every coded field extracted from the full text and re-checked against the papers and the authors' data releases.
+    \item A dataset-centric taxonomy that spans four lifecycle roles (pre-training, instruction tuning, task-specific, and evaluation benchmarks) and records task, domain, construction, annotation, quality control, variety documentation, provenance, availability, licence, version, and splits for every record.
+    \item An analysis of how the landscape evolved between 2020 and 2026 in publication trends, release channels, roles, tasks, domains, and scale, with the resulting coverage gaps.
+    \item A comparison across lifecycle roles of construction and annotation practice, quality control, the documentation of MSA coverage, provenance and reuse between datasets and languages, and reuse readiness (location, licence, splits, versions), together with a sensitivity analysis over the records whose MSA coverage is documented by their own authors.
+    \item Research directions for MSA data derived from the measured gaps, and a public repository that regenerates the catalogue-derived statistics, the results figures, and the catalogue tables.
+\end{itemize}
+
+The rest of the paper is organised as follows. Section~\ref{sec:related} positions the review against prior surveys. Section~\ref{sec:methodology} describes the protocol, the eligibility criteria, the taxonomy, and the verification procedure. Sections~\ref{sec:rq1} to~\ref{sec:rq5} answer the five research questions. Section~\ref{sec:discussion} connects the findings, derives research directions, and states the limitations. Section~\ref{sec:conclusion} concludes.
+
+\section{Related Surveys}
+\label{sec:related}
+
+Arabic NLP has been reviewed from several angles, which we group into four lines and compare in Table~\ref{tab:surveys} by the analyses each performs rather than by scope alone.
+
+\textbf{General overviews.} Darwish et~al.~\cite{darwish2021panoramicsurveynaturallanguage} describe the linguistic characteristics, history, and main research directions of Arabic NLP and identify structural challenges, and Alayba~\cite{computers14110497} reviews methods, tools, models, available datasets, and evaluation techniques across NLP fields. Both provide context, but datasets are covered partially and are not organised into a systematic taxonomy.
+
+\textbf{Task-specific surveys.} A second line reviews one application together with its resources: sentiment analysis~\cite{10.1145/3295662}, question answering~\cite{10.1007/s10462-021-10031-1}, summarisation~\cite{9745159}, and machine translation~\cite{babaali2022arabic}; for named entity recognition, the deep-learning review of Yadav and Bethard~\cite{yadav-bethard-2018-survey} is not specific to Arabic. These surveys are deep within their task but do not compare resources across tasks or lifecycle roles.
+
+\textbf{Dialect-oriented and dataset-specific reviews.} Dahou et~al.~\cite{10.1145/3747290} survey dialectal Arabic processing, which is complementary to our focus on MSA. Among dataset-oriented reviews, Bensalem et~al.~\cite{https://doi.org/10.1111/exsy.13551} systematically review Arabic toxic-language datasets, including their availability, annotation, and reusability, which is methodologically close to our work but limited to one application; Ahmed et~al.~\cite{ahmed2022scoping} conduct a scoping review of freely available Arabic corpora with a documented protocol and dual screening; the Masader catalogue~\cite{alyafeai-etal-2022-masader} records community-curated metadata, including licences and variety labels, for several hundred resources; and Jamal~\cite{jamal2026meta} presents a meta-study of Arabic NLP datasets.
+
+\textbf{Surveys in the foundation-model era.} Mashaabi et~al.~\cite{mashaabi2026surveylargelanguagemodels} review Arabic LLMs, including pre-training corpora and openness; Alzubaidi et~al.~\cite{alzubaidi2025evaluatingarabiclargelanguage} and Al~Rayes and Elnagar~\cite{alrayes2025benchmarks} review Arabic LLM benchmarks and their methodological gaps; and Alkhowaiter et~al.~\cite{alkhowaiter-etal-2025-mind} review post-training datasets collected from the Hugging Face Hub. Together they cover models, benchmarks, and post-training data, but each addresses one lifecycle stage and none audits provenance or reuse readiness across stages.
+
+\begin{table}[t]
+\caption{Comparison with prior surveys by the analyses they perform. The columns are the analyses carried out in this review. Prot. (protocol): documented systematic search and screening (P: the per-source yields and the source and query of most records were not recorded, Section~\ref{sec:limitations}). Lifec. (lifecycle): datasets distinguished across the four roles. Qual. (quality): annotation and quality-control practices analysed. Var. (variety): documentation of the Arabic variety analysed. Prov. (provenance): dataset origins and reuse relationships analysed. Reuse (reusability): availability, licences, versions, or splits audited. Cat. (catalogue): a structured, per-resource catalogue released. Verif. (verified): coded fields re-checked against the sources. \cmark{} performed, P partial, \xmark{} not performed.}
+\label{tab:surveys}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}P{3.1cm}cP{2.9cm}cccccccc@{}}
+\toprule
+\textbf{Survey} & \textbf{Year} & \textbf{Primary focus} & \textbf{Prot.} & \textbf{Lifec.} & \textbf{Qual.} & \textbf{Var.} & \textbf{Prov.} & \textbf{Reuse} & \textbf{Cat.} & \textbf{Verif.} \\
+\midrule
+Badaro et~al.~\cite{10.1145/3295662} & 2019 & Opinion mining & \xmark & P & \xmark & \xmark & \xmark & \xmark & \xmark & \xmark \\
+Darwish et~al.~\cite{darwish2021panoramicsurveynaturallanguage} & 2021 & Arabic NLP overview & \xmark & P & \xmark & \cmark & P & P & \xmark & \xmark \\
+Ahmed et~al.~\cite{ahmed2022scoping} & 2022 & Free Arabic corpora & \cmark & \xmark & P & P & P & P & P & \cmark \\
+Alyafeai et~al.~\cite{alyafeai-etal-2022-masader} & 2022 & Metadata catalogue & \cmark & \xmark & P & \cmark & P & \cmark & \cmark & \cmark \\
+Alwaneen et~al.~\cite{10.1007/s10462-021-10031-1} & 2022 & Question answering & \xmark & P & P & \xmark & P & P & P & \xmark \\
+Elsaid et~al.~\cite{9745159} & 2022 & Summarisation & \xmark & P & \xmark & \xmark & \xmark & \xmark & P & \xmark \\
+Bensalem et~al.~\cite{https://doi.org/10.1111/exsy.13551} & 2024 & Toxic-language datasets & \cmark & P & \cmark & \cmark & P & \cmark & \cmark & \xmark \\
+Dahou et~al.~\cite{10.1145/3747290} & 2025 & Dialectal Arabic & P & P & P & P & P & \xmark & P & \xmark \\
+Alkhowaiter et~al.~\cite{alkhowaiter-etal-2025-mind} & 2025 & Post-training datasets & P & P & \cmark & \xmark & P & \cmark & P & \xmark \\
+Alzubaidi et~al.~\cite{alzubaidi2025evaluatingarabiclargelanguage} & 2025 & LLM benchmarks & P & \xmark & P & P & \cmark & P & \cmark & \xmark \\
+Al~Rayes and Elnagar~\cite{alrayes2025benchmarks} & 2025 & LLM benchmarks & P & \xmark & P & P & P & \xmark & P & \xmark \\
+Alayba~\cite{computers14110497} & 2025 & Arabic NLP overview & P & P & \xmark & P & P & \xmark & \xmark & \xmark \\
+Jamal~\cite{jamal2026meta} & 2026 & Arabic datasets (meta-study) & P & \xmark & P & \cmark & \xmark & P & P & \xmark \\
+Mashaabi et~al.~\cite{mashaabi2026surveylargelanguagemodels} & 2026 & Arabic LLMs & P & P & \xmark & \cmark & \cmark & P & P & P \\
+\midrule
+\textbf{This review} & 2026 & MSA datasets across the lifecycle & P & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark & \cmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Catalogue-oriented work documents which resources exist, with Masader closest on licences and verified metadata; the systematic reviews that analyse construction, annotation, and reusability do so within one domain or one lifecycle stage; and model- and benchmark-oriented surveys analyse evaluation practice but not the data lifecycle behind it. To the best of our knowledge, no prior survey combines a systematic protocol with a taxonomy across the four roles and analyses, for each record, quality-control documentation, the evidence for MSA coverage, verified provenance with reuse modes and versions, and reuse readiness, with the coded fields re-checked against the papers and the data releases.

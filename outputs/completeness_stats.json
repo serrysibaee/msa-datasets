@@ -1,206 +1,118 @@
 {
- "n_records": 170,
+ "n_records": 175,
  "unit": "records",
  "n_indicators": 9,
  "definitions": {
   "Size reported": "size_rec.reported == 'yes' AND size_rec.arabic_figure_stated is not False",
   "Construction reported": "constr != 'NR'",
-  "Annotation method reported": "annot != 'NR'; NOT APPLICABLE when annot == 'None' (unannotated corpus)",
+  "Annotation method reported": "annot != 'NR'; NOT APPLICABLE when annot == 'None' (record with no label layer)",
   "QC practice named": "ref in HUM | IAA | other reliability statistic | FILT | AUTO | GUID",
-  "MSA named explicitly": "var3.q1 in ('yes', 'partly')",
+  "Source identifies MSA (Q1)": "var3.q1 in ('yes', 'partly')",
   "Source named": "sup_percode spec == 'Named source'",
   "Data location given": "acc3.location_identified == 'yes'",
   "Standard licence": "ref in LIC_STD | LIC_REPO",
   "Split information given": "split_kind != 'none'"
  },
- "definitions_old_rule": {
-  "Size reported": "sup_percode size == 'Quantity reported'",
-  "Construction reported": "constr != 'NR'",
-  "Annotation method reported": "annot != 'NR' (records coded 'None' receive the point)",
-  "QC practice named": "ref in HUM | IAA | FILT | AUTO | GUID",
-  "MSA named explicitly": "variety code in ('MSA', 'MSA+V', 'MSA+L')",
-  "Source named": "sup_percode spec == 'Named source'",
-  "Data location given": "ref in REPO | PROJ",
-  "Standard licence": "ref in LIC_STD | LIC_REPO",
-  "Split information given": "split_kind != 'none'"
- },
  "share_detail": {
   "Size reported": {
-   "met": 166,
-   "eligible": 170,
+   "met": 172,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 97.6,
-   "share_of_all_records": 97.6
+   "share": 98.3,
+   "share_of_all_records": 98.3
   },
   "Construction reported": {
-   "met": 170,
-   "eligible": 170,
+   "met": 175,
+   "eligible": 175,
    "not_applicable": 0,
    "share": 100.0,
    "share_of_all_records": 100.0
   },
   "Annotation method reported": {
-   "met": 150,
-   "eligible": 151,
-   "not_applicable": 19,
-   "share": 99.3,
-   "share_of_all_records": 88.2
+   "met": 159,
+   "eligible": 160,
+   "not_applicable": 15,
+   "share": 99.4,
+   "share_of_all_records": 90.9
   },
   "QC practice named": {
-   "met": 155,
-   "eligible": 170,
+   "met": 161,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 91.2,
-   "share_of_all_records": 91.2
+   "share": 92.0,
+   "share_of_all_records": 92.0
   },
-  "MSA named explicitly": {
-   "met": 53,
-   "eligible": 170,
+  "Source identifies MSA (Q1)": {
+   "met": 62,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 31.2,
-   "share_of_all_records": 31.2
+   "share": 35.4,
+   "share_of_all_records": 35.4
   },
   "Source named": {
-   "met": 145,
-   "eligible": 170,
+   "met": 152,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 85.3,
-   "share_of_all_records": 85.3
+   "share": 86.9,
+   "share_of_all_records": 86.9
   },
   "Data location given": {
-   "met": 147,
-   "eligible": 170,
+   "met": 157,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 86.5,
-   "share_of_all_records": 86.5
+   "share": 89.7,
+   "share_of_all_records": 89.7
   },
   "Standard licence": {
-   "met": 89,
-   "eligible": 170,
+   "met": 96,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 52.4,
-   "share_of_all_records": 52.4
+   "share": 54.9,
+   "share_of_all_records": 54.9
   },
   "Split information given": {
-   "met": 90,
-   "eligible": 170,
+   "met": 98,
+   "eligible": 175,
    "not_applicable": 0,
-   "share": 52.9,
-   "share_of_all_records": 52.9
+   "share": 56.0,
+   "share_of_all_records": 56.0
   }
  },
  "share": {
-  "Size reported": 97.6,
-  "Construction reported": 100.0,
-  "Annotation method reported": 99.3,
-  "QC practice named": 91.2,
-  "MSA named explicitly": 31.2,
-  "Source named": 85.3,
-  "Data location given": 86.5,
-  "Standard licence": 52.4,
-  "Split information given": 52.9
- },
- "share_old_rule": {
-  "Size reported": 78.8,
+  "Size reported": 98.3,
   "Construction reported": 100.0,
   "Annotation method reported": 99.4,
-  "QC practice named": 91.2,
-  "MSA named explicitly": 27.1,
-  "Source named": 85.3,
-  "Data location given": 75.3,
-  "Standard licence": 52.4,
-  "Split information given": 52.9
- },
- "share_detail_old_rule": {
-  "Size reported": {
-   "met": 134,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 78.8,
-   "share_of_all_records": 78.8
-  },
-  "Construction reported": {
-   "met": 170,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 100.0,
-   "share_of_all_records": 100.0
-  },
-  "Annotation method reported": {
-   "met": 169,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 99.4,
-   "share_of_all_records": 99.4
-  },
-  "QC practice named": {
-   "met": 155,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 91.2,
-   "share_of_all_records": 91.2
-  },
-  "MSA named explicitly": {
-   "met": 46,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 27.1,
-   "share_of_all_records": 27.1
-  },
-  "Source named": {
-   "met": 145,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 85.3,
-   "share_of_all_records": 85.3
-  },
-  "Data location given": {
-   "met": 128,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 75.3,
-   "share_of_all_records": 75.3
-  },
-  "Standard licence": {
-   "met": 89,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 52.4,
-   "share_of_all_records": 52.4
-  },
-  "Split information given": {
-   "met": 90,
-   "eligible": 170,
-   "not_applicable": 0,
-   "share": 52.9,
-   "share_of_all_records": 52.9
-  }
+  "QC practice named": 92.0,
+  "Source identifies MSA (Q1)": 35.4,
+  "Source named": 86.9,
+  "Data location given": 89.7,
+  "Standard licence": 54.9,
+  "Split information given": 56.0
  },
  "size_indicator": {
-  "used: reported and Arabic figure stated where needed": 166,
-  "alternative: reported only": 169,
-  "alternative: printed total": 149,
-  "old rule: sup_percode Quantity reported": 134,
-  "n": 170,
+  "used: reported and Arabic figure stated where needed": 172,
+  "alternative: reported only": 174,
+  "alternative: printed total": 148,
+  "n": 175,
   "not met under the rule used": [
    {
     "ref": 108,
     "name": "Gazelle"
    },
    {
-    "ref": 30,
-    "name": "Arabic-English cross-language similarity corpus (Aljuaid)"
-   },
-   {
-    "ref": 1,
-    "name": "Wikidata Demographic Dataset"
-   },
-   {
     "ref": 110,
     "name": "SHADES"
+   },
+   {
+    "ref": 217,
+    "name": "PolyGuardMix / PolyGuardPrompts (Arabic section)"
    }
   ],
   "met with size_rec.value null": [
+   {
+    "ref": 15,
+    "name": "Root-Pattern Morphology Evaluation"
+   },
    {
     "ref": 61,
     "name": "Arabic-ECQA / Arabic-OMCS"
@@ -210,27 +122,23 @@
     "name": "Wild2MaxDiacs / WikiNewsMaxDiacs"
    },
    {
-    "ref": 142,
-    "name": "MCLM"
+    "ref": 95,
+    "name": "BenchMAX"
    },
    {
     "ref": 104,
     "name": "ArabicSense"
    },
    {
-    "ref": 95,
-    "name": "BenchMAX"
-   },
-   {
-    "ref": 15,
-    "name": "Root-Pattern Morphology Evaluation"
+    "ref": 142,
+    "name": "MCLM"
    }
   ]
  },
  "annotation_not_applicable": {
-  "n": 19,
+  "n": 15,
   "by_role": {
-   "PT": 14,
+   "PT": 10,
    "IT": 1,
    "TS": 1,
    "EB": 3
@@ -238,65 +146,64 @@
   "refs": [
    14,
    36,
-   37,
    38,
    53,
    67,
    91,
-   105,
    118,
-   122,
-   129,
    133,
    155,
    156,
    159,
-   169,
    182,
    183,
-   195
+   195,
+   205
   ]
  },
- "mean": 6.85,
- "median": 7.0,
+ "mean": 7.04,
+ "median": 7,
  "dist": {
-  "2": 1,
-  "4": 10,
-  "5": 14,
-  "6": 37,
-  "7": 47,
-  "8": 47,
-  "9": 14
+  "4": 8,
+  "5": 11,
+  "6": 36,
+  "7": 49,
+  "8": 53,
+  "9": 18
  },
- "mean_applicable": 8.89,
- "mean_pct": 77.0,
+ "mean_applicable": 8.91,
+ "mean_pct": 78.9,
  "median_pct": 77.8,
  "dist_met_of_applicable": {
-  "4/8": 3,
-  "5/8": 5,
-  "6/8": 7,
+  "4/8": 2,
+  "5/8": 3,
+  "6/8": 6,
   "7/8": 4,
-  "2/9": 1,
-  "4/9": 7,
-  "5/9": 9,
+  "4/9": 6,
+  "5/9": 8,
   "6/9": 30,
-  "7/9": 43,
-  "8/9": 47,
-  "9/9": 14
+  "7/9": 45,
+  "8/9": 53,
+  "9/9": 18
  },
  "dist_missing": {
-  "0": 14,
-  "1": 51,
-  "2": 50,
-  "3": 35,
-  "4": 12,
-  "5": 7,
-  "7": 1
+  "0": 18,
+  "1": 57,
+  "2": 51,
+  "3": 33,
+  "4": 10,
+  "5": 6
  },
- "all9": 14,
- "all_applicable": 14,
- "all_applicable_with_nine": 14,
+ "all9": 18,
+ "all_applicable": 18,
+ "all_applicable_with_nine": 18,
  "all_applicable_list": [
+  {
+   "ref": 222,
+   "name": "ALHD",
+   "met": 9,
+   "applicable": 9
+  },
   {
    "ref": 170,
    "name": "Arabic GED labels and GEC outputs (Alhafni et al., 2023)",
@@ -346,8 +253,20 @@
    "applicable": 9
   },
   {
+   "ref": 199,
+   "name": "FLORES-200",
+   "met": 9,
+   "applicable": 9
+  },
+  {
    "ref": 140,
    "name": "Global MMLU",
+   "met": 9,
+   "applicable": 9
+  },
+  {
+   "ref": 213,
+   "name": "Global PIQA (Modern Standard Arabic section)",
    "met": 9,
    "applicable": 9
   },
@@ -370,6 +289,12 @@
    "applicable": 9
   },
   {
+   "ref": 208,
+   "name": "Pearl",
+   "met": 9,
+   "applicable": 9
+  },
+  {
    "ref": 176,
    "name": "SIB-200",
    "met": 9,
@@ -382,40 +307,44 @@
    "applicable": 9
   }
  ],
- "ge7": 108,
- "le4": 11,
+ "ge7": 120,
+ "le4": 8,
  "max": 9,
  "at_max": [
-  "AraFinNews",
   "ArabicaQA",
-  "Aya Dataset",
-  "Arabic Stance & Claim Veri\ufb01cation Corpus",
-  "PARSEME-AR",
+  "AraFinNews",
   "Jordanian Laws QA",
-  "Fleurs-SLU",
-  "Global MMLU",
+  "PARSEME-AR",
+  "Arabic Stance & Claim Veri\ufb01cation Corpus",
   "Nahw",
+  "Fleurs-SLU",
+  "Aya Dataset",
+  "Global MMLU",
   "WojoodRelations",
   "AraTrust",
   "Arabic GED labels and GEC outputs (Alhafni et al., 2023)",
   "Belebele",
-  "SIB-200"
+  "SIB-200",
+  "FLORES-200",
+  "Pearl",
+  "Global PIQA (Modern Standard Arabic section)",
+  "ALHD"
  ],
  "mean_by_role": {
-  "PT": 5.95,
-  "IT": 7.0,
-  "TS": 7.06,
-  "EB": 7.19
+  "PT": 6.21,
+  "IT": 7.3,
+  "TS": 7.21,
+  "EB": 7.26
  },
  "mean_pct_by_role": {
-  "PT": 71.1,
-  "IT": 78.8,
-  "TS": 78.5,
-  "EB": 80.1
+  "PT": 73.2,
+  "IT": 82.1,
+  "TS": 80.2,
+  "EB": 80.8
  },
  "median_pct_by_role": {
-  "PT": 70.8,
-  "IT": 82.6,
+  "PT": 75.0,
+  "IT": 88.2,
   "TS": 77.8,
   "EB": 77.8
  },
@@ -424,157 +353,111 @@
    "Size reported": 100.0,
    "Construction reported": 100.0,
    "Annotation method reported": 100.0,
-   "QC practice named": 95.5,
-   "MSA named explicitly": 18.2,
-   "Source named": 95.5,
-   "Data location given": 81.8,
-   "Standard licence": 50.0,
-   "Split information given": 18.2
+   "QC practice named": 89.5,
+   "Source identifies MSA (Q1)": 26.3,
+   "Source named": 94.7,
+   "Data location given": 89.5,
+   "Standard licence": 57.9,
+   "Split information given": 15.8
   },
   "IT": {
    "Size reported": 90.0,
    "Construction reported": 100.0,
    "Annotation method reported": 100.0,
    "QC practice named": 100.0,
-   "MSA named explicitly": 60.0,
+   "Source identifies MSA (Q1)": 70.0,
    "Source named": 90.0,
-   "Data location given": 70.0,
-   "Standard licence": 60.0,
+   "Data location given": 80.0,
+   "Standard licence": 70.0,
    "Split information given": 40.0
   },
   "TS": {
-   "Size reported": 97.7,
+   "Size reported": 98.9,
    "Construction reported": 100.0,
-   "Annotation method reported": 98.8,
-   "QC practice named": 87.2,
-   "MSA named explicitly": 34.9,
-   "Source named": 87.2,
-   "Data location given": 84.9,
-   "Standard licence": 47.7,
-   "Split information given": 68.6
+   "Annotation method reported": 98.9,
+   "QC practice named": 90.2,
+   "Source identifies MSA (Q1)": 37.0,
+   "Source named": 89.1,
+   "Data location given": 89.1,
+   "Standard licence": 48.9,
+   "Split information given": 69.6
   },
   "EB": {
-   "Size reported": 96.8,
+   "Size reported": 97.1,
    "Construction reported": 100.0,
    "Annotation method reported": 100.0,
-   "QC practice named": 95.8,
-   "MSA named explicitly": 28.4,
-   "Source named": 81.1,
-   "Data location given": 92.6,
-   "Standard licence": 63.2,
-   "Split information given": 64.2
-  }
- },
- "share_by_role_old_rule": {
-  "PT": {
-   "Size reported": 95.5,
-   "Construction reported": 100.0,
-   "Annotation method reported": 100.0,
-   "QC practice named": 95.5,
-   "MSA named explicitly": 13.6,
-   "Source named": 95.5,
-   "Data location given": 54.5,
-   "Standard licence": 50.0,
-   "Split information given": 18.2
-  },
-  "IT": {
-   "Size reported": 80.0,
-   "Construction reported": 100.0,
-   "Annotation method reported": 100.0,
-   "QC practice named": 100.0,
-   "MSA named explicitly": 40.0,
-   "Source named": 90.0,
-   "Data location given": 50.0,
-   "Standard licence": 60.0,
-   "Split information given": 40.0
-  },
-  "TS": {
-   "Size reported": 82.6,
-   "Construction reported": 100.0,
-   "Annotation method reported": 98.8,
-   "QC practice named": 87.2,
-   "MSA named explicitly": 33.7,
-   "Source named": 87.2,
-   "Data location given": 74.4,
-   "Standard licence": 47.7,
-   "Split information given": 68.6
-  },
-  "EB": {
-   "Size reported": 73.7,
-   "Construction reported": 100.0,
-   "Annotation method reported": 100.0,
-   "QC practice named": 95.8,
-   "MSA named explicitly": 23.2,
-   "Source named": 81.1,
-   "Data location given": 87.4,
-   "Standard licence": 63.2,
-   "Split information given": 64.2
+   "QC practice named": 96.2,
+   "Source identifies MSA (Q1)": 30.5,
+   "Source named": 83.8,
+   "Data location given": 91.4,
+   "Standard licence": 62.9,
+   "Split information given": 66.7
   }
  },
  "share_by_role_detail": {
   "PT": {
    "Size reported": {
-    "met": 22,
-    "eligible": 22,
+    "met": 19,
+    "eligible": 19,
     "not_applicable": 0,
     "share": 100.0,
     "share_of_all_records": 100.0
    },
    "Construction reported": {
-    "met": 22,
-    "eligible": 22,
+    "met": 19,
+    "eligible": 19,
     "not_applicable": 0,
     "share": 100.0,
     "share_of_all_records": 100.0
    },
    "Annotation method reported": {
-    "met": 8,
-    "eligible": 8,
-    "not_applicable": 14,
+    "met": 9,
+    "eligible": 9,
+    "not_applicable": 10,
     "share": 100.0,
-    "share_of_all_records": 36.4
+    "share_of_all_records": 47.4
    },
    "QC practice named": {
-    "met": 21,
-    "eligible": 22,
+    "met": 17,
+    "eligible": 19,
     "not_applicable": 0,
-    "share": 95.5,
-    "share_of_all_records": 95.5
+    "share": 89.5,
+    "share_of_all_records": 89.5
    },
-   "MSA named explicitly": {
-    "met": 4,
-    "eligible": 22,
+   "Source identifies MSA (Q1)": {
+    "met": 5,
+    "eligible": 19,
     "not_applicable": 0,
-    "share": 18.2,
-    "share_of_all_records": 18.2
+    "share": 26.3,
+    "share_of_all_records": 26.3
    },
    "Source named": {
-    "met": 21,
-    "eligible": 22,
+    "met": 18,
+    "eligible": 19,
     "not_applicable": 0,
-    "share": 95.5,
-    "share_of_all_records": 95.5
+    "share": 94.7,
+    "share_of_all_records": 94.7
    },
    "Data location given": {
-    "met": 18,
-    "eligible": 22,
+    "met": 17,
+    "eligible": 19,
     "not_applicable": 0,
-    "share": 81.8,
-    "share_of_all_records": 81.8
+    "share": 89.5,
+    "share_of_all_records": 89.5
    },
    "Standard licence": {
     "met": 11,
-    "eligible": 22,
+    "eligible": 19,
     "not_applicable": 0,
-    "share": 50.0,
-    "share_of_all_records": 50.0
+    "share": 57.9,
+    "share_of_all_records": 57.9
    },
    "Split information given": {
-    "met": 4,
-    "eligible": 22,
+    "met": 3,
+    "eligible": 19,
     "not_applicable": 0,
-    "share": 18.2,
-    "share_of_all_records": 18.2
+    "share": 15.8,
+    "share_of_all_records": 15.8
    }
   },
   "IT": {
@@ -606,12 +489,12 @@
     "share": 100.0,
     "share_of_all_records": 100.0
    },
-   "MSA named explicitly": {
-    "met": 6,
+   "Source identifies MSA (Q1)": {
+    "met": 7,
     "eligible": 10,
     "not_applicable": 0,
-    "share": 60.0,
-    "share_of_all_records": 60.0
+    "share": 70.0,
+    "share_of_all_records": 70.0
    },
    "Source named": {
     "met": 9,
@@ -621,18 +504,18 @@
     "share_of_all_records": 90.0
    },
    "Data location given": {
+    "met": 8,
+    "eligible": 10,
+    "not_applicable": 0,
+    "share": 80.0,
+    "share_of_all_records": 80.0
+   },
+   "Standard licence": {
     "met": 7,
     "eligible": 10,
     "not_applicable": 0,
     "share": 70.0,
     "share_of_all_records": 70.0
-   },
-   "Standard licence": {
-    "met": 6,
-    "eligible": 10,
-    "not_applicable": 0,
-    "share": 60.0,
-    "share_of_all_records": 60.0
    },
    "Split information given": {
     "met": 4,
@@ -644,210 +527,186 @@
   },
   "TS": {
    "Size reported": {
-    "met": 84,
-    "eligible": 86,
+    "met": 91,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 97.7,
-    "share_of_all_records": 97.7
+    "share": 98.9,
+    "share_of_all_records": 98.9
    },
    "Construction reported": {
-    "met": 86,
-    "eligible": 86,
+    "met": 92,
+    "eligible": 92,
     "not_applicable": 0,
     "share": 100.0,
     "share_of_all_records": 100.0
    },
    "Annotation method reported": {
-    "met": 84,
-    "eligible": 85,
+    "met": 90,
+    "eligible": 91,
     "not_applicable": 1,
-    "share": 98.8,
-    "share_of_all_records": 97.7
+    "share": 98.9,
+    "share_of_all_records": 97.8
    },
    "QC practice named": {
-    "met": 75,
-    "eligible": 86,
+    "met": 83,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 87.2,
-    "share_of_all_records": 87.2
+    "share": 90.2,
+    "share_of_all_records": 90.2
    },
-   "MSA named explicitly": {
-    "met": 30,
-    "eligible": 86,
+   "Source identifies MSA (Q1)": {
+    "met": 34,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 34.9,
-    "share_of_all_records": 34.9
+    "share": 37.0,
+    "share_of_all_records": 37.0
    },
    "Source named": {
-    "met": 75,
-    "eligible": 86,
+    "met": 82,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 87.2,
-    "share_of_all_records": 87.2
+    "share": 89.1,
+    "share_of_all_records": 89.1
    },
    "Data location given": {
-    "met": 73,
-    "eligible": 86,
+    "met": 82,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 84.9,
-    "share_of_all_records": 84.9
+    "share": 89.1,
+    "share_of_all_records": 89.1
    },
    "Standard licence": {
-    "met": 41,
-    "eligible": 86,
+    "met": 45,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 47.7,
-    "share_of_all_records": 47.7
+    "share": 48.9,
+    "share_of_all_records": 48.9
    },
    "Split information given": {
-    "met": 59,
-    "eligible": 86,
+    "met": 64,
+    "eligible": 92,
     "not_applicable": 0,
-    "share": 68.6,
-    "share_of_all_records": 68.6
+    "share": 69.6,
+    "share_of_all_records": 69.6
    }
   },
   "EB": {
    "Size reported": {
-    "met": 92,
-    "eligible": 95,
+    "met": 102,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 96.8,
-    "share_of_all_records": 96.8
+    "share": 97.1,
+    "share_of_all_records": 97.1
    },
    "Construction reported": {
-    "met": 95,
-    "eligible": 95,
+    "met": 105,
+    "eligible": 105,
     "not_applicable": 0,
     "share": 100.0,
     "share_of_all_records": 100.0
    },
    "Annotation method reported": {
-    "met": 92,
-    "eligible": 92,
+    "met": 102,
+    "eligible": 102,
     "not_applicable": 3,
     "share": 100.0,
-    "share_of_all_records": 96.8
+    "share_of_all_records": 97.1
    },
    "QC practice named": {
-    "met": 91,
-    "eligible": 95,
+    "met": 101,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 95.8,
-    "share_of_all_records": 95.8
+    "share": 96.2,
+    "share_of_all_records": 96.2
    },
-   "MSA named explicitly": {
-    "met": 27,
-    "eligible": 95,
+   "Source identifies MSA (Q1)": {
+    "met": 32,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 28.4,
-    "share_of_all_records": 28.4
+    "share": 30.5,
+    "share_of_all_records": 30.5
    },
    "Source named": {
-    "met": 77,
-    "eligible": 95,
+    "met": 88,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 81.1,
-    "share_of_all_records": 81.1
+    "share": 83.8,
+    "share_of_all_records": 83.8
    },
    "Data location given": {
-    "met": 88,
-    "eligible": 95,
+    "met": 96,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 92.6,
-    "share_of_all_records": 92.6
+    "share": 91.4,
+    "share_of_all_records": 91.4
    },
    "Standard licence": {
-    "met": 60,
-    "eligible": 95,
+    "met": 66,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 63.2,
-    "share_of_all_records": 63.2
+    "share": 62.9,
+    "share_of_all_records": 62.9
    },
    "Split information given": {
-    "met": 61,
-    "eligible": 95,
+    "met": 70,
+    "eligible": 105,
     "not_applicable": 0,
-    "share": 64.2,
-    "share_of_all_records": 64.2
+    "share": 66.7,
+    "share_of_all_records": 66.7
    }
   }
  },
  "median_by_period": {
   "2020-23": 7,
-  "2024": 7.0,
-  "2025": 7,
-  "2026": 7.0
+  "2024": 7,
+  "2025": 7.0,
+  "2026": 7
  },
  "mean_by_period": {
-  "2020-23": 6.49,
-  "2024": 6.83,
-  "2025": 7.12,
-  "2026": 7.05
+  "2020-23": 6.66,
+  "2024": 6.98,
+  "2025": 7.32,
+  "2026": 7.16
  },
  "mean_pct_by_period": {
-  "2020-2023": 73.1,
-  "2024": 77.3,
-  "2025": 79.7,
-  "2026": 78.8
+  "2020-2023": 74.7,
+  "2024": 78.7,
+  "2025": 81.8,
+  "2026": 79.9
  },
  "median_pct_by_period": {
   "2020-2023": 77.8,
   "2024": 77.8,
-  "2025": 77.8,
+  "2025": 82.6,
   "2026": 77.8
  },
  "n_by_period": {
-  "2020-2023": 51,
-  "2024": 40,
-  "2025": 59,
-  "2026": 20
+  "2020-2023": 47,
+  "2024": 41,
+  "2025": 62,
+  "2026": 25
  },
  "missing_8": [
   [
-   "101 Billion Arabic Words Dataset",
+   "Muradif",
    [
-    "Split information given"
+    "QC practice named"
    ]
   ],
   [
-   "BAREC",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "DEAST",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "Arabic Empathetic Chatbot Dataset",
+   "MedAraBench",
    [
     "Standard licence"
    ]
   ],
   [
-   "ArMATH",
+   "ALARB",
    [
-    "Standard licence"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
-   "CARE",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "HALA",
-   [
-    "Split information given"
-   ]
-  ],
-  [
-   "APGC v2.0",
+   "Arabic AI Fingerprint (Detection Dataset)",
    [
     "Standard licence"
    ]
@@ -859,27 +718,21 @@
    ]
   ],
   [
-   "CamelTB",
+   "AraEventCoref",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "ArMATH",
    [
     "Standard licence"
    ]
   ],
   [
-   "Wojood",
+   "APGC v2.0",
    [
     "Standard licence"
-   ]
-  ],
-  [
-   "HumVI",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "MultiMUC",
-   [
-    "MSA named explicitly"
    ]
   ],
   [
@@ -889,63 +742,15 @@
    ]
   ],
   [
-   "Wild2MaxDiacs / WikiNewsMaxDiacs",
+   "MirathQA",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
-   "ArabCulture Commonsense",
-   [
-    "Source named"
-   ]
-  ],
-  [
-   "Arabic AI Fingerprint (Detection Dataset)",
-   [
-    "Standard licence"
-   ]
-  ],
-  [
-   "MCLM",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "Legal Case Documents (ALCD)",
+   "101 Billion Arabic Words Dataset",
    [
     "Split information given"
-   ]
-  ],
-  [
-   "MedAraBench",
-   [
-    "Standard licence"
-   ]
-  ],
-  [
-   "Muradif",
-   [
-    "QC practice named"
-   ]
-  ],
-  [
-   "ALARB",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "ARAFA",
-   [
-    "Source named"
-   ]
-  ],
-  [
-   "AraEventCoref",
-   [
-    "MSA named explicitly"
    ]
   ],
   [
@@ -955,31 +760,91 @@
    ]
   ],
   [
-   "ArabicSense",
+   "PalmX 2025",
    [
-    "MSA named explicitly"
+    "Standard licence"
+   ]
+  ],
+  [
+   "DEAST",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "SAHM",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "Wild2MaxDiacs / WikiNewsMaxDiacs",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "BAREC",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "MultiMUC",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "CARE",
+   [
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "M-RewardBench",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
-   "MM-Eval",
+   "HALA",
    [
-    "MSA named explicitly"
+    "Split information given"
    ]
   ],
   [
-   "MultiWikiQA",
+   "Wojood",
    [
-    "MSA named explicitly"
+    "Standard licence"
    ]
   ],
   [
-   "PalmX 2025",
+   "ARAFA",
+   [
+    "Source named"
+   ]
+  ],
+  [
+   "Telco-GAIA",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "HumVI",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "ArabicSense",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "Arabic Empathetic Chatbot Dataset",
    [
     "Standard licence"
    ]
@@ -987,25 +852,37 @@
   [
    "PsiloQA",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
-   "MirathQA",
+   "ArabCulture Commonsense",
    [
-    "MSA named explicitly"
+    "Source named"
    ]
   ],
   [
-   "SAHM",
+   "MultiWikiQA",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
-   "Telco-GAIA",
+   "MCLM",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "MM-Eval",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "Legal Case Documents (ALCD)",
+   [
+    "Split information given"
    ]
   ],
   [
@@ -1017,13 +894,13 @@
   [
    "ArabicWeb-Edu (seed set)",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "FineWeb-2 (Arabic section)",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
@@ -1047,450 +924,162 @@
   [
    "FinePDFs (Arabic section)",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "TyDi QA",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "MLQA",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "XQuAD",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "XL-Sum",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "MIRACL",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "Mintaka",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "RED-FM / SRED-FM",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "ReadMe++",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "XLEL-WD",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
   ],
   [
    "SpokenNativQA",
    [
-    "MSA named explicitly"
+    "Source identifies MSA (Q1)"
    ]
-  ]
- ],
- "mean_old_rule": 6.62,
- "median_old_rule": 7.0,
- "dist_old_rule": {
-  "3": 2,
-  "4": 12,
-  "5": 19,
-  "6": 35,
-  "7": 57,
-  "8": 37,
-  "9": 8
- },
- "mean_pct_old_rule": 73.6,
- "all9_old_rule": 8,
- "ge7_old_rule": 102,
- "le4_old_rule": 14,
- "all9_old_rule_list": [
-  {
-   "ref": 170,
-   "name": "Arabic GED labels and GEC outputs (Alhafni et al., 2023)"
-  },
-  {
-   "ref": 101,
-   "name": "Arabic Stance & Claim Veri\ufb01cation Corpus"
-  },
-  {
-   "ref": 2,
-   "name": "ArabicaQA"
-  },
-  {
-   "ref": 73,
-   "name": "AraFinNews"
-  },
-  {
-   "ref": 163,
-   "name": "AraTrust"
-  },
-  {
-   "ref": 113,
-   "name": "Nahw"
-  },
-  {
-   "ref": 89,
-   "name": "PARSEME-AR"
-  },
-  {
-   "ref": 154,
-   "name": "WojoodRelations"
-  }
- ],
- "max_old_rule": 9,
- "at_max_old_rule": [
-  "AraFinNews",
-  "ArabicaQA",
-  "Arabic Stance & Claim Veri\ufb01cation Corpus",
-  "PARSEME-AR",
-  "Nahw",
-  "WojoodRelations",
-  "AraTrust",
-  "Arabic GED labels and GEC outputs (Alhafni et al., 2023)"
- ],
- "mean_by_role_old_rule": {
-  "PT": 6.23,
-  "IT": 6.6,
-  "TS": 6.8,
-  "EB": 6.88
- },
- "median_by_period_old_rule": {
-  "2020-23": 7,
-  "2024": 7.0,
-  "2025": 7,
-  "2026": 7.0
- },
- "mean_by_period_old_rule": {
-  "2020-23": 6.35,
-  "2024": 6.75,
-  "2025": 6.71,
-  "2026": 6.8
- },
- "missing_8_old_rule": [
+  ],
   [
-   "101 Billion Arabic Words Dataset",
+   "Arabic Punctuation Dataset",
    [
     "Split information given"
    ]
   ],
   [
-   "BAREC",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "DEAST",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "ArMATH",
+   "WojoodFine",
    [
     "Standard licence"
    ]
   ],
   [
-   "Aya Dataset",
+   "SemRel2024 (arb)",
    [
-    "MSA named explicitly"
+    "Standard licence"
    ]
   ],
   [
-   "CARE",
+   "MultiProSE",
    [
-    "MSA named explicitly"
+    "Standard licence"
    ]
   ],
   [
-   "HALA",
+   "M-ABSA (Arabic section)",
+   [
+    "Source identifies MSA (Q1)"
+   ]
+  ],
+  [
+   "MAPS (Arabic section)",
    [
     "Split information given"
    ]
   ],
   [
-   "CAraNER",
-   [
-    "Standard licence"
-   ]
-  ],
-  [
-   "AuRED",
-   [
-    "Standard licence"
-   ]
-  ],
-  [
-   "HumVI",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "Arabic AI Fingerprint (Detection Dataset)",
-   [
-    "Standard licence"
-   ]
-  ],
-  [
-   "Jordanian Laws QA",
-   [
-    "Size reported"
-   ]
-  ],
-  [
-   "MedAraBench",
-   [
-    "Standard licence"
-   ]
-  ],
-  [
-   "ALARB",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "ArabicSense",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "Fleurs-SLU",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "MM-Eval",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "MirathQA",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "SAHM",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "Telco-GAIA",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "ArabicWeb-Edu (seed set)",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "FineWeb-2 (Arabic section)",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "ArabicMMLU",
-   [
-    "Source named"
-   ]
-  ],
-  [
-   "CIDAR",
+   "SMOL (Standard Arabic SMOLDOC sets)",
    [
     "Split information given"
-   ]
-  ],
-  [
-   "Belebele",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "SIB-200",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "FinePDFs (Arabic section)",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "TyDi QA",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "MLQA",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "XQuAD",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "XL-Sum",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "MIRACL",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "Mintaka",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "RED-FM / SRED-FM",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "ReadMe++",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "XLEL-WD",
-   [
-    "MSA named explicitly"
-   ]
-  ],
-  [
-   "SpokenNativQA",
-   [
-    "MSA named explicitly"
    ]
   ]
  ],
  "role_comparison": {
   "PT": {
-   "n": 22,
-   "annotation_not_applicable": 14,
-   "old_rule_mean_count": 6.23,
-   "old_rule_mean_pct": 69.2,
-   "new_definitions_none_gets_point_mean_pct": 73.2,
-   "new_definitions_none_gets_no_point_mean_pct": 66.2,
-   "new_rule_mean_met": 5.95,
-   "new_rule_mean_applicable": 8.36,
-   "new_rule_mean_pct": 71.1,
-   "change_pct_points_new_minus_old": 1.9,
-   "effect_of_changed_definitions_pct_points": 4.0,
-   "effect_of_not_applicable_rule_pct_points": -2.1
+   "n": 19,
+   "annotation_not_applicable": 10,
+   "new_definitions_none_gets_point_mean_pct": 74.9,
+   "new_definitions_none_gets_no_point_mean_pct": 69.0,
+   "new_rule_mean_met": 6.21,
+   "new_rule_mean_applicable": 8.47,
+   "new_rule_mean_pct": 73.2,
+   "effect_of_not_applicable_rule_pct_points": -1.6
   },
   "IT": {
    "n": 10,
    "annotation_not_applicable": 1,
-   "old_rule_mean_count": 6.6,
-   "old_rule_mean_pct": 73.3,
-   "new_definitions_none_gets_point_mean_pct": 78.9,
-   "new_definitions_none_gets_no_point_mean_pct": 77.8,
-   "new_rule_mean_met": 7.0,
+   "new_definitions_none_gets_point_mean_pct": 82.2,
+   "new_definitions_none_gets_no_point_mean_pct": 81.1,
+   "new_rule_mean_met": 7.3,
    "new_rule_mean_applicable": 8.9,
-   "new_rule_mean_pct": 78.8,
-   "change_pct_points_new_minus_old": 5.4,
-   "effect_of_changed_definitions_pct_points": 5.6,
+   "new_rule_mean_pct": 82.1,
    "effect_of_not_applicable_rule_pct_points": -0.1
   },
   "TS": {
-   "n": 86,
+   "n": 92,
    "annotation_not_applicable": 1,
-   "old_rule_mean_count": 6.8,
-   "old_rule_mean_pct": 75.6,
-   "new_definitions_none_gets_point_mean_pct": 78.6,
-   "new_definitions_none_gets_no_point_mean_pct": 78.4,
-   "new_rule_mean_met": 7.06,
+   "new_definitions_none_gets_point_mean_pct": 80.2,
+   "new_definitions_none_gets_no_point_mean_pct": 80.1,
+   "new_rule_mean_met": 7.21,
    "new_rule_mean_applicable": 8.99,
-   "new_rule_mean_pct": 78.5,
-   "change_pct_points_new_minus_old": 2.9,
-   "effect_of_changed_definitions_pct_points": 3.0,
+   "new_rule_mean_pct": 80.2,
    "effect_of_not_applicable_rule_pct_points": 0.0
   },
   "EB": {
-   "n": 95,
+   "n": 105,
    "annotation_not_applicable": 3,
-   "old_rule_mean_count": 6.88,
-   "old_rule_mean_pct": 76.5,
-   "new_definitions_none_gets_point_mean_pct": 80.2,
-   "new_definitions_none_gets_no_point_mean_pct": 79.9,
-   "new_rule_mean_met": 7.19,
+   "new_definitions_none_gets_point_mean_pct": 81.0,
+   "new_definitions_none_gets_no_point_mean_pct": 80.6,
+   "new_rule_mean_met": 7.26,
    "new_rule_mean_applicable": 8.97,
-   "new_rule_mean_pct": 80.1,
-   "change_pct_points_new_minus_old": 3.6,
-   "effect_of_changed_definitions_pct_points": 3.7,
+   "new_rule_mean_pct": 80.8,
    "effect_of_not_applicable_rule_pct_points": -0.1
   }
  },
- "role_ranking_old_rule": [
-  "EB",
-  "TS",
-  "IT",
-  "PT"
- ],
  "role_ranking_new_rule": [
-  "EB",
   "IT",
+  "EB",
   "TS",
   "PT"
  ],
  "role_gap_max_minus_min_pct_points": {
-  "old_rule": 7.3,
-  "new_definitions_none_gets_point": 7.0,
-  "new_rule": 9.0
- },
- "records_score_changed": {
-  "met_count_higher_than_old": 51,
-  "met_count_lower_than_old": 15,
-  "met_count_equal": 104
+  "new_definitions_none_gets_point": 7.4,
+  "new_rule": 8.8
  }
 }

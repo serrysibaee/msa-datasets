@@ -1,27 +1,37 @@
 cff-version: 1.2.0
 message: "If you use this catalogue or code, please cite the paper below."
-title: "Modern Standard Arabic Datasets in the Foundation-Model Era: Catalogue and Analysis Code"
+title: "Modern Standard Arabic Datasets in the Foundation-Model Era: Catalogue, Screening Ledger, and Analysis Code"
 type: dataset
-version: "2.0"
-date-released: "2026-11-24"
+version: "3.0"
+date-released: "2026-12-13"
 authors:
   - family-names: Sibaee
+    orcid: "https://orcid.org/0009-0009-5649-4111"
     given-names: Serry
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
   - family-names: Akhras
+    orcid: "https://orcid.org/0009-0005-6775-547X"
     given-names: Hasan
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
   - family-names: Ammar
+    orcid: "https://orcid.org/0000-0003-0795-132X"
     given-names: Adel
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
   - family-names: Boulila
+    orcid: "https://orcid.org/0000-0003-2133-0757"
     given-names: Wadii
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+repository-code: "https://github.com/serrysibaee/msa-datasets"
 license:
   - MIT
   - CC-BY-4.0
+keywords:
+  - Modern Standard Arabic
+  - datasets
+  - systematic review
+  - data documentation
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"
   authors:
     - family-names: Sibaee
@@ -33,4 +43,4 @@ preferred-citation:
     - family-names: Boulila
       given-names: Wadii
   year: 2026
-  notes: "Manuscript in preparation."
+  notes: "Manuscript submitted to ACM Computing Surveys."

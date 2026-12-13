@@ -1,0 +1,30 @@
+\section{RQ2: Construction, annotation, and quality control}
+\label{sec:rq2}
+
+\subsection{Construction methods}
+
+Native collection of Arabic text remains the most frequent construction method, but it no longer describes most records. Of the 175 records, 69 (39.4 percent) were collected natively, 30 (17.1 percent) were derived from existing resources by filtering, sampling, or recombination, 24 (13.7 percent) were translated or adapted into Arabic, 8 (4.6 percent) were generated synthetically or by a language model, and 44 (25.1 percent) mix these methods (Figure~\ref{fig:rq2flow}). The mix changes over time (Figure~\ref{fig:rq2trends}a). Native collection accounts for 53.2 percent of the records of 2020 to 2023 (25 of 47) and 46.3 percent of those of 2024 (19 of 41), but only 27.4 percent of those of 2025 (17 of 62) and 32.0 percent of those of 2026 (8 of 25); records that are translated, generated, or mixed rise from 29.8 percent (14 of 47) to 56.5 percent in 2025 (35 of 62) and 56.0 percent in 2026 (14 of 25). Seven of the eight synthetic records and 30 of the 44 mixed records date from 2025 or later. By role, pre-training corpora are native (14 of 19) or derived (4), whereas benchmarks are the role in which translation (18 of 105) and mixing (34 of 105) are most frequent.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{fig/rq2_flow.pdf}
+\caption{Construction method, annotation method, and quality control of the 175 records.}
+\label{fig:rq2flow}
+\end{figure}
+
+\subsection{Annotation}
+
+Manual annotation is reported for 77 records (44.0 percent), automatic annotation for 39 (22.3 percent), semi-automatic annotation, in which automatic or model output is systematically corrected by humans, for 23 (13.1 percent), and model-assisted annotation without systematic human correction for 20 (11.4 percent); 15 records carry no label layer, and one does not report its annotation method. Model-assisted and semi-automatic annotation are recent: 16 of the 20 model-assisted records were published in 2025 (Figure~\ref{fig:rq2trends}b), and the share of manual annotation falls from 63.4 percent of the records of 2024 (26 of 41) to 35.5 percent in 2025 (22 of 62) and 28.0 percent in 2026 (7 of 25). The roles differ in what they annotate: pre-training corpora are unlabelled (10) or automatically labelled (9), while manual annotation remains the majority for task-specific datasets (43 of 92) and benchmarks (56 of 105).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/rq2_trends.pdf}
+\caption{Construction method (a) and annotation method (b) by period (share of the records of each period).}
+\label{fig:rq2trends}
+\end{figure}
+
+\subsection{Quality control}
+
+At least one quality-control practice is described for 161 records (92.0 percent), and 125 records describe more than one; 14 describe none. Human validation or review is the most frequent practice (121 records), followed by filtering or deduplication (111), automatic checks or model-based scoring (71), annotation guidelines (66), and an agreement statistic between annotators (48). The practices documented differ by role: filtering or deduplication is described for 16 of the 19 pre-training corpora, every instruction-tuning dataset describes at least one practice, and at least one practice is described for 83 of the 92 task-specific datasets (90.2 percent) and 101 of the 105 benchmarks (96.2 percent).
+
+Inter-annotator agreement is the practice whose documentation is weakest, and it is the one that measures the consistency of the labels rather than the presence of a check. Agreement between annotators applies to manually or semi-automatically annotated records, of which there are 100; it is reported for 39 of them (39.0 percent), and for 35 of the 77 manually annotated records (45.5 percent). Nine further records report an agreement statistic although their labels are automatic or model-produced; counted over all 175 records, 48 report agreement (27.4 percent). Agreement is reported for 32 of the 54 eligible task-specific records (59.3 percent) but for only 28 of the 74 eligible benchmarks (37.8 percent), so the role whose purpose is measurement documents the reliability of its labels least often. Across construction methods, agreement is reported for 19 of the 69 natively collected records (27.5 percent), 11 of the 30 derived records, 3 of the 24 translated records, 3 of the 8 synthetic records, and 12 of the 44 mixed records (these counts include records whose labels are automatic or model-produced; among the translated and synthetic records, 3 of the 16 with manual or semi-automatic labels report agreement). For the translated and generated records the more frequent check is human validation of the output: it is described for 14 of the 20 model-assisted records and for 43 of the 52 synthetic or mixed records, and a human or automatic check of the output is described for 19 of the 24 translated records. These figures describe what the papers document; a practice that is not described may still have been applied, and a described practice says nothing about its outcome.

@@ -1,0 +1,87 @@
+{
+ "n": 175,
+ "unit": "records",
+ "evidence_by_period": {
+  "2020-2023": {
+   "authors": 17,
+   "sample": 8,
+   "rule": 22
+  },
+  "2024": {
+   "authors": 16,
+   "sample": 16,
+   "rule": 9
+  },
+  "2025": {
+   "rule": 11,
+   "authors": 20,
+   "sample": 31
+  },
+  "2026": {
+   "authors": 9,
+   "sample": 9,
+   "rule": 7
+  }
+ },
+ "recent_n": 128,
+ "recent_sample_only": 56,
+ "recent_translated": 25,
+ "recent_sample_only_and_translated": 15,
+ "recent_sample_only_and_translated_names": [
+  "Ar-SParC",
+  "Arabic LLM Safeguard Dataset",
+  "BenchMAX",
+  "BiMed1.3M",
+  "CARE",
+  "How Much Do LLMs Hallucinate across Languages?",
+  "M-ABSA (Arabic section)",
+  "M-RewardBench",
+  "MCLM",
+  "MM-Eval",
+  "MultiMUC",
+  "Poly-FEVER",
+  "PolyGuardMix / PolyGuardPrompts (Arabic section)",
+  "SmolKalam",
+  "m-ArenaHard"
+ ],
+ "recent_multilingual": 45,
+ "recent_multilingual_and_sample_only": 28,
+ "all_translated": 33,
+ "translated_by_evidence": {
+  "sample": 18,
+  "authors": 10,
+  "rule": 5
+ },
+ "translated_by_period": {
+  "2020-2023": 8,
+  "2024": 6,
+  "2025": 13,
+  "2026": 6
+ },
+ "translated_q1": {
+  "no": 23,
+  "yes": 10
+ },
+ "translated_records_with_version_on_any_link": 6,
+ "evidence_by_role": {
+  "PT": {
+   "sample": 12,
+   "authors": 4,
+   "rule": 3
+  },
+  "IT": {
+   "sample": 3,
+   "authors": 7
+  },
+  "TS": {
+   "authors": 34,
+   "rule": 33,
+   "sample": 25
+  },
+  "EB": {
+   "authors": 33,
+   "rule": 30,
+   "sample": 42
+  }
+ }
+}

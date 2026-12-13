@@ -1,56 +1,60 @@
 {
- "records_with_reuse": 85,
- "edges": 235,
- "distinct_upstream": 189,
- "upstream_reused_by_2plus": 27,
- "versions_stated": 18,
+ "records_with_reuse": 96,
+ "edges": 246,
+ "distinct_upstream": 201,
+ "upstream_reused_by_2plus": 24,
+ "versions_stated": 26,
  "modes": {
-  "F": 103,
-  "T": 63,
-  "A": 69
+  "F": 100,
+  "T": 76,
+  "A": 70
  },
  "mode_by_role_links": {
   "T": {
-   "TS": 6,
-   "EB": 37,
+   "TS": 16,
+   "EB": 50,
    "PT": 1,
    "IT": 24
   },
   "A": {
    "TS": 54,
-   "EB": 43,
+   "EB": 44,
    "IT": 1
   },
   "F": {
-   "EB": 43,
-   "TS": 18,
+   "EB": 51,
+   "TS": 27,
    "IT": 27,
-   "PT": 22
+   "PT": 15
   }
  },
  "reuse_records_by_role": {
-  "PT": [
-   6,
-   22
-  ],
   "TS": [
-   39,
-   86
+   47,
+   92
   ],
   "EB": [
-   49,
-   95
+   61,
+   105
+  ],
+  "PT": [
+   6,
+   19
   ],
   "IT": [
    8,
    10
   ]
  },
- "in_catalogue_links": 54,
+ "in_catalogue_links": 58,
  "in_catalogue_pairs": [
   [
    2,
    66
+  ],
+  [
+   2,
+   220
   ],
   [
    9,
@@ -73,16 +77,8 @@
    101
   ],
   [
-   67,
-   122
-  ],
-  [
    87,
    76
-  ],
-  [
-   87,
-   88
   ],
   [
    87,
@@ -99,6 +95,10 @@
   [
    96,
    154
+  ],
+  [
+   96,
+   204
   ],
   [
    116,
@@ -125,6 +125,10 @@
    157
   ],
   [
+   159,
+   212
+  ],
+  [
    160,
    76
   ],
@@ -143,6 +147,10 @@
   [
    164,
    35
+  ],
+  [
+   164,
+   222
   ],
   [
    165,
@@ -166,7 +174,7 @@
   ],
   [
    171,
-   174
+   210
   ],
   [
    175,
@@ -175,10 +183,6 @@
   [
    175,
    143
-  ],
-  [
-   175,
-   174
   ],
   [
    176,
@@ -197,10 +201,6 @@
    184
   ],
   [
-   179,
-   174
-  ],
-  [
    180,
    95
   ],
@@ -213,8 +213,16 @@
    118
   ],
   [
+   182,
+   206
+  ],
+  [
    184,
    123
+  ],
+  [
+   185,
+   139
   ],
   [
    186,
@@ -231,6 +239,10 @@
   [
    189,
    66
+  ],
+  [
+   190,
+   143
   ],
   [
    191,
@@ -257,218 +269,213 @@
    95
   ],
   [
+   196,
+   199
+  ],
+  [
    197,
    93
   ]
  ],
  "origin_counts": {
-  "EXIST": 83,
-  "WEB": 43,
-  "WIKI": 22,
-  "SOC": 8,
-  "BOOK": 15,
+  "EXIST": 93,
+  "WEB": 41,
+  "WIKI": 25,
+  "SOC": 7,
+  "BOOK": 10,
   "INST": 20,
-  "WRIT": 18,
-  "LLM": 10,
-  "NR": 4
+  "WRIT": 22,
+  "LLM": 13,
+  "NR": 3
  },
- "verified_links": 230,
- "pending_links": 5,
+ "verified_links": 242,
+ "pending_links": 4,
  "pending_edges": [
   {
-   "edge_id": "E141",
-   "ref": 122,
-   "record": "ArabicText-2022",
-   "upstream": "ArabicWeb16: A New Crawl for Today's Arabic Web"
+   "edge_id": "E349",
+   "ref": 206,
+   "record": "GeniL",
+   "upstream": "Multilingual SeeGULL (SGM) stereotype associations"
   },
   {
-   "edge_id": "E142",
-   "ref": 122,
-   "record": "ArabicText-2022",
-   "upstream": "OSCAR (Open Super-large Crawled Aggregated coRpus)"
+   "edge_id": "E357",
+   "ref": 213,
+   "record": "Global PIQA (Modern Standard Arabic section)",
+   "upstream": "PIQA (Bisk et al., 2020)"
   },
   {
-   "edge_id": "E143",
-   "ref": 122,
-   "record": "ArabicText-2022",
-   "upstream": "CC-100 (CC-Net processed CommonCrawl corpus)"
+   "edge_id": "E367",
+   "ref": 216,
+   "record": "MegaWika 2 (Arabic section)",
+   "upstream": "MegaWika (v1, Barham et al., 2023)"
   },
   {
-   "edge_id": "E144",
-   "ref": 122,
-   "record": "ArabicText-2022",
-   "upstream": "1.5 Billion Words Arabic Corpus (Abu El-Khair)"
-  },
-  {
-   "edge_id": "N008",
-   "ref": 148,
-   "record": "LACAL",
-   "upstream": "Arramooz (Arabic Dictionary for Morphological Analysis)"
+   "edge_id": "E371",
+   "ref": 220,
+   "record": "AraSafe",
+   "upstream": "ArabicQA (Abdallah et al., 2024)"
   }
  ],
- "records_with_verified_link": 83,
+ "records_with_verified_link": 93,
  "records_with_verified_link_share": {
-  "count": 83,
-  "n": 170,
-  "share": 0.48823529411764705,
-  "ci95_low": 0.414189275118421,
-  "ci95_high": 0.5628012539122531
+  "count": 93,
+  "n": 175,
+  "share": 0.5314285714285715,
+  "ci95_low": 0.4576155356436917,
+  "ci95_high": 0.6038914553668691
  },
  "records_with_only_pending_links": [
-  122,
-  148
+  213,
+  216,
+  220
  ],
- "distinct_pairs": 231,
- "distinct_pairs_verified": 226,
- "distinct_upstream_verified": 186,
- "upstream_reused_by_2plus_verified": 27,
+ "distinct_pairs": 242,
+ "distinct_pairs_verified": 238,
+ "distinct_upstream_verified": 197,
+ "upstream_reused_by_2plus_verified": 24,
  "upstream_reused_by_2plus_list": [
   "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
   "101 Billion Arabic Words Dataset",
+  "ANAD: Arabic News Article Dataset",
   "AraFacts",
   "Arabic Gigaword Fifth Edition (LDC2011T11)",
-  "Arabic Learner Corpus (ALC)",
   "BRAD 1.0: Books Reviews in Arabic Dataset",
-  "Basic Travel Expression Corpus (BTEC)",
   "CIDAR: Culturally Relevant Instruction Dataset for Arabic",
   "FLORES-200 (NLLB)",
+  "FineWeb2: One Pipeline to Scale Them All (multilingual pretraining dataset)",
   "HARD (Hotel Arabic-Reviews Dataset)",
   "HPLT v2: An Expanded Massive Multilingual Dataset for High-Performance Language Technologies",
   "HumanEval+ (EvalPlus: 'Is Your Code Generated by ChatGPT Really Correct?')",
   "LABR: A Large Scale Arabic Book Reviews Dataset",
-  "LK Hadith Corpus (Leeds University and King Saud University Hadith Corpus)",
   "Large Arabic Multi-domain Resources for Sentiment Analysis (ElSahar & El-Beltagy, 2015)",
-  "OSCAR (Open Super-large Crawled Aggregated coRpus)",
   "OpenSubtitles2016 (OPUS)",
   "Prague Arabic Dependency Treebank (PADT)",
-  "QALB: Qatar Arabic Language Bank (error-correction corpus and shared tasks)",
   "SANAD: Single-label Arabic News Articles Dataset",
   "The Arabic Ontology (Jarrar, Applied Ontology 2021)",
   "The Belebele Benchmark",
-  "The Quranic Arabic Corpus",
   "The United Nations Parallel Corpus v1.0 (Ziemski, Junczys-Dowmunt, Pouliquen)",
   "TyDi QA (Gold Passage task): A Benchmark for Information-Seeking Question Answering in Typologically Diverse Languages",
   "Wojood: Nested Arabic Named Entity Corpus",
-  "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus"
+  "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus",
+  "mC4 (multilingual C4)"
  ],
- "versions_stated_verified": 18,
+ "versions_stated_verified": 25,
  "modes_verified": {
-  "F": 98,
-  "T": 63,
-  "A": 69
+  "F": 97,
+  "T": 75,
+  "A": 70
  },
- "in_catalogue_distinct_pairs": 53,
- "in_catalogue_links_verified": 53,
- "in_catalogue_records_involved": 70,
- "translation_links": 63,
+ "in_catalogue_distinct_pairs": 57,
+ "in_catalogue_links_verified": 57,
+ "in_catalogue_records_involved": 75,
+ "translation_links": 76,
  "translation_source_language": {
   "Chinese": 2,
-  "English": 55,
+  "English": 68,
   "multilingual including English": 6
  },
- "translation_english_or_multilingual": 61,
+ "translation_english_or_multilingual": 74,
  "translation_source_evidence_type": {
   "stored quote": 21,
-  "downstream paper, read 2026-11-23": 36,
-  "upstream resource's own description (not stated in the downstream passage)": 6
+  "downstream paper, read 2026-11-23": 34,
+  "upstream resource's own description (not stated in the downstream passage)": 6,
+  "": 15
  },
- "distinct_upstream_old_rule": 194,
- "upstream_reused_by_2plus_old_rule": 27,
  "exist_check": {
   "EXIST_without_verified_link": [],
   "verified_link_records_not_in_EXIST": []
  },
- "n_records": 170,
+ "n_records": 175,
  "unit": "records",
  "records_with_reuse_share": {
-  "count": 85,
-  "n": 170,
-  "share": 0.5,
-  "ci95_low": 0.4256738878259204,
-  "ci95_high": 0.5743261121740796
+  "count": 96,
+  "n": 175,
+  "share": 0.5485714285714286,
+  "ci95_low": 0.4745874956123045,
+  "ci95_high": 0.6204687632221985
  },
- "records_without_reuse": 85,
+ "records_without_reuse": 79,
  "versions_stated_share": {
-  "count": 18,
-  "n": 235,
-  "share": 0.07659574468085106,
-  "ci95_low": 0.04899697394854413,
-  "ci95_high": 0.11781434523119835
+  "count": 26,
+  "n": 246,
+  "share": 0.10569105691056911,
+  "ci95_low": 0.0731524392280695,
+  "ci95_high": 0.15035513667337588
  },
  "links_per_record_with_reuse": {
   "max": 23,
-  "mean": 2.764705882352941
+  "mean": 2.5625
  },
  "period_binning": "2020-2023 | 2024 | 2025 | 2026 (one binning for every trend)",
  "trends": {
   "records_with_reuse_share": {
    "2020-2023": {
-    "count": 24,
-    "n": 51,
-    "share": 0.47058823529411764,
-    "ci95_low": 0.3405299020949959,
-    "ci95_high": 0.6047669578990353
+    "count": 20,
+    "n": 47,
+    "share": 0.425531914893617,
+    "ci95_low": 0.2951362834367996,
+    "ci95_high": 0.5671808065450721
    },
    "2024": {
-    "count": 22,
-    "n": 40,
-    "share": 0.55,
-    "ci95_low": 0.39829091798932054,
-    "ci95_high": 0.6929469218909508
+    "count": 26,
+    "n": 41,
+    "share": 0.6341463414634146,
+    "ci95_low": 0.4812070108791201,
+    "ci95_high": 0.7641016898031056
    },
    "2025": {
-    "count": 30,
-    "n": 59,
-    "share": 0.5084745762711864,
-    "ci95_low": 0.3843514305938966,
-    "ci95_high": 0.6315616309225984
+    "count": 37,
+    "n": 62,
+    "share": 0.5967741935483871,
+    "ci95_low": 0.4725046770040024,
+    "ci95_high": 0.7097513090408933
    },
    "2026": {
-    "count": 9,
-    "n": 20,
-    "share": 0.45,
-    "ci95_low": 0.2581978582556243,
-    "ci95_high": 0.6579146575496577
+    "count": 13,
+    "n": 25,
+    "share": 0.52,
+    "ci95_low": 0.3349851695035678,
+    "ci95_high": 0.6996871404588704
    }
   },
   "origin_existing_datasets_share": {
    "2020-2023": {
-    "count": 22,
-    "n": 51,
-    "share": 0.43137254901960786,
-    "ci95_low": 0.3050123610790954,
-    "ci95_high": 0.5673469789069776
+    "count": 20,
+    "n": 47,
+    "share": 0.425531914893617,
+    "ci95_low": 0.2951362834367996,
+    "ci95_high": 0.5671808065450721
    },
    "2024": {
-    "count": 22,
-    "n": 40,
-    "share": 0.55,
-    "ci95_low": 0.39829091798932054,
-    "ci95_high": 0.6929469218909508
+    "count": 26,
+    "n": 41,
+    "share": 0.6341463414634146,
+    "ci95_low": 0.4812070108791201,
+    "ci95_high": 0.7641016898031056
    },
    "2025": {
-    "count": 30,
-    "n": 59,
-    "share": 0.5084745762711864,
-    "ci95_low": 0.3843514305938966,
-    "ci95_high": 0.6315616309225984
+    "count": 35,
+    "n": 62,
+    "share": 0.5645161290322581,
+    "ci95_low": 0.44092987972148767,
+    "ci95_high": 0.6805741109751094
    },
    "2026": {
-    "count": 9,
-    "n": 20,
-    "share": 0.45,
-    "ci95_low": 0.2581978582556243,
-    "ci95_high": 0.6579146575496577
+    "count": 12,
+    "n": 25,
+    "share": 0.48,
+    "ci95_low": 0.30031285954112974,
+    "ci95_high": 0.6650148304964322
    }
   }
  },
  "reuse_records_by_role_ci": {
   "PT": {
    "count": 6,
-   "n": 22,
-   "share": 0.2727272727272727,
-   "ci95_low": 0.13150760287989469,
-   "ci95_high": 0.4815173401240238
+   "n": 19,
+   "share": 0.3157894736842105,
+   "ci95_low": 0.1536437908779228,
+   "ci95_high": 0.5398959232467253
   },
   "IT": {
    "count": 8,
@@ -478,58 +485,58 @@
    "ci95_high": 0.9433178485456247
   },
   "TS": {
-   "count": 39,
-   "n": 86,
-   "share": 0.45348837209302323,
-   "ci95_low": 0.3525159468245965,
-   "ci95_high": 0.558438304085705
+   "count": 47,
+   "n": 92,
+   "share": 0.5108695652173914,
+   "ci95_low": 0.4103549210616722,
+   "ci95_high": 0.6105128748234231
   },
   "EB": {
-   "count": 49,
-   "n": 95,
-   "share": 0.5157894736842106,
-   "ci95_low": 0.41665221352231663,
-   "ci95_high": 0.6136994226817002
+   "count": 61,
+   "n": 105,
+   "share": 0.580952380952381,
+   "ci95_low": 0.4853569524888766,
+   "ci95_high": 0.6708335302940296
   }
  },
  "origin_by_role": {
-  "PT": {
-   "n": 22,
-   "WEB": 17,
-   "SOC": 1,
-   "EXIST": 5,
-   "BOOK": 2,
-   "LLM": 1
-  },
   "TS": {
-   "n": 86,
-   "WEB": 23,
-   "EXIST": 38,
-   "INST": 12,
+   "n": 92,
    "WIKI": 14,
-   "WRIT": 4,
-   "BOOK": 9,
-   "SOC": 6,
-   "LLM": 7,
-   "NR": 2
+   "INST": 12,
+   "EXIST": 46,
+   "WRIT": 6,
+   "WEB": 22,
+   "BOOK": 7,
+   "LLM": 10,
+   "NR": 1,
+   "SOC": 6
   },
   "EB": {
-   "n": 95,
-   "WEB": 12,
-   "EXIST": 49,
-   "WRIT": 15,
-   "WIKI": 18,
+   "n": 105,
+   "WIKI": 21,
+   "EXIST": 59,
    "INST": 13,
-   "SOC": 4,
-   "LLM": 5,
-   "BOOK": 5,
-   "NR": 3
+   "LLM": 8,
+   "WEB": 13,
+   "WRIT": 19,
+   "BOOK": 3,
+   "NR": 3,
+   "SOC": 4
+  },
+  "PT": {
+   "n": 19,
+   "WEB": 16,
+   "EXIST": 5,
+   "BOOK": 1,
+   "WIKI": 1
   },
   "IT": {
    "n": 10,
    "EXIST": 8,
    "WRIT": 3,
-   "WEB": 2,
+   "WEB": 1,
+   "WIKI": 1,
    "LLM": 1
   }
  }

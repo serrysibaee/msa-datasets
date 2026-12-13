@@ -1,0 +1,30 @@
+\section{RQ3: Documentation of MSA coverage}
+\label{sec:rq3}
+
+\subsection{Evidence on which inclusion rests}
+
+Every record meets IC2 with recorded evidence, but the evidence differs in kind (Section~\ref{sec:evidence}). For 62 records (35.4 percent) the authors themselves document the variety: 58 records carry an authors' statement that the data are MSA, and 7 print counts by variety (3 carry both). For 49 records (28.0 percent) MSA is not named by the authors, but the stated sources fall on the inference list, formal news or Wikipedia for most of them, and 40 of these 49 were also confirmed by a sample of the release. For the remaining 64 records (36.6 percent) inclusion rests on a sample of the released data alone: the authors give no statement or counts that establish the variety (in one case the paper's data card names MSA while the repository card describes a mix of MSA and dialects) and describe no sources that imply it, so the share was established by reading the files. In all, 137 records (78.3 percent) were sampled, and for 10 of them (7 sample-only and 3 rule-based records) the sample was read from a public copy of the release because the authors' own files could not be opened. The three groups are not equally distributed across roles: the authors document the variety for 7 of the 10 instruction-tuning datasets and 34 of the 92 task-specific datasets, but for only 33 of the 105 benchmarks and 4 of the 19 pre-training corpora, and 42 benchmarks and 12 corpora rest on a sample alone.
+
+\subsection{Does the source identify MSA?}
+
+The first variety question asks whether the paper or the authors' card identifies MSA in the released data. The answer is yes for 56 records (32.0 percent) and partly for 6 (3.4 percent); together, 62 records (35.4 percent) fully or partly identify MSA, and 113 (64.6 percent) do not (Figure~\ref{fig:rq3}a). The share is highest for instruction-tuning datasets (7 of 10) and lowest for pre-training corpora (5 of 19) and benchmarks (32 of 105, 30.5 percent), with task-specific datasets in between (34 of 92, 37.0 percent) (Figure~\ref{fig:rq3}b). It does not improve over time: 34.0 percent of the records of 2020 to 2023 (16 of 47), 41.5 percent in 2024 (17 of 41), 32.3 percent in 2025 (20 of 62), and 36.0 percent in 2026 (9 of 25) identify MSA (Figure~\ref{fig:rq3}c). The identification follows the evidence group closely: 60 of the 62 records with authors' evidence identify MSA (the two exceptions print counts by variety without naming MSA for the corpus, or carry the statement in a companion paper rather than in the record's own paper or card), none of the 49 rule-based records does, and 2 of the 64 sample-only records do (one fully, one partly).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/rq3_variety.pdf}
+\caption{Documentation of the Arabic variety: (a) records whose source identifies MSA in the released data (Q1), records in which other varieties are present (Q2), and records in which the varieties can be told apart (Q3), drawn as separate bars because the sets are not nested; (b) records identifying MSA by lifecycle role; (c) by period. Bars carry 95 percent Wilson intervals.}
+\label{fig:rq3}
+\end{figure}
+
+\subsection{Other varieties and their separation}
+
+The second question asks whether other Arabic varieties are present in the record (in its Arabic section for a multilingual resource). Other varieties are stated by the authors for 10 records and are evident from the data or its source list for 8 more, so 18 records (10.3 percent) contain some dialectal or Classical material within the 25 percent that IC2 allows; 10 records state that no other variety is present, and 147 (84.0 percent) say nothing. Where other varieties are present, the third question asks whether users can tell them apart: this is possible in 2 records and not possible in 13, and it could not be determined for the remaining 3 (one further record, in which the presence of other varieties is itself not stated, is also marked as not determined). Of the 60 multilingual releases, 9 label their Arabic section as a separate part in the authors' own release, 4 separate it only by automatic language identification, and 47 have no separate parts.
+
+\subsection{Multilingual resources}
+\label{sec:rq3_multi}
+
+Sixty records (34.3 percent) are the Arabic section of a multilingual release, and their share rises from 31.9 percent of the records of 2020 to 2023 (15 of 47) to 38.7 percent in 2025 (24 of 62). They are the main reason why the variety is undocumented: of the 64 records whose inclusion rests on a sample alone, 32 are multilingual, and in the multilingual records with authors' evidence the statement is usually a per-language table that names the Arabic part as Modern Standard Arabic. For these records the catalogue describes the Arabic section and the whole release separately, as stated in Section~\ref{sec:analysis}.
+
+\subsection{Sensitivity of the findings to the evidence}
+
+Because 64 records rest on a sample read by the reviewers, the headline findings were recomputed on the 62 records with authors' evidence and on the 111 records with authors' evidence or a source rule. The direction of the findings is the same in the three populations, with two differences of degree. First, the lead of benchmarks over task-specific datasets (105 against 92) reverses among the records with authors' evidence (34 against 33) and among the records with authors' evidence or a rule (67 against 63), as reported in Section~\ref{sec:rq1}. Second, documentation is somewhat better among the records with authors' evidence: manual annotation 61.3 percent against 44.0 percent in the full catalogue, agreement reported for 30.6 percent against 27.4 percent, split information for 61.3 percent against 56.0 percent, and a mean completeness of 86.6 percent against 78.9 percent (Section~\ref{sec:rq5}); the data-location rate (88.7 against 89.7 percent) and the standard-licence rate (53.2 against 54.9 percent) do not differ.

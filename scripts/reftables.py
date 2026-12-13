@@ -2,23 +2,23 @@
 Run from the repository root:  python3 scripts/reftables.py
 Writes tab_rq2_qc.tex, tab_rq3_variety.tex, tab_rq4_origins.tex, tab_rq5_access.tex (existing
 names) and two NEW tables, tab_rq3_questions.tex and tab_rq5_access3.tex.
-The counting unit is the RECORD (note 15): captions say 'records'. Percentages are over all
+The counting unit is the RECORD: captions say 'records'. Percentages are over all
 N records. Nothing is tied to a record count.
 
 DEFINITIONS
 tab_rq2_qc         IAA = agreement between annotators only (exclusion list in msa_common:
                    ref 52 CASAD); the excluded record is listed in the separate row 'Other
                    reliability statistic'. 'Any QC practice' = at least one of the six
-                   practice rows (same records as before).
-tab_rq3_variety    legacy variety code, as before (kept).
-tab_rq3_questions  NEW. The three questions of var3: q1 (source identifies MSA in the
+                   practice rows .
+tab_rq3_variety    variety code.
+tab_rq3_questions  The three questions of var3: q1 (source identifies MSA in the
                    released data: yes / partly / no), q2 (other varieties present),
                    q3 (varieties distinguishable in the record or, for a multilingual
                    resource, in its Arabic section). Rows within a block are
                    exclusive and sum to N.
-tab_rq5_access     legacy access-code table (Repo, Proj, Restr, Paper, Claim, NR; licence;
+tab_rq5_access     access-code table (Repo, Proj, Restr, Paper, Claim, NR; licence;
                    version), kept.
-tab_rq5_access3    NEW. The three access fields of acc3 reported separately (location
+tab_rq5_access3    The three access fields of acc3 reported separately (location
                    identified, access conditions, observed availability; each block sums to
                    N) and the persistent identifiers of the data release by host (all hosts;
                    a record with two hosts is listed under each).
@@ -89,9 +89,9 @@ for grp in (['REPO','PROJ','RESTR','PAPER','CLAIM','ACC_NR'],['LIC_STD','LIC_REP
 both=len(A['VER_UPD']&(A['VER_NUM']|A['VER_YEAR'])); bothnum=len(A['VER_UPD']&A['VER_NUM'])
 vid='version number' if both==bothnum else 'version identifier'
 both_txt=('' if both==0 else f' the one dataset with both a {vid} and continuous updates is counted under {vid}.' if both==1 else f' the {both} datasets with both a {vid} and continuous updates are counted under {vid}.')
-t5=table('tab:rq5_access','Retrievability, licensing, and version identification of the '+str(N)+' records, coded against each paper and the release that the paper or the authors\' card points to. The retrievability block is the legacy stated-availability code; location, access conditions, and observed availability are reported separately in Table~\\ref{tab:rq5_access3}. A standard licence in the repository counts only when that repository is the release named by the paper or card. Within each block the rows are exclusive and sum to '+str(N)+'.'+both_txt,
+t5=table('tab:rq5_access','Retrievability, licensing, and version identification of the '+str(N)+' records, coded against each paper and the release that the paper or the authors\' card points to. The retrievability block is the summary stated-availability code; location, access conditions, and observed availability are reported separately in Table~\\ref{tab:rq5_access3}. A standard licence in the repository counts only when that repository is the release named by the paper or card. Within each block the rows are exclusive and sum to '+str(N)+'.'+both_txt,
    r'\textbf{Condition} & \textbf{\textit{n}} & \textbf{\%} & \textbf{References} \\','P{4.6cm}rrP{9.4cm}',rows)
-# ---- NEW: RQ3 three questions (note 8)
+# ---- NEW: RQ3 three questions
 def block(title,key,order,labels):
     cnt=K.counts(c,key,order); assert sum(cnt.values())==N,title
     items=[(labels.get(v,v),{m['ref'] for m in c if key(m)==v}) for v in cnt]
@@ -101,7 +101,7 @@ rows+=[r'\midrule']+block('Q2. Are other varieties present?',lambda m:m['var3'][
 rows+=[r'\midrule']+block('Q3. Can users distinguish the varieties in the record (for a multilingual resource, in its Arabic section)?',lambda m:m['var3']['q3'],K.Q3_ORDER,{'yes':'Yes','no':'No','not determined':'Not determined','not applicable':'Not applicable'})
 t3q=table('tab:rq3_questions','Variety documentation of the '+str(N)+' records as three separate questions. Within each block the rows are exclusive and sum to '+str(N)+'. For multilingual resources, the three questions describe the Arabic section; whether the whole release keeps MSA and dialects apart is reported in the text (RQ3, point~2). Percentages are rounded to one decimal place and may therefore not sum exactly to 100.',
    r'\textbf{Question and answer} & \textbf{\textit{n}} & \textbf{\%} & \textbf{References} \\','P{4.6cm}rrP{9.4cm}',rows)
-# ---- NEW: RQ5 three access fields and persistent identifiers by host (note 7)
+# ---- NEW: RQ5 three access fields and persistent identifiers by host
 cap=lambda s:s[:1].upper()+s[1:]
 rows=block('Location identified',lambda m:m['acc3']['location_identified'],K.LOC_ID_ORDER,{'yes':'Yes','no':'No','not established':'Not established'})
 rows+=[r'\midrule']+block('Access conditions',lambda m:m['acc3']['access_conditions'],K.ACC_COND_ORDER,{v:cap(v) for v in K.ACC_COND_ORDER})
@@ -116,7 +116,7 @@ def _fmt_dates(ds):
     if len({d[:7] for d in ds})!=1: return ', '.join(ds)
     dd=[str(int(d[8:10])) for d in ds]; tail=MONTHS[int(ds[0][5:7])-1]+' '+ds[0][:4]
     return (dd[0] if len(dd)==1 else (' or '.join(dd) if len(dd)==2 else ', '.join(dd[:-1])+', or '+dd[-1]))+' '+tail
-t5b=table('tab:rq5_access3','Access to the data of the '+str(N)+' records, reported as three separate fields: whether a location of the data is identified, the access conditions, and the availability of the data files observed at the check ('+_fmt_dates(dates)+'). Within each of the first three blocks the rows are exclusive and sum to '+str(N)+'. The last block counts persistent identifiers of the data release at every host; a record with identifiers at two hosts is listed under each.',
+t5b=table('tab:rq5_access3','Access to the data of the '+str(N)+' records, reported as three separate fields: whether a location of the data is identified, the access conditions, and the availability of the data files observed on the inspection dates ('+_fmt_dates(dates)+'). Within each of the first three blocks the rows are exclusive and sum to '+str(N)+'. The last block counts persistent identifiers of the data release at every host; a record with identifiers at two hosts is listed under each.',
    r'\textbf{Field and value} & \textbf{\textit{n}} & \textbf{\%} & \textbf{References} \\','P{4.6cm}rrP{9.4cm}',rows)
 for n,t in (('rq2_qc',t2),('rq3_variety',t3),('rq4_origins',t4),('rq5_access',t5),('rq3_questions',t3q),('rq5_access3',t5b)): open(f'outputs/tab_{n}.tex','w').write(t)
 print('ok', len(ver_upd_only), len(nover))

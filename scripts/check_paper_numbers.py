@@ -1,176 +1,135 @@
-"""Recompute the headline numbers of the paper from data/, provenance/ and outputs/ and compare them with
-the values printed in the paper (manuscript of 24 November 2026, 170 records).
+"""Check the numbers printed in the paper sources against the regenerated statistics.
+
+Every check reads a number from the LaTeX sources in paper/ (sec_*.tex, main.tex) with an anchored
+regular expression, and compares it with a value computed from outputs/*.json (written by the
+analysis scripts) and, for the PRISMA flow, outputs/prisma_counts.json (recomputed from the ledger).
+Nothing is typed in by hand: if the sources change, the check reads the new text; if the data change,
+the check reads the new statistics. Exit status 0 means that every check passed.
 
 Run from the repository root after the analysis scripts (run_all.sh does both):
     python3 scripts/check_paper_numbers.py
-Exit status 0 means that every number matches. Percentages are compared at the one decimal printed.
 """
-import json, statistics, sys
-from collections import Counter
+import json, re, sys, glob
 
-cat = json.load(open("data/catalogue.json")); by = {m["ref"]: m for m in cat}; refs = set(by); N = len(cat)
-ch = {int(k): v for k, v in json.load(open("data/channel.json")).items()}
-P = {int(k): v for k, v in json.load(open("data/sup_percode.json")).items()}
-qc = {k: set(v) & refs for k, v in json.load(open("data/qc_sup.json")).items()}
-A = {k: set(v) & refs for k, v in json.load(open("data/access_sup.json")).items()}
-O = {k: set(v) & refs for k, v in json.load(open("data/origin_sup.json")).items()}
-E = json.load(open("provenance/reuse_edges.json"))
-S1 = json.load(open("outputs/rq1_stats.json")); S2 = json.load(open("outputs/rq2_stats.json"))
-SC = json.load(open("outputs/completeness_stats.json")); SS = json.load(open("outputs/sensitivity_msa.json"))
-
-roles = lambda m: m["role"].split("/")
-has = lambda m, r: r in roles(m)
-n = lambda f, recs=cat: sum(1 for m in recs if f(m))
+TEX = "\n".join(open(f).read() for f in sorted(glob.glob("paper/sec_*.tex")) + ["paper/main.tex"])
+TEX = re.sub(r"(?<!\\)%.*", "", TEX)                       # drop LaTeX comments
+TEX = TEX.replace("~", " ").replace("\\,", "")
+J = lambda name: json.load(open(f"outputs/{name}"))
+R1, R2, R3, R4, R5 = (J(f"rq{i}_stats.json") for i in range(1, 6))
+CO, SE, IN, PR, SA = J("completeness_stats.json"), J("sensitivity_msa.json"), J("insights_stats.json"), J("prisma_counts.json"), J("sample_stats.json")
 pct = lambda a, b: round(100 * a / b, 1)
-year = lambda m: int(m["year"])
-period = lambda m: "2020-2023" if year(m) <= 2023 else str(year(m))
-q1 = lambda m: m["var3"]["q1"]; q2 = lambda m: m["var3"]["q2"]; q3 = lambda m: m["var3"]["q3"]
-VI = [m for m in cat if m["msa_tier"] in ("Verified", "Inferred")]
-gen = lambda m: m["constr"] in ("Tr", "Syn", "Mix")
-EB = [m for m in cat if has(m, "EB")]; TS = [m for m in cat if has(m, "TS")]
-IAA = qc["IAA"] - {52}          # agreement between annotators only (scripts/msa_common.py: CASAD reports another statistic)
-anyqc = qc["HUM"] | qc["IAA"] | qc["FILT"] | qc["AUTO"] | qc["GUID"]
-man_semi = [m for m in cat if m["annot"] in ("Man", "Semi")]
-peer = [m for m in cat if ch[m["ref"]] not in ("Preprint only", "Data repository only")]
-acl_classes = ("Main *ACL conferences", "Arabic-NLP venues", "LREC", "Other *ACL workshops")
-EV = [e for e in E if e["verification"] == "verified"]; EP = [e for e in E if e["verification"] == "pending"]
-incat_v = [e for e in EV if e.get("in_catalogue_upstream_ref")]
-incat_records = {int(e["ref"]) for e in incat_v} | {int(e["in_catalogue_upstream_ref"]) for e in incat_v}
-tr = [e for e in E if e["mode"] == "T"]
-loc = {m["ref"] for m in cat if m["acc3"]["location_identified"] == "yes"}
-files = {m["ref"] for m in cat if m["acc3"]["location_identified"] == "yes" and m["acc3"]["observed_availability"] == "data files present"}
-lic = A["LIC_STD"] | A["LIC_REPO"]; ver = A["VER_NUM"] | A["VER_YEAR"]
-split = {m["ref"] for m in cat if m["split_kind"] != "none"}
-cond = Counter(m["acc3"]["access_conditions"] for m in cat)
-tiers = Counter(m["msa_tier"] for m in cat); var = Counter(m["variety"] for m in cat)
-ML = [m for m in cat if m["variety"].startswith("ML")]
-dom = lambda m: [d.strip() for d in m["domain"].split(",")]
-rea = [m for m in cat if m["reasoning"] != "none"]
-monoling = lambda m: m["variety"] in ("MSA", "MSA+V", "Ar", "CAL")
-eb_items = S1["scale"]["EB|items"]
+CAT = json.load(open("data/catalogue.json"))
+_tp = [m for m in CAT if str(m["msa_evidence_third_party_copy"]).startswith("yes")]
+WORD = {58: "Fifty-eight", 21: "Twenty-one"}
+RECENT_EB = sum(1 for m in CAT if int(m["year"]) >= 2024 and "EB" in m["role"].split("/"))
+_ml = [m for m in CAT if m["variety"].startswith("ML") or m["variety"].endswith("+L")]
+MLS = {"arabic": sum(1 for m in _ml if m["size_rec"].get("scope") == "arabic"), "arabic_and_total": sum(1 for m in _ml if m["size_rec"].get("scope") == "arabic_and_total"), "total": sum(1 for m in _ml if m["size_rec"].get("scope") not in ("arabic", "arabic_and_total"))}
+TE = {"downstream": sum(v for k, v in R4["translation_source_evidence_type"].items() if k.startswith("downstream")) + R4["translation_source_evidence_type"].get("stored quote", 0), "stored quote": R4["translation_source_evidence_type"].get("stored quote", 0), "upstream": sum(v for k, v in R4["translation_source_evidence_type"].items() if k.startswith("upstream")), "none": R4["translation_source_evidence_type"].get("", 0)}
+TP = {"sample_only": sum(1 for m in _tp if m["msa_evidence_code"] == "sample"), "rule_based": sum(1 for m in _tp if "rule" in m["msa_evidence_code"])}
+checks = []   # (label, regex with one group per expected value, expected values)
 
-CHECKS = [
-    # abstract and RQ1
-    ("Included records", 170, N),
-    ("Records from 2024 onwards", 119, n(lambda m: year(m) >= 2024)),
-    ("Share of records from 2024 onwards (%)", 70.0, pct(n(lambda m: year(m) >= 2024), N)),
-    ("Records from 2025", 59, n(lambda m: year(m) == 2025)),
-    ("Share of records from 2025 (%)", 34.7, pct(n(lambda m: year(m) == 2025), N)),
-    ("Role EB share (%)", 55.9, pct(len(EB), N)), ("Role TS share (%)", 50.6, pct(len(TS), N)),
-    ("Role IT share (%)", 5.9, pct(n(lambda m: has(m, "IT")), N)), ("Role PT share (%)", 12.9, pct(n(lambda m: has(m, "PT")), N)),
-    ("Records with two roles", 43, n(lambda m: len(roles(m)) == 2)), ("Records with roles TS and EB", 36, n(lambda m: m["role"] == "TS/EB")),
-    ("Benchmarks from 2025 or 2026 (%)", 57.9, pct(n(lambda m: year(m) >= 2025, EB), len(EB))),
-    ("Verified or inferred records", 78, len(VI)),
-    ("TS share among verified or inferred (%)", 65.4, pct(n(lambda m: has(m, "TS"), VI), len(VI))),
-    ("EB share among verified or inferred (%)", 53.8, pct(n(lambda m: has(m, "EB"), VI), len(VI))),
-    ("Peer-reviewed records", 145, len(peer)), ("Peer-reviewed share (%)", 85.3, pct(len(peer), N)),
-    ("Preprint-only records", 21, n(lambda m: ch[m["ref"]] == "Preprint only")),
-    ("Preprint-only share (%)", 12.4, pct(n(lambda m: ch[m["ref"]] == "Preprint only"), N)),
-    ("Repository-only records", 4, n(lambda m: ch[m["ref"]] == "Data repository only")),
-    ("ACL Anthology venues among peer-reviewed (%)", 64.1, pct(n(lambda m: ch[m["ref"]] in acl_classes, peer), len(peer))),
-    ("Preprint-only share of benchmarks (%)", 13.7, pct(n(lambda m: ch[m["ref"]] == "Preprint only", EB), len(EB))),
-    ("QA share (%)", 27.6, pct(n(lambda m: m["task"] == "QA"), N)),
-    ("QA share of benchmarks (%)", 46.3, pct(n(lambda m: m["task"] == "QA", EB), len(EB))),
-    ("Reasoning flag set", 26, len(rea)), ("Reasoning flag share (%)", 15.3, pct(len(rea), N)),
-    ("Reasoning flag: benchmarks", 22, n(lambda m: has(m, "EB"), rea)),
-    ("Reasoning flag: with training data", 11, n(lambda m: set(roles(m)) & {"PT", "IT", "TS"}, rea)),
-    ("General domain share (%)", 30.6, pct(n(lambda m: "Gen" in dom(m)), N)),
-    ("Records with several domains", 76, n(lambda m: len(dom(m)) > 1)),
-    ("Empty domain-role cells", 11, len(S1["empty_list"]) if isinstance(S1["empty_list"], list) else S1["empty_cells"]),
-    ("Domains covered by instruction-tuning data", 6, len({d for m in cat if has(m, "IT") for d in dom(m)})),
-    ("Median size of the benchmarks counted in items", 4199, eb_items["median"]),
-    # RQ2
-    ("Construction Nat (%)", 44.7, pct(n(lambda m: m["constr"] == "Nat"), N)),
-    ("Construction Mix (%)", 23.5, pct(n(lambda m: m["constr"] == "Mix"), N)),
-    ("Construction Der (%)", 16.5, pct(n(lambda m: m["constr"] == "Der"), N)),
-    ("Mixed and derived records", 68, n(lambda m: m["constr"] in ("Mix", "Der"))),
-    ("Generated, translated or mixed, 2020 to 2023 (%)", 27.5, pct(n(lambda m: gen(m) and period(m) == "2020-2023"), n(lambda m: period(m) == "2020-2023"))),
-    ("Generated, translated or mixed, 2025 (%)", 50.8, pct(n(lambda m: gen(m) and year(m) == 2025), n(lambda m: year(m) == 2025))),
-    ("Generated, translated or mixed, 2026 (%)", 55.0, pct(n(lambda m: gen(m) and year(m) == 2026), n(lambda m: year(m) == 2026))),
-    ("Generated, translated or mixed, 2025, verified or inferred (%)", 38.1, pct(n(lambda m: gen(m) and year(m) == 2025, VI), n(lambda m: year(m) == 2025, VI))),
-    ("Benchmarks translated, synthetic or mixed (%)", 50.5, pct(n(gen, EB), len(EB))),
-    ("Instruction-tuning records translated, synthetic or mixed", 7, n(lambda m: has(m, "IT") and gen(m))),
-    ("Manual annotation (%)", 42.4, pct(n(lambda m: m["annot"] == "Man"), N)),
-    ("Automatic annotation (%)", 20.0, pct(n(lambda m: m["annot"] == "Auto"), N)),
-    ("Semi-automatic annotation (%)", 14.7, pct(n(lambda m: m["annot"] == "Semi"), N)),
-    ("LLM-annotated records", 19, n(lambda m: m["annot"] == "LLM")),
-    ("Manual annotation, 2024 (%)", 57.5, pct(n(lambda m: m["annot"] == "Man" and year(m) == 2024), n(lambda m: year(m) == 2024))),
-    ("Manual annotation, 2025 (%)", 35.6, pct(n(lambda m: m["annot"] == "Man" and year(m) == 2025), n(lambda m: year(m) == 2025))),
-    ("Manual annotation, 2026 (%)", 25.0, pct(n(lambda m: m["annot"] == "Man" and year(m) == 2026), n(lambda m: year(m) == 2026))),
-    ("At least one QC practice (%)", 91.2, pct(len(anyqc), N)),
-    ("Human validation (%)", 68.2, pct(len(qc["HUM"]), N)), ("Filtering or deduplication (%)", 64.1, pct(len(qc["FILT"]), N)),
-    ("Agreement statistic (%)", 24.7, pct(len(IAA), N)),
-    ("Agreement among manually or semi-automatically annotated (%)", 36.1, pct(sum(1 for m in man_semi if m["ref"] in IAA), len(man_semi))),
-    ("Agreement among manually annotated (%)", 43.1, pct(sum(1 for m in cat if m["annot"] == "Man" and m["ref"] in IAA), n(lambda m: m["annot"] == "Man"))),
-    ("Human validation among LLM-annotated", 13, sum(1 for m in cat if m["annot"] == "LLM" and m["ref"] in qc["HUM"])),
-    ("Human validation among synthetic or mixed", 40, sum(1 for m in cat if m["constr"] in ("Syn", "Mix") and m["ref"] in qc["HUM"])),
-    ("Synthetic or mixed records", 47, n(lambda m: m["constr"] in ("Syn", "Mix"))),
-    ("Mixed records reporting agreement", 10, sum(1 for m in cat if m["constr"] == "Mix" and m["ref"] in IAA)),
-    # RQ3
-    ("Source identifies MSA (q1 yes or partly)", 53, n(lambda m: q1(m) in ("yes", "partly"))),
-    ("Source identifies MSA (%)", 31.2, pct(n(lambda m: q1(m) in ("yes", "partly")), N)),
-    ("q1 yes", 45, n(lambda m: q1(m) == "yes")), ("q1 partly", 8, n(lambda m: q1(m) == "partly")), ("q1 no", 117, n(lambda m: q1(m) == "no")),
-    ("Variety code names MSA", 46, var["MSA"] + var["MSA+V"] + var["MSA+L"]),
-    ("Variety code names MSA (%)", 27.1, pct(var["MSA"] + var["MSA+V"] + var["MSA+L"], N)),
-    ("Variety MSA", 37, var["MSA"]), ("Variety MSA+V", 8, var["MSA+V"]), ("Variety MSA+L", 1, var["MSA+L"]),
-    ("Variety Ar", 58, var["Ar"]), ("Variety Ar+L", 14, var["Ar+L"]), ("Variety ML", 50, len(ML)), ("Variety CAL or CAL+L", 2, var["CAL"] + var["CAL+L"]),
-    ("Other varieties present (q2)", 22, n(lambda m: q2(m) in ("yes, stated", "yes, evident"))),
-    ("Other varieties present (%)", 12.9, pct(n(lambda m: q2(m) in ("yes, stated", "yes, evident")), N)),
-    ("q2 yes, stated", 14, n(lambda m: q2(m) == "yes, stated")), ("q2 yes, evident", 8, n(lambda m: q2(m) == "yes, evident")),
-    ("q3 yes", 4, n(lambda m: q3(m) == "yes")), ("q3 no", 11, n(lambda m: q3(m) == "no")), ("q3 not determined", 6, n(lambda m: q3(m) == "not determined")),
-    ("Release separation labelled by the authors", 5, n(lambda m: m["var3"].get("release_separation") == "yes, labelled by the authors", ML)),
-    ("Release separation by automatic language identification", 4, n(lambda m: m["var3"].get("release_separation") == "yes, by automatic language identification", ML)),
-    ("No release separation", 41, n(lambda m: m["var3"].get("release_separation") == "no", ML)),
-    ("Tier Verified", 44, tiers["Verified"]), ("Tier Inferred", 34, tiers["Inferred"]), ("Tier Mixed", 21, tiers["Mixed"]),
-    ("Tier Verified-Classical", 1, tiers["Verified-Classical"]), ("Tier Uncertain", 70, tiers["Uncertain"]),
-    ("Tier Uncertain (%)", 41.2, pct(tiers["Uncertain"], N)),
-    ("Uncertain among pre-training corpora", 13, n(lambda m: has(m, "PT") and m["msa_tier"] == "Uncertain")),
-    ("Uncertain among benchmarks", 41, n(lambda m: m["msa_tier"] == "Uncertain", EB)),
-    ("Uncertain among task-specific", 23, n(lambda m: m["msa_tier"] == "Uncertain", TS)),
-    ("Uncertain among instruction tuning", 5, n(lambda m: has(m, "IT") and m["msa_tier"] == "Uncertain")),
-    # RQ4
-    ("Origin: existing datasets (%)", 48.8, pct(len(O["EXIST"]), N)), ("Origin: web (%)", 25.3, pct(len(O["WEB"]), N)),
-    ("Origin not reported (%)", 2.4, pct(len(O["NR"]), N)),
-    ("Source named concretely (%)", 85.3, pct(sum(1 for r in refs if P[r]["spec"] == "Named source"), N)),
-    ("Source described only generically (%)", 14.1, pct(sum(1 for r in refs if P[r]["spec"] == "Generic description"), N)),
-    ("Records with a reuse link", 85, len({int(e["ref"]) for e in E})),
-    ("Reuse links", 235, len(E)), ("Verified links", 230, len(EV)), ("Pending links", 5, len(EP)),
-    ("Records with a verified link", 83, len({int(e["ref"]) for e in EV})),
-    ("Distinct upstream resources (by resource key)", 189, len({e["resource_key"] for e in E})),
-    ("Verified links between two reviewed records", 53, len(incat_v)),
-    ("Records involved in those links", 68, len(incat_records)),
-    ("Translation links", 63, len(tr)),
-    ("Translation links from English or multilingual sources", 61, sum(1 for e in tr if str(e.get("source_language", "")).startswith(("English", "multilingual")))),
-    ("Links stating a version (%)", 7.7, pct(sum(1 for e in E if e.get("version_stated") is True), len(E))),
-    ("Verified links to resources outside the reviewed set (%)", 77.0, pct(len(EV) - len(incat_v), len(EV))),
-    # RQ5
-    ("Location identified", 147, len(loc)), ("Location identified (%)", 86.5, pct(len(loc), N)),
-    ("Located with data files present", 119, len(files)), ("Located with data files present (%)", 70.0, pct(len(files), N)),
-    ("Records with access conditions", 28, cond["registration or form"] + cond["gated (automatic)"] + cond["on request"] + cond["restricted licence only"]),
-    ("Records with access conditions (%)", 16.5, pct(cond["registration or form"] + cond["gated (automatic)"] + cond["on request"] + cond["restricted licence only"], N)),
-    ("Records with a persistent identifier", 16, n(lambda m: bool(m["acc3"]["persistent_identifier"]))),
-    ("Standard licence", 89, len(lic)), ("Standard licence (%)", 52.4, pct(len(lic), N)),
-    ("Standard licence stated in the paper", 25, len(A["LIC_STD"])), ("Standard licence stated in the paper (%)", 14.7, pct(len(A["LIC_STD"]), N)),
-    ("No licence anywhere (%)", 33.5, pct(len(A["LIC_NR"]), N)),
-    ("Split information", 90, len(split)), ("Split information (%)", 52.9, pct(len(split), N)),
-    ("Version identified", 42, len(ver)), ("Version identified (%)", 24.7, pct(len(ver), N)),
-    ("No version information", 123, len(A["VER_NONE"])),
-    ("Pre-training corpora with split information", 4, n(lambda m: has(m, "PT") and m["ref"] in split)),
-    ("Funnel: located, files present, licensed", 82, len(files & lic)),
-    ("Funnel: and split information", 53, len(files & lic & split)),
-    ("Funnel: all four conditions", 16, len(files & lic & split & ver)),
-    ("Funnel: all four, Arabic-only resources", 6, sum(1 for r in files & lic & split & ver if monoling(by[r]))),
-    ("Funnel: all four, paper-stated licences only", 6, len(files & A["LIC_STD"] & split & ver)),
-    ("Completeness: median indicators met", 7, SC["median"]),
-    ("Completeness: median share of applicable indicators (%)", 77.8, round(SC["median_pct"], 1)),
-    ("Completeness: mean share of applicable indicators (%)", 77.0, round(SC["mean_pct"], 1)),
-    ("Completeness: records meeting all applicable indicators", 14, SC["all_applicable"]),
-    ("Size indicator met (%)", 98, round(SC["share"]["Size reported"] * 100) if SC["share"]["Size reported"] <= 1 else round(SC["share"]["Size reported"])),
-]
-bad = 0
-for label, paper, got in CHECKS:
-    ok = paper == got
-    bad += not ok
-    print(f"{'OK   ' if ok else 'DIFF '} {label}: paper {paper}, recomputed {got}")
-print(f"\n{len(CHECKS) - bad} of {len(CHECKS)} numbers match.")
-sys.exit(1 if bad else 0)
+def c(label, pattern, *expected):
+    checks.append((label, pattern, [str(v) for v in expected]))
+
+# ---- PRISMA flow (Section 3.4 and Figure 1) ----
+c("identified", r"(\d+) records were identified", PR["identified"])
+c("identified by search / citation", r"(\d+) from the searches[^.]*?(\d+) from citation", PR["identified_by"]["search"], PR["identified_by"]["citation"])
+c("duplicates and screened", r"(\d+) duplicates[^.]*?(\d+) records were screened", PR["duplicates"], PR["screened"])
+c("excluded at title and abstract", r"(\d+) were excluded \(EC3: (\d+); IC4: (\d+); EC1: (\d+); IC1: (\d+); reason not recorded: (\d+)\)", PR["excluded_title_abstract"], *(PR["excluded_title_abstract_by_criterion"][k] for k in ("EC3", "IC4", "EC1", "IC1", "not")))
+c("full text assessed and excluded", r"The full texts of the remaining (\d+) records were all retrieved and assessed against every criterion, and (\d+) were excluded \(IC2: (\d+); EC3: (\d+); IC1: (\d+); EC1: (\d+); IC4: (\d+); IC3: (\d+); IC5: (\d+)\)", PR["assessed"], PR["excluded_full_text"], *(PR["excluded_full_text_by_criterion"][k] for k in ("IC2", "EC3", "IC1", "EC1", "IC4", "IC3", "IC5")))
+c("included", r"The (\d+) included records comprise", PR["included"])
+c("IC2 exclusions", r"IC2 (\d+)", PR["excluded_full_text_by_criterion"]["IC2"])
+c("channels", r"(\d+) peer-reviewed publications, (\d+) preprint-only records, and (\d+) repository-only releases",
+  R1["peer_reviewed"], R1["channels"]["Preprint only"], R1["channels"]["Data repository only"])
+
+# ---- RQ1 ----
+c("since 2024", r"(\d+) records \((\d+\.\d) percent\) are from 2024 or later", R1["since2024"], pct(R1["since2024"], R1["n_records"]))
+c("role counts", r"Counting a record under every role it holds, (\d+) records are evaluation benchmarks, (\d+) are task-specific datasets, (\d+) are pre-training corpora, and (\d+) are instruction-tuning datasets; (\d+) records hold two roles", R1["role_counts"]["EB"], R1["role_counts"]["TS"], R1["role_counts"]["PT"], R1["role_counts"]["IT"], R1["multi_role"])
+c("tasks", r"Question answering is the largest task family \((\d+) records\), followed by text classification \((\d+)\), general-purpose resources \((\d+),[^)]*\), sequence labelling and information extraction \((\d+)\), machine translation \((\d+)\), summarisation \((\d+)\), and semantic analysis \((\d+)\)", *(R1["tasks"][k] for k in ("QA", "TC", "GP", "SL", "MT", "SUM", "SEM")))
+c("domains general / news / wikipedia", r"General or multi-genre text is the most frequent domain \((\d+) records\), followed by news \((\d+)\), Wikipedia \((\d+)\)", R1["domains"]["Gen"], R1["domains"]["News"], R1["domains"]["Wiki"])
+c("ACL Anthology and channels", r"ACL Anthology hosts (\d+) records: (\d+) at main \*ACL conferences, (\d+) at Arabic-NLP venues[^;]*?, (\d+) at LREC, and (\d+) at other \*ACL workshops; (\d+) records are journal articles, (\d+) appeared at machine-learning.*?conferences, and (\d+) at other conferences", R1["acl_anthology"], *(R1["channels"][k] for k in ("Main *ACL conferences", "Arabic-NLP venues", "LREC", "Other *ACL workshops", "Journals", "ML/AI & IR conferences", "Other conferences")))
+c("size reported and comparable", r"A size is reported for (\d+) of the \d+ records, and a single comparable value with its unit is recorded for (\d+)", CO["share_detail"]["Size reported"]["met"], R1["n_with_size"])
+c("multilingual size scope", r"Of the (\d+) records whose release contains other languages \(the (\d+) Arabic sections[^)]*?\), (\d+) give or allow counting the size of the Arabic section, (\d+) give an Arabic figure together with a total, and (\d+) give only a total", sum(1 for m in CAT if m["variety"].startswith("ML") or m["variety"].endswith("+L")), R3["multilingual_records"]["count"], MLS["arabic"], MLS["arabic_and_total"], MLS["total"])
+
+# ---- RQ2 ----
+c("construction", r"Of the \d+ records, (\d+) \((\d+\.\d) percent\) were collected natively, (\d+) \((\d+\.\d) percent\) were derived.*?, (\d+) \((\d+\.\d) percent\) were translated or adapted into Arabic, (\d+) \((\d+\.\d) percent\) were generated.*?, and (\d+) \((\d+\.\d) percent\) mix these methods", *[x for k in ("Nat", "Der", "Tr", "Syn", "Mix") for x in (R2["constr"][k], pct(R2["constr"][k], 175))])
+c("annotation", r"Manual annotation is reported for (\d+) records \((\d+\.\d) percent\), automatic annotation for (\d+) \((\d+\.\d) percent\), semi-automatic annotation.*?, for (\d+) \((\d+\.\d) percent\), and model-assisted annotation without systematic human correction for (\d+) \((\d+\.\d) percent\); (\d+) records carry no label layer", *[x for k in ("Man", "Auto", "Semi", "LLM") for x in (R2["annot"][k], pct(R2["annot"][k], 175))], R2["annot"]["None"])
+c("any QC practice", r"At least one quality-control practice is described for (\d+) records \((\d+\.\d) percent\), and (\d+) records describe more than one; (\d+) describe none", R2["qc_status"]["Any"], pct(R2["qc_status"]["Any"], 175), R2["qc_more_than_one"], R2["qc_status"]["None"])
+c("QC practices", r"Human validation or review is the most frequent practice \((\d+) records\), followed by filtering or deduplication \((\d+)\), automatic checks or model-based scoring \((\d+)\), annotation guidelines \((\d+)\), and an agreement statistic between annotators \((\d+)\)", *(R2["qc_practices"][k] for k in ("HUM", "FILT", "AUTO", "GUID", "IAA")))
+c("IAA among manual", r"(\d+) of the (\d+) manually annotated records", R2["iaa_among_manual"], R2["n_manual"])
+
+# ---- RQ3 ----
+EG = R3["evidence_groups"]; EK = R3["evidence_kinds"]; EC = R3["evidence_codes"]
+c("evidence groups", r"For (\d+) records \((\d+\.\d) percent\) the authors themselves document the variety: (\d+) records carry an authors' statement[^.]*?(\d+) print counts by variety \((\d+) carry both\)",
+  EG["authors"]["count"], pct(EG["authors"]["count"], 175), EK["statement"]["count"], EK["counts"]["count"], sum(v["count"] for k, v in EC.items() if "statement" in k and "counts" in k))
+c("rule group", r"For (\d+) records \((\d+\.\d) percent\) MSA is not named by the authors[^.]*?(\d+) of these \d+ were also confirmed by a sample",
+  EG["rule"]["count"], pct(EG["rule"]["count"], 175), sum(v["count"] for k, v in EC.items() if "rule" in k and "sample" in k and "statement" not in k and "counts" not in k))
+c("sample-only group", r"For the remaining (\d+) records \((\d+\.\d) percent\) inclusion rests on a sample", EG["sample only"]["count"], pct(EG["sample only"]["count"], 175))
+c("sampled in all", r"In all, (\d+) records \((\d+\.\d) percent\) were sampled", EK["sample"]["count"], pct(EK["sample"]["count"], 175))
+c("third-party copies", r"for (\d+) of them \((\d+) sample-only and (\d+) rule-based records\) the sample was read from a public copy", R3["evidence_third_party_copy"]["count"], TP["sample_only"], TP["rule_based"])
+c("q1 yes / partly", r"The answer is yes for (\d+) records \((\d+\.\d) percent\) and partly for (\d+) \((\d+\.\d) percent\)", R3["q1"]["yes"]["count"], pct(R3["q1"]["yes"]["count"], 175), R3["q1"]["partly"]["count"], pct(R3["q1"]["partly"]["count"], 175))
+c("names MSA by group", r"(\d+) of the (\d+) records with authors' evidence identify MSA[^.]*?none of the (\d+) rule-based records does, and (\d+) of the (\d+) sample-only records do",
+  R3["names_msa_by_evidence_group"]["authors"]["count"], EG["authors"]["count"], EG["rule"]["count"], R3["names_msa_by_evidence_group"]["sample only"]["count"], EG["sample only"]["count"])
+c("multilingual records", r"Sixty records \((\d+\.\d) percent\) are the Arabic section of a multilingual release", pct(R3["multilingual_records"]["count"], 175))
+c("sensitivity TS vs EB", r"Benchmarks lead in the broad catalogue \((\d+) against (\d+)\) and among the records published since 2024 \((\d+) of (\d+) hold the benchmark role\), whereas task-specific datasets lead narrowly among the (\d+) records whose authors document the variety \((\d+) against (\d+)\) and among the (\d+) records with authors' evidence or a source rule \((\d+) against (\d+)\)", R1["role_counts"]["EB"], R1["role_counts"]["TS"], RECENT_EB, IN["recent_n"], SE["_meta"]["subset_sizes"]["authors"], SE["authors"]["role TS"].split()[0], SE["authors"]["role EB"].split()[0], SE["_meta"]["subset_sizes"]["authors_or_rule"], SE["authors_or_rule"]["role TS"].split()[0], SE["authors_or_rule"]["role EB"].split()[0])
+c("sensitivity sizes", r"on the (\d+) records whose MSA coverage is documented by their own authors[^.]*?on the (\d+) records with an authors' statement, counts, or a source rule; the remaining (\d+) records",
+  SE["_meta"]["subset_sizes"]["authors"], SE["_meta"]["subset_sizes"]["authors_or_rule"], 175 - SE["_meta"]["subset_sizes"]["authors_or_rule"])
+c("sample sizes", r"The samples ranged from (\d+) to (\d+) rows \(most often (\d+), (\d+), or (\d+) rows; (\d+) records were sampled with fewer than 20 rows",
+  SA["min"], SA["max"], SA["most_common"][0][0], SA["most_common"][1][0], SA["most_common"][2][0], SA["fewer_than_20"])
+c("whole files read", r"the whole file, or the whole Arabic set, was read for (\d+) records", len(SA["whole_file_refs"]))
+c("band 75 to 90", r"would move at most the (\d+) sampled records whose sample share", SA["band_75_90_count"])
+
+# ---- RQ4 ----
+c("origins existing datasets", r"Existing datasets are the most frequent origin \((\d+) records, (\d+\.\d) percent", R4["origin_counts"]["EXIST"], pct(R4["origin_counts"]["EXIST"], 175))
+c("origins other", r"ahead of web and news text \((\d+)\), Wikipedia or Wikidata \((\d+)\), text written for the dataset \((\d+)\), institutional records and examinations \((\d+)\), model-generated text \((\d+)\)",
+  R4["origin_counts"]["WEB"], R4["origin_counts"]["WIKI"], R4["origin_counts"]["WRIT"], R4["origin_counts"]["INST"], R4["origin_counts"]["LLM"])
+T = R4["trends"]["origin_existing_datasets_share"]
+c("origin trend", r"rises from (\d+\.\d) percent in 2020 to 2023 \((\d+) of (\d+)\) to (\d+\.\d) percent in 2024 \((\d+) of (\d+)\) and (\d+\.\d) percent in 2025 \((\d+) of (\d+)\)",
+  pct(T["2020-2023"]["count"], T["2020-2023"]["n"]), T["2020-2023"]["count"], T["2020-2023"]["n"], pct(T["2024"]["count"], T["2024"]["n"]), T["2024"]["count"], T["2024"]["n"], pct(T["2025"]["count"], T["2025"]["n"]), T["2025"]["count"], T["2025"]["n"])
+c("links and verified", r"The \d+ records contain (\d+) such links, of which (\d+) were verified", R4["edges"], R4["verified_links"])
+c("records with links", r"The links involve (\d+) records \((\d+\.\d) percent\)", R4["records_with_reuse"], pct(R4["records_with_reuse"], 175))
+c("verified-link records", r"(\d+) records \((\d+\.\d) percent\) have at least one verified link", R4["records_with_verified_link"], pct(R4["records_with_verified_link"], 175))
+c("distinct upstream and reused by two", r"The (\d+) links point to (\d+) distinct upstream resources, and (\d+) resources are reused by two or more records", R4["edges"], R4["distinct_upstream"], R4["upstream_reused_by_2plus"])
+c("modes and translation sources", r"The modes split into (\d+) links of filtering, sampling, or recombination, (\d+) translations, and (\d+) links that add an annotation layer[^.]*?\. Translation links are concentrated in benchmarks \((\d+) of (\d+)\) and instruction-tuning datasets \((\d+)\), and (\d+) of the (\d+) translate from English, (\d+) from a multilingual source that includes English, and (\d+) from Chinese", R4["modes"]["F"], R4["modes"]["T"], R4["modes"]["A"], R4["mode_by_role_links"]["T"]["EB"], R4["modes"]["T"], R4["mode_by_role_links"]["T"]["IT"], R4["translation_source_language"]["English"], R4["translation_links"], R4["translation_source_language"]["multilingual including English"], R4["translation_source_language"]["Chinese"])
+c("in-catalogue links", r"Fifty-eight links join two reviewed records and involve (\d+) of them", R4["in_catalogue_records_involved"])
+c("in-catalogue link count", r"(Fifty-eight) links join two reviewed records", WORD[R4["in_catalogue_links"]])
+c("versions on links", r"The version or snapshot of the upstream resource is stated for (\d+) of the (\d+) links \((\d+\.\d) percent\)", R4["versions_stated"], R4["edges"], pct(R4["versions_stated"], R4["edges"]))
+c("translation evidence", r"For the (\d+) translation links, the evidence for the source language is the downstream paper in (\d+) cases \(with a stored quotation for (\d+) of them\) and the upstream resource's own description in (\d+), and for (\d+) links", R4["translation_links"], TE["downstream"], TE["stored quote"], TE["upstream"], TE["none"])
+
+# ---- RQ5 ----
+OA = R5["observed_availability"]; F = R5["funnel"]["observed_only"]["stages"]; FA = R5["funnel"]["new_rule"]["stages"]
+c("location identified", r"A location of the data is identified by the paper or the authors' card for (\d+) records \((\d+\.\d) percent", R5["location_identified"]["yes"]["count"], pct(R5["location_identified"]["yes"]["count"], 175))
+c("observed availability", r"observed at the release for (\d+) records[^.]*?data files were present for (\d+) records, the location was reachable but held no data files for (\d+), and the location was unreachable for (\d+); the remaining (\d+) records \((\d+\.\d) percent\) were not observed",
+  175 - OA["not observed"]["count"], OA["data files present"]["count"], OA["location reachable, no data files"]["count"], OA["location unreachable"]["count"], OA["not observed"]["count"], pct(OA["not observed"]["count"], 175))
+c("files found anywhere vs location+files", r"data files were found for (\d+) records \((\d+\.\d) percent\)[^.]*?whereas (\d+) records \((\d+\.\d) percent\) have both an identified location and files present",
+  R5["files_present_any_location_status"]["count"], pct(R5["files_present_any_location_status"]["count"], 175), R5["location_identified_and_files_present"]["count"], pct(R5["location_identified_and_files_present"]["count"], 175))
+c("funnel observed", r"to the (\d+) records whose availability was observed: (\d+) \((\d+\.\d) percent\) have an identified location with files present, (\d+) of these \((\d+\.\d) percent\) also have a standard licence, (\d+) \((\d+\.\d) percent\) also give split information, and (\d+) \((\d+\.\d) percent\) also carry a version identifier",
+  F["all records"]["count"], F["location"]["count"], round(100 * F["location"]["share"], 1), F["and standard licence"]["count"], round(100 * F["and standard licence"]["share"], 1), F["and split information"]["count"], round(100 * F["and split information"]["share"], 1), F["and version identifier"]["count"], round(100 * F["and version identifier"]["share"], 1))
+c("funnel all 175", r"Over all \d+ records the same stages are (\d+), (\d+), (\d+), and (\d+) \((\d+\.\d), (\d+\.\d), (\d+\.\d), and (\d+\.\d) percent\)",
+  FA["location"]["count"], FA["and standard licence"]["count"], FA["and split information"]["count"], FA["and version identifier"]["count"], round(100 * FA["location"]["share"], 1), round(100 * FA["and standard licence"]["share"], 1), round(100 * FA["and split information"]["share"], 1), round(100 * FA["and version identifier"]["share"], 1))
+c("all four conditions", r"The (\d+) records that meet all four conditions", len(R5["funnel_final_records"]["new_rule"]))
+c("licence classes", r"applies to (\d+) records \((\d+\.\d) percent\), but it is stated in the paper for only (\d+) \((\d+\.\d) percent\); for (\d+) records it appears only in the repository[^.]*?\. Twenty-one records carry non-standard or vague terms, and for (\d+) records \((\d+\.\d) percent\) no licence", R5["licence_class"]["Std"]["count"] + R5["licence_class"]["Std*"]["count"], pct(R5["licence_class"]["Std"]["count"] + R5["licence_class"]["Std*"]["count"], 175), R5["licence_class"]["Std"]["count"], pct(R5["licence_class"]["Std"]["count"], 175), R5["licence_class"]["Std*"]["count"], R5["licence_class"]["NR"]["count"], pct(R5["licence_class"]["NR"]["count"], 175))
+c("vague licences", r"(Twenty-one) records carry non-standard or vague terms", WORD[R5["licence_class"]["Vague"]["count"]])
+c("persistent identifiers", r"exists for (\d+) records \((\d+\.\d) percent\)", R5["persistent_identifiers"]["records_with_identifier"]["count"], pct(R5["persistent_identifiers"]["records_with_identifier"]["count"], 175))
+c("completeness mean", r"The records meet (\d+\.\d) of the applicable indicators on average \((\d+\.\d) percent; median (\d+\.\d) percent\)", round(CO["mean"], 1), CO["mean_pct"], CO["median_pct"])
+c("completeness all / ge7 / le4", r"(\d+) records \((\d+\.\d) percent\) meet every applicable indicator, (\d+) meet at least seven, and (\d+) meet four or fewer", CO["all_applicable"], pct(CO["all_applicable"], 175), CO["ge7"], CO["le4"])
+c("annotation not applicable", r"applicable to the (\d+) records with a label layer", 175 - CO["annotation_not_applicable"]["n"])
+
+# ---- Discussion insights ----
+c("recent sample-only and multilingual", r"Of the (\d+) records published since 2024, (\d+) rest on a sample alone for their MSA coverage, against (\d+) of the (\d+) earlier records; (\d+) of the \d+ are the Arabic section of a multilingual release, and (\d+) of those \d+ are sample-only", IN["recent_n"], IN["recent_sample_only"], IN["evidence_by_period"]["2020-2023"]["sample"], R1["period_counts"]["2020-2023"], IN["recent_multilingual"], IN["recent_multilingual_and_sample_only"])
+c("recent translated and sample-only", r"(\d+) of the \d+ recent records build on a translated upstream, and (\d+) of these \d+ are also sample-only", IN["recent_translated"], IN["recent_sample_only_and_translated"])
+
+# ---- run ----
+fails = []; passed = 0
+for label, pattern, expected in checks:
+    m = re.search(pattern, TEX, re.S)
+    if not m:
+        fails.append(f"NOT FOUND  {label}: pattern did not match the paper sources"); continue
+    got = [g for g in m.groups()]
+    if got != expected:
+        fails.append(f"MISMATCH   {label}: paper {got} vs data {expected}")
+    else:
+        passed += 1
+print(f"{passed} of {len(checks)} checks passed")
+for f in fails: print(f)
+sys.exit(1 if fails else 0)
