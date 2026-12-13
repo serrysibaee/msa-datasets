@@ -328,4 +328,4 @@ The checker holds 59 checks, each anchored on a sentence of the paper; `run_all.
 
 Code: MIT. Catalogue, codebook, logs, and documentation: CC BY 4.0. The supporting passages are short quotations from the cited papers and remain under their authors' copyright. To add a dataset or report an error, please open an issue.
 
-Please cite the paper (see `CITATION.cff`). The publication details and DOI will be added here once available.
+Please cite the paper (see `CITATION.cff`). The repository is archived on Zenodo: [10.5281/zenodo.25166391](https://doi.org/10.5281/zenodo.25166391) (all versions; version 3.0 is [10.5281/zenodo.25166392](https://doi.org/10.5281/zenodo.25166392)). The publication details of the paper will be added here once available.
