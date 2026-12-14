@@ -13,13 +13,13 @@ authors:
     orcid: "https://orcid.org/0009-0005-6775-547X"
     given-names: Hasan
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
-  - family-names: Alhabashi
-    orcid: "https://orcid.org/0000-0001-7738-9489"
-    given-names: Yasser
-    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
   - family-names: Ammar
     orcid: "https://orcid.org/0000-0003-0795-132X"
     given-names: Adel
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+  - family-names: Alhabashi
+    orcid: "https://orcid.org/0000-0001-7738-9489"
+    given-names: Yasser
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
   - family-names: Boulila
     orcid: "https://orcid.org/0000-0003-2133-0757"
@@ -53,10 +53,10 @@ preferred-citation:
       given-names: Serry
     - family-names: Akhras
       given-names: Hasan
-    - family-names: Alhabashi
-      given-names: Yasser
     - family-names: Ammar
       given-names: Adel
+    - family-names: Alhabashi
+      given-names: Yasser
     - family-names: Boulila
       given-names: Wadii
   year: 2026
