@@ -2,16 +2,16 @@
 
 A curated list of Arabic datasets of the foundation-model era (2020-2026) whose Arabic text is more than 75 percent **Modern Standard Arabic (MSA)**, organised by their role in the model lifecycle, together with the data and code behind the list. For every dataset the evidence for its MSA share (the authors' statement, counts by variety, a documented source rule, or a sample of the release) is recorded in `data/catalogue.json` and in the sheet Evidence of the workbook.
 
-This repository accompanies the systematic review **"Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"** by Serry Sibaee, Hasan Akhras, Adel Ammar, and Wadii Boulila (Robotics and Internet of Things Laboratory, Prince Sultan University), 2026. Paper link: to be added.
+This repository accompanies the systematic review **"Modern Standard Arabic Datasets in the Foundation-Model Era: A Systematic Review across the Data Lifecycle"** by Serry Sibaee, Hasan Akhras, Yasser Alhabashi, Adel Ammar, and Wadii Boulila (Robotics and Internet of Things Laboratory, Prince Sultan University), 2026. Paper link: to be added.
 
-The list covers **175 records**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release (inspections between 3 November and 13 December 2026). A dataset with two roles appears under both. Each paper link is labelled with its venue (for preprints, the preprint server), and each data link with the platform that hosts the data. Where the paper (or, for a corpus released without a paper, its card) names no location of the data, the data column says "Not stated in the paper", with "(on request)" where the paper says the data are available from the authors; "Not established" marks the records whose full text could not be read. Copies of the data found only by search are not linked (codebook, rule R5). Datasets whose paper explicitly states a reasoning objective are also listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).
+The list covers **174 records**. Each dataset is described by its task, domain, access, and licence as stated by its paper or observed at its release (inspections between 3 November and 13 December 2026). A dataset with two roles appears under both. Each paper link is labelled with its venue (for preprints, the preprint server), and each data link with the platform that hosts the data. Where the paper (or, for a corpus released without a paper, its card) names no location of the data, the data column says "Not stated in the paper", with "(on request)" where the paper says the data are available from the authors; "Not established" marks the records whose full text could not be read. Copies of the data found only by search are not linked (codebook, rule R5). Datasets whose paper explicitly states a reasoning objective are also listed together in a [separate section](#datasets-with-a-stated-reasoning-objective).
 
 ## Contents
 
 - [Pre-training corpora](#pre-training-corpora) (19)
 - [Instruction-tuning data](#instruction-tuning-data) (10)
 - [Task-specific training data](#task-specific-training-data) (92)
-- [Evaluation benchmarks](#evaluation-benchmarks) (105)
+- [Evaluation benchmarks](#evaluation-benchmarks) (104)
 - [Datasets with a stated reasoning objective](#datasets-with-a-stated-reasoning-objective) (29)
 - [Data, code, and reproduction](#data-code-and-reproduction)
 - [Licence and citation](#licence-and-citation)
@@ -188,7 +188,6 @@ The list covers **175 records**. Each dataset is described by its task, domain, 
 | BorderLines | 2024 | Question answering | Wikipedia, Other | Repository | Not stated | [NAACL](https://aclanthology.org/2024.naacl-long.213/) | [GitHub](https://github.com/manestay/borderlines) |
 | CIDAR | 2024 | General-purpose | General, Culture | Repository | APACHE-2.0 | [Findings of ACL](https://aclanthology.org/2024.findings-acl.764/) | [Hugging Face](https://huggingface.co/datasets/arbml/CIDAR) |
 | Event-Arguments Corpus | 2024 | Sequence labelling and information extraction | General, News | Restricted | Not stated | [ArabicNLP](https://aclanthology.org/2024.arabicnlp-1.26/) | [Birzeit University](https://sina.birzeit.edu/wojood) |
-| FLORES-200 | 2024 | Machine translation | Wikipedia, Other | Repository | CC-BY-SA-4.0 (release) | [arXiv](https://arxiv.org/abs/2207.04672) | [GitHub](https://github.com/facebookresearch/fairseq/tree/nllb) |
 | Gazelle | 2024 | General-purpose | General, Educational | Not reported | Not stated | [Findings of EMNLP](https://aclanthology.org/2024.findings-emnlp.941/) | Not stated in the paper |
 | GeniL | 2024 | Text classification | Web | Stated, no location | Not stated | [OpenReview](https://openreview.net/forum?id=kLH4ccaL21) | Not stated in the paper |
 | HumVI | 2024 | Text classification | News, Other | Repository | MIT (release) | [Findings of EMNLP](https://aclanthology.org/2024.findings-emnlp.743/) | [GitHub](https://github.com/dataminr-ai/humvi-dataset) |
@@ -307,19 +306,19 @@ pip install -r requirements.txt
 bash run_all.sh
 ```
 
-The checker holds 59 checks, each anchored on a sentence of the paper; `run_all.sh` ends with `59 of 59 checks passed` when the paper and the data agree.
+The checker holds 63 checks, each anchored on a sentence of the paper; `run_all.sh` ends with `63 of 63 checks passed` when the paper and the data agree.
 
 | Path | Content |
 |---|---|
-| `data/catalogue.json`, `data/catalogue.csv` | The coded catalogue, one record per row (175 records): codes, the extraction-sheet cells, the three access fields, the three variety questions, the size record, and the evidence that MSA is above 75 percent of the Arabic text (statement, counts, source rule, sample). The CSV is a flat view of the main codes. |
+| `data/catalogue.json`, `data/catalogue.csv` | The coded catalogue, one record per row (174 records): codes, the extraction-sheet cells, the three access fields, the three variety questions, the size record, and the evidence that MSA is above 75 percent of the Arabic text (statement, counts, source rule, sample). The CSV is a flat view of the main codes. |
 | `data/MSA_Survey_Workbook.xlsx` | The survey workbook: the screened records with their outcome and criterion, the included records with the extraction sheet, and the sheet Evidence with the IC2 evidence and the independent checks of every record. |
 | `data/qc_sup.json`, `data/access_sup.json`, `data/origin_sup.json`, `data/sup_percode.json` | Supplementary code sets: quality-control practices; access, licence, and version classes; origin of the data; size and source indicators. |
 | `data/channel.json`, `data/keymap.json`, `data/paper_links.json`, `data/paper_venues.json` | Publication channel, BibTeX keys, and the paper links and venue labels used on this page. |
-| `provenance/reuse_edges.json` | The reuse network: each link with the reused resource, the reuse mode, the stated version, a supporting passage, and `verification` (`verified`, or `pending` for a link without a stored passage). |
-| `provenance/upstream_links.json`, `provenance/reuse_status_by_record.json` | Paper and data links of the upstream resources; per record, verified reuse, pending reuse link only, or no reuse link. |
+| `provenance/reuse_edges.json` | The reuse network: each link with the reused resource, the reuse mode, the stated version, the location of the supporting passage (the passage itself where quoted), and `verification` (`verified` for every link). |
+| `provenance/upstream_links.json`, `provenance/reuse_status_by_record.json` | Paper and data links of the upstream resources; per record, verified reuse link(s) or no reuse link. |
 | `codebook/codebook.md` | Field dictionary and coding rules. |
 | `logs/ledger_records.csv` | The screening ledger: one row per identified record with its route, stage, criterion, duplicate grouping, catalogue record, and reading note. `scripts/prisma_counts.py` recomputes the PRISMA flow from it. |
-| `logs/change_log.json`, `logs/change_log_2026-12-13.json` | Every change made to a recorded value during verification, with the record, the field, the old and new value, the basis, and the date. |
+| `logs/change_log.json`, `logs/change_log_2026-12-13.json`, `logs/change_log_2026-12-14.json` | Every change made to a recorded value during verification, with the record, the field, the old and new value, the basis, and the date. |
 | `scripts/` | Analysis scripts (`rq1.py` to `rq5.py`, `reftables.py`, `completeness.py`, `sensitivity.py`, `insights.py`, `sample_stats.py`, `catalogue.py`, `appendix_sup.py`, `excluded_table.py`, `readiness_table.py`, `role_profiles.py`, `tables_compact.py`, `prisma_counts.py`; shared definitions in `msa_common.py`), `check_paper_numbers.py`, and `make_readme.py`. |
 | `outputs/` | The generated statistics, the generated LaTeX tables, and the results figures as used in the paper. |
 | `paper/` | The manuscript sources (ACM template) and the online supplement; `paper/make_tables.py` copies the generated tables and figures into them. |
@@ -328,4 +327,4 @@ The checker holds 59 checks, each anchored on a sentence of the paper; `run_all.
 
 Code: MIT. Catalogue, codebook, logs, and documentation: CC BY 4.0. The supporting passages are short quotations from the cited papers and remain under their authors' copyright. To add a dataset or report an error, please open an issue.
 
-Please cite the paper (see `CITATION.cff`). The repository is archived on Zenodo: [10.5281/zenodo.25166391](https://doi.org/10.5281/zenodo.25166391) (all versions; version 3.0 is [10.5281/zenodo.25166392](https://doi.org/10.5281/zenodo.25166392)). The publication details of the paper will be added here once available.
+Please cite the paper (see `CITATION.cff`). The repository is archived on Zenodo: [10.5281/zenodo.25166391](https://doi.org/10.5281/zenodo.25166391) (all versions; version 3.1 is [10.5281/zenodo.25185350](https://doi.org/10.5281/zenodo.25185350)). The publication details of the paper will be added here once available.

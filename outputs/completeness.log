@@ -1,5 +1,5 @@
 {
- "n_records": 175,
+ "n_records": 174,
  "unit": "records",
  "n_indicators": 9,
  "definitions": {
@@ -15,67 +15,67 @@
  },
  "share_detail": {
   "Size reported": {
-   "met": 172,
-   "eligible": 175,
+   "met": 171,
+   "eligible": 174,
    "not_applicable": 0,
    "share": 98.3,
    "share_of_all_records": 98.3
   },
   "Construction reported": {
-   "met": 175,
-   "eligible": 175,
+   "met": 174,
+   "eligible": 174,
    "not_applicable": 0,
    "share": 100.0,
    "share_of_all_records": 100.0
   },
   "Annotation method reported": {
-   "met": 159,
-   "eligible": 160,
+   "met": 158,
+   "eligible": 159,
    "not_applicable": 15,
    "share": 99.4,
-   "share_of_all_records": 90.9
+   "share_of_all_records": 90.8
   },
   "QC practice named": {
-   "met": 161,
-   "eligible": 175,
+   "met": 160,
+   "eligible": 174,
    "not_applicable": 0,
    "share": 92.0,
    "share_of_all_records": 92.0
   },
   "Source identifies MSA (Q1)": {
-   "met": 62,
-   "eligible": 175,
+   "met": 61,
+   "eligible": 174,
    "not_applicable": 0,
-   "share": 35.4,
-   "share_of_all_records": 35.4
+   "share": 35.1,
+   "share_of_all_records": 35.1
   },
   "Source named": {
-   "met": 152,
-   "eligible": 175,
+   "met": 151,
+   "eligible": 174,
    "not_applicable": 0,
-   "share": 86.9,
-   "share_of_all_records": 86.9
+   "share": 86.8,
+   "share_of_all_records": 86.8
   },
   "Data location given": {
-   "met": 157,
-   "eligible": 175,
+   "met": 156,
+   "eligible": 174,
    "not_applicable": 0,
    "share": 89.7,
    "share_of_all_records": 89.7
   },
   "Standard licence": {
-   "met": 96,
-   "eligible": 175,
+   "met": 95,
+   "eligible": 174,
    "not_applicable": 0,
-   "share": 54.9,
-   "share_of_all_records": 54.9
+   "share": 54.6,
+   "share_of_all_records": 54.6
   },
   "Split information given": {
-   "met": 98,
-   "eligible": 175,
+   "met": 97,
+   "eligible": 174,
    "not_applicable": 0,
-   "share": 56.0,
-   "share_of_all_records": 56.0
+   "share": 55.7,
+   "share_of_all_records": 55.7
   }
  },
  "share": {
@@ -83,17 +83,17 @@
   "Construction reported": 100.0,
   "Annotation method reported": 99.4,
   "QC practice named": 92.0,
-  "Source identifies MSA (Q1)": 35.4,
-  "Source named": 86.9,
+  "Source identifies MSA (Q1)": 35.1,
+  "Source named": 86.8,
   "Data location given": 89.7,
-  "Standard licence": 54.9,
-  "Split information given": 56.0
+  "Standard licence": 54.6,
+  "Split information given": 55.7
  },
  "size_indicator": {
-  "used: reported and Arabic figure stated where needed": 172,
-  "alternative: reported only": 174,
+  "used: reported and Arabic figure stated where needed": 171,
+  "alternative: reported only": 173,
   "alternative: printed total": 148,
-  "n": 175,
+  "n": 174,
   "not met under the rule used": [
    {
     "ref": 108,
@@ -161,18 +161,18 @@
    205
   ]
  },
- "mean": 7.04,
- "median": 7,
+ "mean": 7.03,
+ "median": 7.0,
  "dist": {
   "4": 8,
   "5": 11,
   "6": 36,
   "7": 49,
   "8": 53,
-  "9": 18
+  "9": 17
  },
  "mean_applicable": 8.91,
- "mean_pct": 78.9,
+ "mean_pct": 78.8,
  "median_pct": 77.8,
  "dist_met_of_applicable": {
   "4/8": 2,
@@ -184,19 +184,19 @@
   "6/9": 30,
   "7/9": 45,
   "8/9": 53,
-  "9/9": 18
+  "9/9": 17
  },
  "dist_missing": {
-  "0": 18,
+  "0": 17,
   "1": 57,
   "2": 51,
   "3": 33,
   "4": 10,
   "5": 6
  },
- "all9": 18,
- "all_applicable": 18,
- "all_applicable_with_nine": 18,
+ "all9": 17,
+ "all_applicable": 17,
+ "all_applicable_with_nine": 17,
  "all_applicable_list": [
   {
    "ref": 222,
@@ -253,12 +253,6 @@
    "applicable": 9
   },
   {
-   "ref": 199,
-   "name": "FLORES-200",
-   "met": 9,
-   "applicable": 9
-  },
-  {
    "ref": 140,
    "name": "Global MMLU",
    "met": 9,
@@ -307,7 +301,7 @@
    "applicable": 9
   }
  ],
- "ge7": 120,
+ "ge7": 119,
  "le4": 8,
  "max": 9,
  "at_max": [
@@ -325,7 +319,6 @@
   "Arabic GED labels and GEC outputs (Alhafni et al., 2023)",
   "Belebele",
   "SIB-200",
-  "FLORES-200",
   "Pearl",
   "Global PIQA (Modern Standard Arabic section)",
   "ALHD"
@@ -334,13 +327,13 @@
   "PT": 6.21,
   "IT": 7.3,
   "TS": 7.21,
-  "EB": 7.26
+  "EB": 7.24
  },
  "mean_pct_by_role": {
   "PT": 73.2,
   "IT": 82.1,
   "TS": 80.2,
-  "EB": 80.8
+  "EB": 80.7
  },
  "median_pct_by_role": {
   "PT": 75.0,
@@ -387,11 +380,11 @@
    "Construction reported": 100.0,
    "Annotation method reported": 100.0,
    "QC practice named": 96.2,
-   "Source identifies MSA (Q1)": 30.5,
-   "Source named": 83.8,
-   "Data location given": 91.4,
-   "Standard licence": 62.9,
-   "Split information given": 66.7
+   "Source identifies MSA (Q1)": 29.8,
+   "Source named": 83.7,
+   "Data location given": 91.3,
+   "Standard licence": 62.5,
+   "Split information given": 66.3
   }
  },
  "share_by_role_detail": {
@@ -592,85 +585,85 @@
   },
   "EB": {
    "Size reported": {
-    "met": 102,
-    "eligible": 105,
+    "met": 101,
+    "eligible": 104,
     "not_applicable": 0,
     "share": 97.1,
     "share_of_all_records": 97.1
    },
    "Construction reported": {
-    "met": 105,
-    "eligible": 105,
+    "met": 104,
+    "eligible": 104,
     "not_applicable": 0,
     "share": 100.0,
     "share_of_all_records": 100.0
    },
    "Annotation method reported": {
-    "met": 102,
-    "eligible": 102,
+    "met": 101,
+    "eligible": 101,
     "not_applicable": 3,
     "share": 100.0,
     "share_of_all_records": 97.1
    },
    "QC practice named": {
-    "met": 101,
-    "eligible": 105,
+    "met": 100,
+    "eligible": 104,
     "not_applicable": 0,
     "share": 96.2,
     "share_of_all_records": 96.2
    },
    "Source identifies MSA (Q1)": {
-    "met": 32,
-    "eligible": 105,
+    "met": 31,
+    "eligible": 104,
     "not_applicable": 0,
-    "share": 30.5,
-    "share_of_all_records": 30.5
+    "share": 29.8,
+    "share_of_all_records": 29.8
    },
    "Source named": {
-    "met": 88,
-    "eligible": 105,
+    "met": 87,
+    "eligible": 104,
     "not_applicable": 0,
-    "share": 83.8,
-    "share_of_all_records": 83.8
+    "share": 83.7,
+    "share_of_all_records": 83.7
    },
    "Data location given": {
-    "met": 96,
-    "eligible": 105,
+    "met": 95,
+    "eligible": 104,
     "not_applicable": 0,
-    "share": 91.4,
-    "share_of_all_records": 91.4
+    "share": 91.3,
+    "share_of_all_records": 91.3
    },
    "Standard licence": {
-    "met": 66,
-    "eligible": 105,
+    "met": 65,
+    "eligible": 104,
     "not_applicable": 0,
-    "share": 62.9,
-    "share_of_all_records": 62.9
+    "share": 62.5,
+    "share_of_all_records": 62.5
    },
    "Split information given": {
-    "met": 70,
-    "eligible": 105,
+    "met": 69,
+    "eligible": 104,
     "not_applicable": 0,
-    "share": 66.7,
-    "share_of_all_records": 66.7
+    "share": 66.3,
+    "share_of_all_records": 66.3
    }
   }
  },
  "median_by_period": {
   "2020-23": 7,
-  "2024": 7,
+  "2024": 7.0,
   "2025": 7.0,
   "2026": 7
  },
  "mean_by_period": {
   "2020-23": 6.66,
-  "2024": 6.98,
+  "2024": 6.92,
   "2025": 7.32,
   "2026": 7.16
  },
  "mean_pct_by_period": {
   "2020-2023": 74.7,
-  "2024": 78.7,
+  "2024": 78.2,
   "2025": 81.8,
   "2026": 79.9
  },
@@ -682,7 +675,7 @@
  },
  "n_by_period": {
   "2020-2023": 47,
-  "2024": 41,
+  "2024": 40,
   "2025": 62,
   "2026": 25
  },
@@ -1062,13 +1055,13 @@
    "effect_of_not_applicable_rule_pct_points": 0.0
   },
   "EB": {
-   "n": 105,
+   "n": 104,
    "annotation_not_applicable": 3,
-   "new_definitions_none_gets_point_mean_pct": 81.0,
-   "new_definitions_none_gets_no_point_mean_pct": 80.6,
-   "new_rule_mean_met": 7.26,
+   "new_definitions_none_gets_point_mean_pct": 80.8,
+   "new_definitions_none_gets_no_point_mean_pct": 80.4,
+   "new_rule_mean_met": 7.24,
    "new_rule_mean_applicable": 8.97,
-   "new_rule_mean_pct": 80.8,
+   "new_rule_mean_pct": 80.7,
    "effect_of_not_applicable_rule_pct_points": -0.1
   }
  },

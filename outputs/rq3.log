@@ -1,15 +1,15 @@
-ok {'MSA': 41, 'Ar': 52, 'MSA+L': 1, 'MSA+V': 9, 'ML': 60, 'Ar+L': 12}
-q1 {'yes': 56, 'partly': 6, 'no': 113} | names MSA (yes + partly) 62/175 = 35.4% [28.7, 42.8]
-q2 {'yes, stated': 10, 'yes, evident': 8, 'no, stated': 10, 'not stated': 147}
-q3 {'yes': 2, 'no': 13, 'not determined': 4, 'not applicable': 156}
-q2 x q3 {'yes, stated': {'yes': 2, 'no': 6, 'not determined': 2, 'not applicable': 0}, 'yes, evident': {'yes': 0, 'no': 7, 'not determined': 1, 'not applicable': 0}, 'no, stated': {'yes': 0, 'no': 0, 'not determined': 0, 'not applicable': 10}, 'not stated': {'yes': 0, 'no': 0, 'not determined': 1, 'not applicable': 146}}
-q3 yes 2/175 = 1.1% [0.3, 4.1]
-evidence groups {'authors': 62, 'rule': 49, 'sample only': 64} | kinds {'statement': 58, 'counts': 7, 'rule': 58, 'sample': 137}
+ok {'MSA': 41, 'Ar': 52, 'MSA+L': 1, 'MSA+V': 9, 'ML': 59, 'Ar+L': 12}
+q1 {'yes': 55, 'partly': 6, 'no': 113} | names MSA (yes + partly) 61/174 = 35.1% [28.4, 42.4]
+q2 {'yes, stated': 10, 'yes, evident': 8, 'no, stated': 10, 'not stated': 146}
+q3 {'yes': 2, 'no': 13, 'not determined': 4, 'not applicable': 155}
+q2 x q3 {'yes, stated': {'yes': 2, 'no': 6, 'not determined': 2, 'not applicable': 0}, 'yes, evident': {'yes': 0, 'no': 7, 'not determined': 1, 'not applicable': 0}, 'no, stated': {'yes': 0, 'no': 0, 'not determined': 0, 'not applicable': 10}, 'not stated': {'yes': 0, 'no': 0, 'not determined': 1, 'not applicable': 145}}
+q3 yes 2/174 = 1.1% [0.3, 4.1]
+evidence groups {'authors': 60, 'rule': 49, 'sample only': 65} | kinds {'statement': 56, 'counts': 7, 'rule': 57, 'sample': 137}
 names MSA PT 5/19 = 26.3% [11.8, 48.8] {'yes': 5, 'partly': 0, 'no': 14}
 names MSA IT 7/10 = 70.0% [39.7, 89.2] {'yes': 5, 'partly': 2, 'no': 3}
 names MSA TS 34/92 = 37.0% [27.8, 47.2] {'yes': 31, 'partly': 3, 'no': 58}
-names MSA EB 32/105 = 30.5% [22.5, 39.8] {'yes': 28, 'partly': 4, 'no': 73}
+names MSA EB 31/104 = 29.8% [21.9, 39.2] {'yes': 27, 'partly': 4, 'no': 73}
 names MSA 2020-2023 16/47 = 34.0% [22.2, 48.3] {'yes': 14, 'partly': 2, 'no': 31}
-names MSA 2024 17/41 = 41.5% [27.8, 56.6] {'yes': 16, 'partly': 1, 'no': 24}
+names MSA 2024 16/40 = 40.0% [26.3, 55.4] {'yes': 15, 'partly': 1, 'no': 24}
 names MSA 2025 20/62 = 32.3% [22.0, 44.6] {'yes': 17, 'partly': 3, 'no': 42}
 names MSA 2026 9/25 = 36.0% [20.2, 55.5] {'yes': 9, 'partly': 0, 'no': 16}

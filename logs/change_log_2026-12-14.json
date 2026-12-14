@@ -1,0 +1,596 @@
+[
+ {
+  "date": "2026-12-14",
+  "file": "data/merged.json",
+  "ref": 199,
+  "field": "record",
+  "old": "FLORES-200 (included)",
+  "new": "removed",
+  "basis": "EC4 (duplicate): the MSA section of FLORES-200 (arb_Arab) is the FLORES-101 Arabic text, as recorded in the evidence of this record (README code map, text not revised); the original release, FLORES-101 (ref 196), is retained. Decision of the authors, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/merged.json",
+  "ref": 172,
+  "field": "msa_evidence_code / msa_evidence_type / msa_evidence",
+  "old": "[\"statement+sample\", \"sample_check (our count on the release) + authors_statement (2024 paper)\", \"{\\\"statement\\\": \\\"18 of 171 rumor tweets dialectal (our count); 2024 journal paper: MSA authority tweets versus dialectal user tweets\\\", \\\"statement_where\\\": \\\"release file; 2024 journal paper\\\", \\\"source_rule\\\": \\\"\\\", \\\"counts\\\": \\\"MSA about 89% of rumor tweets (our count); authority tweets MSA by the authors\\\", \\\"sample_file\\\": \\\"GitHub release of the ECIR 2023 paper (rumor tweets, rumor_text column)\\\", \\\"sample_size\\\": \\\"171 rows (all rumor tweets of the release)\\\", \\\"sample_msa\\\": \\\"153\\\", \\\"sample_dialect\\\": \\\"18\\\", \\\"sample_other\\\": \\\"0\\\", \\\"sample_seed\\\": \\\"whole file\\\", \\\"sample_date\\\": \\\"2026-11-22\\\", \\\"decision\\\": \\\"Whole file: 153 of 171 rumor tweets MSA (89.5 percent), 18 dialectal; at least 10 authority tweets also dialectal: above 75 percent. The authors' 2024 journal paper on the extended AuSTR states MSA authority tweets versus dialectal user tweets.\\\", \\\"stage_file\\\": \\\"stage2_mixed21.json\\\", \\\"stage8\\\": \\\"\\\", \\\"stage10\\\": \\\"\\\", \\\"flag\\\": \\\"\\\", \\\"detail\\\": \\\"sample_check (our count on the release) + authors_statement (2024 paper)\\\"}\"]",
+  "new": "[\"sample\", \"sample_check (whole released file read by the reviewers)\", \"{\\\"statement\\\": \\\"\\\", \\\"statement_where\\\": \\\"\\\", \\\"source_rule\\\": \\\"\\\", \\\"counts\\\": \\\"MSA about 89% of rumor tweets (our count); authority tweets MSA by the authors\\\", \\\"sample_file\\\": \\\"GitHub release of the ECIR 2023 paper (rumor tweets, rumor_text column)\\\", \\\"sample_size\\\": \\\"171 rows (all rumor tweets of the release)\\\", \\\"sample_msa\\\": \\\"153\\\", \\\"sample_dialect\\\": \\\"18\\\", \\\"sample_other\\\": \\\"0\\\", \\\"sample_seed\\\": \\\"whole file\\\", \\\"sample_date\\\": \\\"2026-11-22\\\", \\\"decision\\\": \\\"Whole file: 153 of 171 rumor tweets MSA (89.5 percent), 18 dialectal; at least 10 authority tweets also dialectal: above 75 percent.\\\", \\\"stage_file\\\": \\\"stage2_mixed21.json\\\", \\\"stage8\\\": \\\"\\\", \\\"stage10\\\": \\\"\\\", \\\"flag\\\": \\\"\\\", \\\"detail\\\": \\\"sample_check (whole released file: 153 of 171 rumor tweets MSA). A companion journal paper of 2024 on the extended AuSTR describes the authority tweets as MSA; it is not the paper of this record, so it is not counted as an authors' statement.\\\"}\"]",
+  "basis": "Definition of an authors' statement (the record's own paper or card); the statement used was in a companion paper. Supervisor comment 7, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/access_sup.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/qc_sup.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/origin_sup.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/sup_percode.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/channel.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/keymap.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/msa_tier_evidence.json",
+  "ref": 199,
+  "field": "membership",
+  "old": "present",
+  "new": "removed",
+  "basis": "Q1, record excluded under EC4"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/origin_sup.json",
+  "ref": 224,
+  "field": "EXIST",
+  "old": "member",
+  "new": "removed",
+  "basis": "Codebook rule: EXIST is coded for records with a reuse link of a named dataset; ACQAD draws on Wikipedia text and author templates only (Q2). Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 199,
+  "field": "E343",
+  "old": "{\"edge_id\": \"E343\", \"ref\": 199, \"dataset\": \"FLORES-200\", \"upstream\": \"FLORES-101 (Goyal et al., 2022)\", \"version\": \"yes (FLORES-101 is a named release)\", \"mode\": \"A\", \"quote\": \"\", \"where\": \"Preprint Sec. 4.1 (FLORES-200 doubles the coverage of FLORES-101, new languages marked NEW in Table 1); README flores200/README.md: code map FLORES-200 to FLORES-101 and list of five revised languages (Arabic n",
+  "new": "removed",
+  "basis": "EC4 (duplicate): the MSA section of FLORES-200 (arb_Arab) is the FLORES-101 Arabic text, as recorded in the evidence of this record (README code map, text not revised); the original release, FLORES-101 (ref 196), is retained. Decision of the authors, 2026-12-14. The link of FLORES-200 to FLORES-101 leaves with the record."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 224,
+  "field": "E384",
+  "old": "{\"edge_id\": \"E384\", \"ref\": 224, \"dataset\": \"ACQAD\", \"upstream\": \"Arabic Wikipedia (no dataset version or dump date stated)\", \"version\": \"not stated\", \"mode\": \"T\", \"quote\": \"\", \"where\": \"Sec. 3.1, 3.3\", \"status\": \"extraction and audit 2026-12-08\", \"canonical\": \"Arabic Wikipedia (no dataset version or dump date stated)\", \"version_stated\": false, \"verification\": \"verified\", \"resource_key\": \"arabicwik",
+  "new": "removed",
+  "basis": "Arabic Wikipedia is a raw text source, not a named dataset; raw sources do not count as reuse links (ACQAD note: the only reused resources are Wikipedia text and the SOQAL retriever). Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 224,
+  "field": "E385",
+  "old": "{\"edge_id\": \"E385\", \"ref\": 224, \"dataset\": \"ACQAD\", \"upstream\": \"SOQAL retriever (Mazen et al.; cited as [8], code reused for distractor retrieval, TF-IDF over Arabic Wikipedia)\", \"version\": \"not stated\", \"mode\": \"T\", \"quote\": \"\", \"where\": \"Sec. 3.3\", \"status\": \"extraction and audit 2026-12-08\", \"canonical\": \"SOQAL retriever (Mazen et al.; cited as [8], code reused for distractor retrieval, TF-IDF",
+  "new": "removed",
+  "basis": "The SOQAL retriever is code used to select distractors, not a dataset whose content enters the release; tools do not count as reuse links. Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 206,
+  "field": "E349",
+  "old": "{\"edge_id\": \"E349\", \"ref\": 206, \"dataset\": \"GeniL\", \"upstream\": \"Multilingual SeeGULL (SGM) stereotype associations\", \"version\": \"no\", \"mode\": \"F\", \"quote\": \"\", \"where\": \"Sec. 3.1: identity-attribute pairs taken from Multilingual SeeGULL (no text, only the query terms, so an auxiliary role; recorded, not counted)\", \"status\": \"extraction and audit 2026-12-08\", \"canonical\": \"Multilingual SeeGULL (SG",
+  "new": "removed",
+  "basis": "The link's own note: query terms only, auxiliary role, recorded but not counted; no content of Multilingual SeeGULL enters the release. Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 213,
+  "field": "E357",
+  "old": "{\"edge_id\": \"E357\", \"ref\": 213, \"dataset\": \"Global PIQA (Modern Standard Arabic section)\", \"upstream\": \"PIQA (Bisk et al., 2020)\", \"version\": \"no\", \"mode\": \"T\", \"quote\": \"\", \"where\": \"README and Sec. 2: format follows the English PIQA; Appendix lists source licences for PIQA, TRAM, HellaSwag and PROST items used as inspiration or source for parallel items; whether any Arabic text derives from them",
+  "new": "removed",
+  "basis": "The link's own note: PIQA is followed for the format and used as inspiration; the Arabic items are written natively, so no content enters the release. Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 216,
+  "field": "E367",
+  "old": "{\"edge_id\": \"E367\", \"ref\": 216, \"dataset\": \"MegaWika 2 (Arabic section)\", \"upstream\": \"MegaWika (v1, Barham et al., 2023)\", \"version\": \"yes (MegaWika 1 named as the predecessor)\", \"mode\": \"F\", \"quote\": \"\", \"where\": \"Sec. 2 and card changelog: MegaWika 2 is a rebuilt successor (new dumps, new pipeline), not a filtered copy; recorded as related, not counted as content reuse\", \"status\": \"extraction a",
+  "new": "removed",
+  "basis": "The link's own note: MegaWika 2 is rebuilt from new dumps with a new pipeline, recorded as related, not as content reuse. Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 220,
+  "field": "E371",
+  "old": "{\"edge_id\": \"E371\", \"ref\": 220, \"dataset\": \"AraSafe\", \"upstream\": \"ArabicQA (Abdallah et al., 2024)\", \"version\": \"no\", \"mode\": \"F\", \"quote\": \"\", \"where\": \"Sec. 3.4: a random 12K subset used as Safe training data for the classifiers; auxiliary role, not part of the released AraSafe files (clone inspected), so recorded but not counted\", \"status\": \"extraction and audit 2026-12-08\", \"canonical\": \"Arab",
+  "new": "removed",
+  "basis": "The link's own note: a 12K subset of ArabicaQA (ref 2; the paper writes ArabicQA) trained the classifiers and is not part of the released AraSafe files, so it is not content reuse. Supervisor comment 5, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_edges.json",
+  "ref": 157,
+  "field": "E060",
+  "old": "{\"edge_id\": \"E060\", \"ref\": 157, \"dataset\": \"AraMix\", \"upstream\": \"C4 (paper writes C4; whether the multilingual mC4 Arabic split was used is not stated)\", \"version\": \"not stated\", \"mode\": \"F\", \"quote\": \"Five major multilingual efforts, C4 (Raffel et al., 2020), CulturaX (Nguyen et al., 2024),\", \"where\": \"Sec. 1; Table 8 (C4 27,628,339,664 matched tokens)\", \"status\": \"confirmed by two checks\", \"canonical\": \"C4 (Colossal Clean Crawled Corpus); multilingual variant mC4\", \"version_stated\": false, \"verification\": \"verified\", \"resource_key\": \"c4colossalcleancrawledcorpusmultilingualvariantmc4\", \"cited_release\": \"'C4', cited as Raffel et al. (2020); no variant, language configuration or repository named\", \"release_match\": \"resource identity not stated\", \"pending\": false, \"mapping_decision\": \"2026-12-08: kept external (review v3 note 11 considered): the paper names C4 and cites Raffel et al. (2020); no multilingual variant or Arabic configuration is named, so it is not mapped to mC4 (182).\"}",
+  "new": "{\"edge_id\": \"E060\", \"ref\": 157, \"dataset\": \"AraMix\", \"upstream\": \"C4 as written by the paper; the Arabic tokens can only come from the multilingual mC4, since the English C4 holds no Arabic\", \"version\": \"not stated\", \"mode\": \"F\", \"quote\": \"Five major multilingual efforts, C4 (Raffel et al., 2020), CulturaX (Nguyen et al., 2024),\", \"where\": \"Sec. 1; Table 8 (C4 27,628,339,664 matched tokens)\", \"status\": \"confirmed by two checks\", \"canonical\": \"mC4 (the multilingual C4)\", \"version_stated\": false, \"verification\": \"verified\", \"resource_key\": \"mc4\", \"cited_release\": \"'C4', cited as Raffel et al. (2020); no variant, language configuration or repository named\", \"release_match\": \"resource identity not stated\", \"pending\": false, \"mapping_decision\": \"2026-12-08: kept external (review v3 note 11 considered): the paper names C4 and cites Raffel et al. (2020); no multilingual variant or Arabic configuration is named, so it is not mapped to mC4 (182).\", \"in_catalogue_upstream_ref\": 182}",
+  "basis": "Q3: AraMix matches 27.6 billion Arabic tokens to C4 (Table 8); the English C4 is filtered to English, so the Arabic part is mC4, which is in the catalogue (ref 182). Supervisor comment 2, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 34,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 63,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 74,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 107,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 127,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 141,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 159,
+  "field": "status",
+  "old": "no reuse link: resources named only in auxiliary or raw-source roles",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 200,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 202,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 204,
+  "field": "status",
+  "old": "2 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 206,
+  "field": "status",
+  "old": "2 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 207,
+  "field": "status",
+  "old": "2 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 210,
+  "field": "status",
+  "old": "2 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 211,
+  "field": "status",
+  "old": "2 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 212,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 213,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 214,
+  "field": "status",
+  "old": "5 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 215,
+  "field": "status",
+  "old": "4 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 216,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 217,
+  "field": "status",
+  "old": "3 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 220,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 40,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 221,
+  "field": "status",
+  "old": "1 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 222,
+  "field": "status",
+  "old": "6 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 223,
+  "field": "status",
+  "old": "4 reuse link(s) recorded",
+  "new": "verified reuse link(s) (see reuse_edges.json)",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "provenance/reuse_status_by_record.json",
+  "ref": 224,
+  "field": "status",
+  "old": "2 reuse link(s) recorded",
+  "new": "no reuse link recorded",
+  "basis": "follows the removed links (Q2)"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "U055",
+  "field": "stage",
+  "old": "included",
+  "new": "excluded at full text (EC4)",
+  "basis": "EC4 (duplicate): the MSA section of FLORES-200 (arb_Arab) is the FLORES-101 Arabic text, as recorded in the evidence of this record (README code map, text not revised); the original release, FLORES-101 (ref 196), is retained. Decision of the authors, 2026-12-14."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R022",
+  "field": "criterion",
+  "old": "not recorded",
+  "new": "IC1",
+  "basis": "Title and abstract re-read; criterion confirmed by the authors on 2026-12-14 (a classification method evaluated on existing Arabic datasets; no new dataset). Supervisor comment 9."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R032",
+  "field": "criterion",
+  "old": "not recorded",
+  "new": "IC1",
+  "basis": "Title and abstract re-read; criterion confirmed by the authors on 2026-12-14 (a chatbot method; no new dataset). Supervisor comment 9."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R088",
+  "field": "criterion",
+  "old": "not recorded",
+  "new": "IC3",
+  "basis": "Title and abstract re-read; criterion confirmed by the authors on 2026-12-14 (an emoji sentiment lexicon, not a text dataset in one of the four lifecycle roles). Supervisor comment 9."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R147",
+  "field": "criterion",
+  "old": "not recorded",
+  "new": "EC3",
+  "basis": "Title and abstract re-read; criterion confirmed by the authors on 2026-12-14 (proverbs in 20 Arabic dialects). Supervisor comment 9."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R160",
+  "field": "criterion",
+  "old": "not recorded",
+  "new": "EC3",
+  "basis": "Title and abstract re-read; criterion confirmed by the authors on 2026-12-14 (Arabic tweets whose dialectal variation the authors stress in the abstract). Supervisor comment 9."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R033",
+  "field": "criterion",
+  "old": "not recorded",
+  "new": "EC3",
+  "basis": "Title and abstract re-read; criterion confirmed by the authors on 2026-12-14 (user reviews from the Saudi Google Play store, a colloquial source). Supervisor comment 9."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R002",
+  "field": "title",
+  "old": "SADSLyC: ACorpus for",
+  "new": "SADSLyC: A Corpus for",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R087",
+  "field": "title",
+  "old": "Kaw¯ arith:",
+  "new": "Kawarith:",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R103",
+  "field": "title",
+  "old": "ALarge-Scale",
+  "new": "A Large-Scale",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R105",
+  "field": "title",
+  "old": "ASpelling",
+  "new": "A Spelling",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R107",
+  "field": "title",
+  "old": "AMulti-Platform",
+  "new": "A Multi-Platform",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R108",
+  "field": "title",
+  "old": "ADialectal",
+  "new": "A Dialectal",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R112",
+  "field": "title",
+  "old": "ATopic-Aligned",
+  "new": "A Topic-Aligned",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R211",
+  "field": "title",
+  "old": "Annotationof",
+  "new": "Annotation of",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "R241",
+  "field": "title",
+  "old": "Healthcare Accessibilit",
+  "new": "Healthcare Accessibility",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "X05",
+  "field": "title",
+  "old": "AMCrawl (ArabicNLP 2025) [resource name as written in the eligibility log; the paper title is not recorded]",
+  "new": "AMCrawl: An Arabic Web-Scale Dataset of Interleaved Image-Text Documents and Image-Text Pairs",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "X06",
+  "field": "title",
+  "old": "CuAra (arXiv 2510.13481) [resource name as written in the eligibility log; the paper title is not recorded]",
+  "new": "Tahakom LLM Guidelines and Recipes: From Pre-Training Data to an Arabic LLM (the CuAra corpus)",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "logs/ledger_records.csv",
+  "ref": "U033",
+  "field": "title",
+  "old": "C4 (Colossal Clean Crawled Corpus); multilingual variant mC4",
+  "new": "C4 (Colossal Clean Crawled Corpus), English; the multilingual mC4 is a separate included record",
+  "basis": "title as published (typo or missing title); supervisor comments 1, 2 and minor"
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/catalogue.json",
+  "ref": 224,
+  "field": "xl.cite (bibtex)",
+  "old": "@misc{sidhoum2022acqad,\n  author = {Hamouda Sidhoum, Abdellah and Mataoui, M'hamed and Sebbak, Faouzi and Smaili, Kamel},\n  title = {ACQAD: A Dataset for Arabic Complex Question Answering},\n  year = {2022},\n  note = {Conference manuscript (ICCSAITCS 2022, paper 9032); HAL hal-03992129; formal publication details not verified}\n}",
+  "new": "@inproceedings{sidhoum2022acqad,\n  author = {Hamouda Sidhoum, Abdellah and Mataoui, M'hamed and Sebbak, Faouzi and Smaili, Kamel},\n  title = {{ACQAD}: A Dataset for {Arabic} Complex Question Answering},\n  booktitle = {International Conference on Cyber Security, Artificial Intelligence and Theoretical Computer Science (ICCSAITCS)},\n  year = {2022},\n  note = {Paper 9032; author version at HAL, hal-03992129},\n  url = {https://hal.science/hal-03992129}\n}",
+  "basis": "Reference corrected to the published record (supervisor comment 1)."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/catalogue.json",
+  "ref": 207,
+  "field": "xl.cite (bibtex)",
+  "old": "@inproceedings{ousidhoum-etal-2024-semrel2024,\n  title = {{S}em{R}el2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages},\n  author = {Ousidhoum, Nedjma and Muhammad, Shamsuddeen and others and Mohammad, Saif},\n  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},\n  month = aug,\n  year = {2024},\n  address = {Bangkok, Thailand},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2024.findings-acl.147/},\n  doi = {10.18653/v1/2024.findings-acl.147},\n  pages = {2512--2530}\n}",
+  "new": "@inproceedings{ousidhoum-etal-2024-semrel2024,\n  title = {{S}em{R}el2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages},\n  author = {Ousidhoum, Nedjma and Muhammad, Shamsuddeen and Abdalla, Mohamed and Abdulmumin, Idris and Ahmad, Ibrahim and Ahuja, Sanchit and Aji, Alham and Araujo, Vladimir and Ayele, Abinew and Baswani, Pavan and Beloucif, Meriem and Biemann, Chris and Bourhim, Sofia and Kock, Christine and Dekebo, Genet and Hourrane, Oumaima and Kanumolu, Gopichand and Madasu, Lokesh and Rutunda, Samuel and Shrivastava, Manish and Solorio, Thamar and Surange, Nirmal and Tilaye, Hailegnaw and Vishnubhotla, Krishnapriya and Winata, Genta and Yimam, Seid and Mohammad, Saif},\n  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},\n  month = aug,\n  year = {2024},\n  address = {Bangkok, Thailand},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2024.findings-acl.147/},\n  doi = {10.18653/v1/2024.findings-acl.147},\n  pages = {2512 to 2530}\n}",
+  "basis": "Reference corrected to the published record (supervisor comment 1)."
+ },
+ {
+  "date": "2026-12-14",
+  "file": "data/catalogue.json",
+  "ref": 143,
+  "field": "xl.cite (bibtex)",
+  "old": "@inproceedings{\nson2026mmeval,\ntitle={{MM}-Eval: A Multilingual Meta-Evaluation Benchmark for {LLM}-as-a-Judge and Reward Models},\nauthor={Guijin Son and Dongkeun Yoon and Juyoung Suk and Javier Aula-Blasco and Mano Aslan and Kim Vu and Shayekh Bin Islam and Jaume Prats-Cristi{\\`a} and Luc{\\'\\i}a Tormo-Ba{\\~n}uelos and Seungone Kim},\nbooktitle={ICLR 2026 Workshop: VerifAI-2: The Second Workshop on AI Verification in the Wild},\nyear={2026},\nurl={https://openreview.net/forum?id=Dxhtb2CxEY}\n}",
+  "new": "@inproceedings{son2026mmeval,\n  title={{MM-Eval}: A Multilingual Meta-Evaluation Benchmark for {LLM}-as-a-Judge and Reward Models},\n  booktitle={The Fourteenth International Conference on Learning Representations (ICLR 2026)},\n  author={Guijin Son and Dongkeun Yoon and Juyoung Suk and Javier Aula-Blasco and Mano Aslan and Kim Vu and Shayekh Bin Islam and Jaume Prats-Cristi{\\`a} and Luc{\\'\\i}a Tormo-Ba{\\~n}uelos and Seungone Kim},\n  year={2026},\n  note={arXiv preprint arXiv:2410.17578},\n  url={https://iclr.cc/virtual/2026/10012639}\n}",
+  "basis": "Reference corrected to the published record (supervisor comment 1)."
+ }
+]

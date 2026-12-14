@@ -10133,7 +10133,7 @@
    "Year": "[2026-12-08] 2026 (ICLR 2026; arXiv 2410.17578 first posted 2024) (extraction sheet: 2025)",
    "link": "https://arxiv.org/pdf/2410.17578",
    "new link": "https://iclr.cc/virtual/2026/10012639",
-   "cite (bibtex)": "@inproceedings{\nson2026mmeval,\ntitle={{MM}-Eval: A Multilingual Meta-Evaluation Benchmark for {LLM}-as-a-Judge and Reward Models},\nauthor={Guijin Son and Dongkeun Yoon and Juyoung Suk and Javier Aula-Blasco and Mano Aslan and Kim Vu and Shayekh Bin Islam and Jaume Prats-Cristi{\\`a} and Luc{\\'\\i}a Tormo-Ba{\\~n}uelos and Seungone Kim},\nbooktitle={ICLR 2026 Workshop: VerifAI-2: The Second Workshop on AI Verification in the Wild},\nyear={2026},\nurl={https://openreview.net/forum?id=Dxhtb2CxEY}\n}",
+   "cite (bibtex)": "@inproceedings{son2026mmeval,\n title={{MM-Eval}: A Multilingual Meta-Evaluation Benchmark for {LLM}-as-a-Judge and Reward Models},\n booktitle={The Fourteenth International Conference on Learning Representations (ICLR 2026)},\n author={Guijin Son and Dongkeun Yoon and Juyoung Suk and Javier Aula-Blasco and Mano Aslan and Kim Vu and Shayekh Bin Islam and Jaume Prats-Cristi{\\`a} and Luc{\\'\\i}a Tormo-Ba{\\~n}uelos and Seungone Kim},\n year={2026},\n note={arXiv preprint arXiv:2410.17578},\n url={https://iclr.cc/virtual/2026/10012639}\n}",
    "Kind": "MSA",
    "cite (bibtex) 2": "@misc{son2025mmevalmultilingualmetaevaluationbenchmark,\n title={MM-Eval: A Multilingual Meta-Evaluation Benchmark for LLM-as-a-Judge and Reward Models}, \n author={Guijin Son and Dongkeun Yoon and Juyoung Suk and Javier Aula-Blasco and Mano Aslan and Vu Trong Kim and Shayekh Bin Islam and Jaume Prats-Cristià and Lucía Tormo-Bañuelos and Seungone Kim},\n year={2025},\n eprint={2410.17578},\n archivePrefix={arXiv},\n primaryClass={cs.CL},\n url={https://arxiv.org/abs/2410.17578}, \n}",
    "Dataset Name": "MM-Eval",
@@ -12510,8 +12510,8 @@
    "evidence_is_about": "this dataset's released data"
   },
   "msa_evidence": {
-   "statement": "18 of 171 rumor tweets dialectal (our count); 2024 journal paper: MSA authority tweets versus dialectal user tweets",
-   "statement_where": "release file; 2024 journal paper",
+   "statement": "",
+   "statement_where": "",
    "source_rule": "",
    "counts": "MSA about 89% of rumor tweets (our count); authority tweets MSA by the authors",
    "sample_file": "GitHub release of the ECIR 2023 paper (rumor tweets, rumor_text column)",
@@ -12521,10 +12521,10 @@
    "sample_other": "0",
    "sample_seed": "whole file",
    "sample_date": "2026-11-22",
-   "decision": "Whole file: 153 of 171 rumor tweets MSA (89.5 percent), 18 dialectal; at least 10 authority tweets also dialectal: above 75 percent. The authors' 2024 journal paper on the extended AuSTR states MSA authority tweets versus dialectal user tweets.",
-   "detail": "sample_check (our count on the release) + authors_statement (2024 paper)"
+   "decision": "Whole file: 153 of 171 rumor tweets MSA (89.5 percent), 18 dialectal; at least 10 authority tweets also dialectal: above 75 percent.",
+   "detail": "sample_check (whole released file: 153 of 171 rumor tweets MSA). A companion journal paper of 2024 on the extended AuSTR describes the authority tweets as MSA; it is not the paper of this record, so it is not counted as an authors' statement."
   },
-  "msa_evidence_code": "statement+sample",
+  "msa_evidence_code": "sample",
   "msa_evidence_third_party_copy": "no"
  },
  {
@@ -14969,115 +14969,6 @@
   "msa_evidence_third_party_copy": "no"
  },
  {
-  "ref": 199,
-  "name": "FLORES-200",
-  "name_full": "FLORES-200 (Arabic section, code arb_Arab, Modern Standard Arabic); introduced in 'No Language Left Behind: Scaling Human-Centered Machine Translation' (NLLB Team)",
-  "year": "2024",
-  "role": "EB",
-  "task": "MT",
-  "domain": "Wiki, Oth",
-  "constr": "Tr",
-  "annot": "Man",
-  "variety": "ML (204)",
-  "access": "Repo",
-  "lic": "Std*",
-  "reasoning": "none",
-  "note": "Prior note check: the prior note's claims (card labels arb_Arab MSA; HF gated; folded into 196) hold. Not in the prior note: the formal Nature 2024 publication, which changes the year under R6 from 2022 to 2024 (flagged for decision). Bibkey chosen 'nllb2024scaling'; the existing provenance files use the resource key 'flores200nllb' and cite the preprint as Costa-jussa et al. 2022. Conflicts: 1) Language count 204 (Table 1 caption, Nature Data availability, README rows) versus 200 or over 200 (titles, abstract). 2) Year: data and preprint 2022, formal publication 2024 (R6 gives 2024). 3) Licence: none in the paper text read, CC-BY-SA 4.0 at the release. 4) Access conditions: the stated GitHub download is open, the HF copy named in the same README is gated (auto). Publication: Formally published: Nature, vol. 630, issue 8018, pages 841-846, published online 2024-06-05 (print 2024-06-27), DOI 10.1038/s41586-024-07335-x, received 2023-05-08, accepted 2024-03-19. The Nature article is the condensed peer-reviewed version of the arXiv preprint 2207.04672 (same team, same NLLB-200 model and FLORES-200 benchmark); neither the arXiv page (no journal reference field) nor the Nature page states the link to the other explicitly. The detailed FLORES-200 description (Sec. 4.1, Tables 1 and 2) is in the preprint; the Nature text gives the workflow and the 90 of 100 acceptance score and refers to Supplementary Information for details.",
-  "split_kind": "multi",
-  "size_rec": {
-   "value": 3001,
-   "unit": "sentences",
-   "unit_family": "pairs",
-   "scope": "arabic",
-   "value_arabic": 3001,
-   "value_total": 612204,
-   "exact_or_rounded": "exact",
-   "derived": true,
-   "printed_total": false,
-   "reported": "yes",
-   "arabic_figure_stated": "uniform by construction (3,001 per language, preprint Table 2 and README 'Composition'); no Arabic row printed",
-   "evidence_source": "paper_and_release",
-   "evidence_where": "Preprint Sec. 4.1.1 Table 2: 3,001 sentences, 842 articles, about 21 words per sentence, dev 997 / devtest 1,012 / test 992; README flores200/README.md 'Composition' (842 articles, 3,001 sentences); HF arb_Arab dev 997 and devtest 1,012 (API, 2026-12-08). Whole resource 3,001 x 204 = 612,204 sentence versions (derived).",
-   "conflict": "Language count: 204 (preprint Table 1 caption; Nature Data availability; README rows) versus '200' or 'over 200' (abstract, title of the Nature paper). No conflict on sentence counts.",
-   "secondary_quantities": "2,009 sentences public per language (dev + devtest); 992 hidden test; 842 source articles; 10 Arabic-labelled codes x 3,001 = 30,010 Arabic-labelled sentence versions (derived, not the section figure)"
-  },
-  "acc3": {
-   "location_identified": "yes",
-   "location_where": "Preprint footnote 1 and Nature Data availability: github.com/facebookresearch/fairseq/tree/nllb, whose README links to github.com/facebookresearch/flores/tree/main/flores200 (download link and HF facebook/flores)",
-   "access_conditions": "open",
-   "observed_availability": "data files present",
-   "observed_what": "HF facebook/flores serves arb_Arab dev and devtest behind automatic gating (observed through the HF API, 2026-12-08); GitHub repository holds READMEs only; tarball not observed (host not reachable on the inspection date). HF gating is automatic acceptance of conditions, recorded here; the stated GitHub download is open per the README.",
-   "observed_date": "2026-12-08",
-   "persistent_identifier": "none",
-   "pid_host": [],
-   "licence_stated_where": "release named by the paper",
-   "licence_text": "GitHub root README 'Licenses': 'FLORES-200: CC-BY-SA 4.0' (file LICENSE_CC-BY-SA in the repository); HF tag cc-by-sa-4.0. The preprint parts read (first 200k and last 100k characters of the PDF text) and the Nature text state no licence for FLORES-200; Nature says resources are 'freely available for non-commercial use' (models) and the article itself is CC BY 4.0."
-  },
-  "var3": {
-   "q1": "yes",
-   "q1_where": "Preprint Table 1 row arb_Arab 'Modern Standard Arabic'; README table; HF config list",
-   "q2": "not stated",
-   "q2_varieties": "Arabic section (arb_Arab): no other variety stated. Release level, as separate codes: Mesopotamian (acm), Ta'izzi-Adeni (acq), Tunisian (aeb), South Levantine (ajp), North Levantine (apc), Najdi (ars), Moroccan (ary), Egyptian (arz), and romanized MSA (arb_Latn) (preprint Table 1; README). acm, acq, aeb and ars were adapted from the MSA set, the others translated from English (preprint Sec. 4.1.2, footnote 7).",
-   "q3": "not applicable",
-   "q3_how": "Not applicable at the section level; at release level one file or config per language code",
-   "evidence_is_about": "this dataset's released data",
-   "release_separation": "yes, labelled by the authors",
-   "release_separation_how": "One file per code in the tarball and one config per code on HF: arb_Arab (MSA) beside eight dialect codes and arb_Latn (preprint Table 1; README; HF config list)"
-  },
-  "msa_evidence_code": "statement+rule",
-  "msa_evidence_third_party_copy": "no",
-  "msa_evidence": {
-   "statement": "arb_Arab | Modern Standard Arabic",
-   "statement_where": "Preprint Table 1 (Sec. 3) row 'arb_Arab | Modern Standard Arabic'; preprint Sec. 4.1.2 says the other Arabic languoids were either translated from English or adapted from the MSA set (footnote 7: acm, acq, aeb, ars adapted); authors' README language table; HF card config list.",
-   "source_rule": "professional human translation into Arabic ; no dialectal content reported for arb_Arab; dialects are separate codes",
-   "counts": "none printed by variety; per-language figures are uniform: 3,001 sentences for arb_Arab as for every language (preprint Table 2).",
-   "sample_file": "none: HF facebook/flores is gated (gated = auto) so the the Hugging Face dataset viewer rows endpoint refused; the original tarball host (tinyurl.com/flores200dataset to dl.fbaipublicfiles.com) is not reachable on the inspection date; no third-party copy read",
-   "sample_size": "0",
-   "sample_msa": "0",
-   "sample_dialect": "0",
-   "sample_other": "classical 0; mixed with MSA base 0",
-   "sample_seed": "",
-   "sample_date": "2026-12-08",
-   "decision": "INCLUDE: IC2 met (extraction 2026-12-08, independent audit 2026-12-08)",
-   "detail": "The arb_Arab sentences are the same text as FLORES-101 'ara' (README code map; not revised) and the passages of Belebele arb_Arab (ref 175), which the catalogue sampled 15 of 15 MSA. FLORES-101 (ref 196) was coded Inferred because its own paper says only 'Arabic'; for FLORES-200 the authors' own Table 1 names Modern Standard Arabic, so the statement route applies here (as for Belebele 175 and SIB-200 176)."
-  },
-  "multilingual": "yes",
-  "arabic_section_name": "arb_Arab (file and HF config name; FLORES-101 code ara)",
-  "sources_read": [
-   "https://arxiv.org/abs/2207.04672 (abs page)",
-   "https://arxiv.org/pdf/2207.04672v3 (Sec. 3 Table 1, Sec. 4.1, Table 2; parts)",
-   "https://api.crossref.org/works/10.1038/s41586-024-07335-x",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208141 (Nature full text)",
-   "https://github.com/facebookresearch/flores (clone: README.md, flores200/README.md)",
-   "https://raw.githubusercontent.com/facebookresearch/fairseq/nllb/README.md",
-   "https://huggingface.co/api/datasets/facebook/flores"
-  ],
-  "xl": {
-   "Dataset Name": "FLORES-200",
-   "Kind": "MSA",
-   "Category": "Evaluation",
-   "Sub-category": "translating",
-   "Task": "Many-to-many machine translation evaluation on multilingually aligned human-translated sentences (preprint Sec. 4.1; Nature abstract)",
-   "MSA Type": "Multilingual (204 language-script entries); Arabic section arb_Arab labelled Modern Standard Arabic by the authors (preprint Table 1, README); eight Arabic dialects and romanized MSA as separate codes",
-   "Domain": "Wikipedia projects (Wikinews, Wikijunior, Wikivoyage), Other",
-   "Size": "Arabic section (arb_Arab): 3,001 sentences (997 dev + 1,012 devtest + 992 hidden test; uniform per language, preprint Table 2); whole resource 3,001 x 204 = 612,204 sentence versions (derived)",
-   "Unit": "Sentences (multilingually aligned)",
-   "Source": "842 English articles from Wikinews, Wikijunior and Wikivoyage, professionally translated; arb_Arab carried over from FLORES-101 (preprint Sec. 4.1.1, Table 1 NEW marks; README code map)",
-   "Human/Synthetic": "Human-written and human-translated",
-   "Annotation": "Manual: professional translation with independent human QA (preprint Sec. 4.1.1)",
-   "Data Collection": "Alignment with the language service provider, 200-sentence pilot, full translation by vetted native speakers, final QA on a 20% sample with a 90 of 100 acceptance score, re-translation otherwise (preprint Sec. 4.1.1, Fig. 4, Table 2)",
-   "Availability": "GitHub: github.com/facebookresearch/fairseq/tree/nllb (paper footnote 1; Nature Data availability) linking to github.com/facebookresearch/flores/tree/main/flores200 (download link; HF facebook/flores, gated auto). Observed 2026-12-08: GitHub READMEs only, repository archived (no longer updated); HF arb_Arab dev 997, devtest 1,012.",
-   "License": "CC-BY-SA 4.0 at the release (GitHub README licence list, LICENSE_CC-BY-SA, HF tag); not stated in the paper text read",
-   "Year": "2024",
-   "Quality Control": "Human validation (independent QA on 20% sample, 90 of 100 threshold); translation guidelines and glossaries; re-translation of failing languages; leakage filtering of training data against FLORES (preprint Sec. 4.1.1, Table 2; Nature)",
-   "Train/Dev/Test": "dev 997 / devtest 1,012 / test 992 (hidden), per language",
-   "Notes": "Entered as its own record on 2026-12-07 (Dr Adel note 1); previously folded into FLORES-101 (196). Year follows R6 (Nature 2024) although the preprint and the data are from 2022: DECISION TO CONFIRM. The Arabic sentences are the same text as FLORES-101 ara (196) and are the passages of Belebele (175), SIB-200 (176), Fleurs-SLU (135) and part of BenchMAX (95).",
-   "paper title": "FLORES-200 (Arabic section, code arb_Arab, Modern Standard Arabic); introduced in 'No Language Left Behind: Scaling Human-Centered Machine Translation' (NLLB Team)",
-   "link": "https://arxiv.org/abs/2207.04672",
-   "cite (bibtex)": "@article{nllb2024scaling,\n author = {{NLLB Team} and Costa-juss{\\`a}, Marta R. and Cross, James and {\\c{C}}elebi, Onur and Elbayad, Maha and Heafield, Kenneth and Heffernan, Kevin and Kalbassi, Elahe and Lam, Janice and Licht, Daniel and Maillard, Jean and Sun, Anna and Wang, Skyler and Wenzek, Guillaume and Youngblood, Al and Akula, Bapi and Barrault, Loic and Mejia Gonzalez, Gabriel and Hansanti, Prangthip and Hoffman, John and Jarrett, Semarley and Sadagopan, Kaushik Ram and Rowe, Dirk and Spruit, Shannon and Tran, Chau and Andrews, Pierre and Ayan, Necip Fazil and Bhosale, Shruti and Edunov, Sergey and Fan, Angela and Gao, Cynthia and Goswami, Vedanuj and Guzm{\\'a}n, Francisco and Koehn, Philipp and Mourachko, Alexandre and Ropers, Christophe and Saleem, Safiyyah and Schwenk, Holger and Wang, Jeff},\n title = {Scaling neural machine translation to 200 languages},\n journal = {Nature},\n volume = {630},\n number = {8018},\n pages = {841--846},\n year = {2024},\n doi = {10.1038/s41586-024-07335-x},\n note = {Preprint: No Language Left Behind: Scaling Human-Centered Machine Translation, arXiv:2207.04672, 2022}\n}"
-  }
- },
- {
   "ref": 200,
   "name": "Arabic Punctuation Dataset",
   "name_full": "Arabic punctuation dataset (ABC, CBT and SSAC-UNPC components; Yagi, Elnagar, Yaghi)",
@@ -15930,7 +15821,7 @@
    "Notes": "Multilingual collection; the arb dataset is the record (the unit rule: separate code). TED subtitles are volunteer translations (not rule-covered); MSA named by the authors.",
    "paper title": "SemRel2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages (Arabic section: arb, Modern Standard Arabic; the release also holds arq Algerian and ary Moroccan as separate datasets)",
    "link": "https://aclanthology.org/2024.findings-acl.147/",
-   "cite (bibtex)": "@inproceedings{ousidhoum-etal-2024-semrel2024,\n title = {{S}em{R}el2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages},\n author = {Ousidhoum, Nedjma and Muhammad, Shamsuddeen and others and Mohammad, Saif},\n booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},\n month = aug,\n year = {2024},\n address = {Bangkok, Thailand},\n publisher = {Association for Computational Linguistics},\n url = {https://aclanthology.org/2024.findings-acl.147/},\n doi = {10.18653/v1/2024.findings-acl.147},\n pages = {2512--2530}\n}"
+   "cite (bibtex)": "@inproceedings{ousidhoum-etal-2024-semrel2024,\n title = {{S}em{R}el2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages},\n author = {Ousidhoum, Nedjma and Muhammad, Shamsuddeen and Abdalla, Mohamed and Abdulmumin, Idris and Ahmad, Ibrahim and Ahuja, Sanchit and Aji, Alham and Araujo, Vladimir and Ayele, Abinew and Baswani, Pavan and Beloucif, Meriem and Biemann, Chris and Bourhim, Sofia and Kock, Christine and Dekebo, Genet and Hourrane, Oumaima and Kanumolu, Gopichand and Madasu, Lokesh and Rutunda, Samuel and Shrivastava, Manish and Solorio, Thamar and Surange, Nirmal and Tilaye, Hailegnaw and Vishnubhotla, Krishnapriya and Winata, Genta and Yimam, Seid and Mohammad, Saif},\n booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},\n month = aug,\n year = {2024},\n address = {Bangkok, Thailand},\n publisher = {Association for Computational Linguistics},\n url = {https://aclanthology.org/2024.findings-acl.147/},\n doi = {10.18653/v1/2024.findings-acl.147},\n pages = {2512 to 2530}\n}"
   }
  },
  {
@@ -17544,7 +17435,7 @@
    "Notes": "Conflict inside Table 3 (2,985 versus 2,993 for multi-hop); release empty so IC2 rests on the Wikipedia rule for contexts only.",
    "paper title": "ACQAD: A Dataset for Arabic Complex Question Answering (comparison and multi-hop questions with sub-question decompositions, generated from Arabic Wikipedia infoboxes and article summaries with author-written templates)",
    "link": "https://hal.science/hal-03992129",
-   "cite (bibtex)": "@misc{sidhoum2022acqad,\n author = {Hamouda Sidhoum, Abdellah and Mataoui, M'hamed and Sebbak, Faouzi and Smaili, Kamel},\n title = {ACQAD: A Dataset for Arabic Complex Question Answering},\n year = {2022},\n note = {Conference manuscript (ICCSAITCS 2022, paper 9032); HAL hal-03992129; formal publication details not verified}\n}"
+   "cite (bibtex)": "@inproceedings{sidhoum2022acqad,\n author = {Hamouda Sidhoum, Abdellah and Mataoui, M'hamed and Sebbak, Faouzi and Smaili, Kamel},\n title = {{ACQAD}: A Dataset for {Arabic} Complex Question Answering},\n booktitle = {International Conference on Cyber Security, Artificial Intelligence and Theoretical Computer Science (ICCSAITCS)},\n year = {2022},\n note = {Paper 9032; author version at HAL, hal-03992129},\n url = {https://hal.science/hal-03992129}\n}"
   }
  }
 ]

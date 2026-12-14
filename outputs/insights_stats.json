@@ -1,14 +1,14 @@
 {
- "n": 175,
+ "n": 174,
  "unit": "records",
  "evidence_by_period": {
   "2020-2023": {
-   "authors": 17,
-   "sample": 8,
+   "authors": 16,
+   "sample": 9,
    "rule": 22
   },
   "2024": {
-   "authors": 16,
+   "authors": 15,
    "sample": 16,
    "rule": 9
   },
@@ -23,9 +23,9 @@
    "rule": 7
   }
  },
- "recent_n": 128,
+ "recent_n": 127,
  "recent_sample_only": 56,
- "recent_translated": 25,
+ "recent_translated": 24,
  "recent_sample_only_and_translated": 15,
  "recent_sample_only_and_translated_names": [
   "Ar-SParC",
@@ -44,23 +44,23 @@
   "SmolKalam",
   "m-ArenaHard"
  ],
- "recent_multilingual": 45,
+ "recent_multilingual": 44,
  "recent_multilingual_and_sample_only": 28,
- "all_translated": 33,
+ "all_translated": 31,
  "translated_by_evidence": {
   "sample": 18,
-  "authors": 10,
-  "rule": 5
+  "authors": 9,
+  "rule": 4
  },
  "translated_by_period": {
-  "2020-2023": 8,
+  "2020-2023": 7,
   "2024": 6,
   "2025": 13,
-  "2026": 6
+  "2026": 5
  },
  "translated_q1": {
-  "no": 23,
-  "yes": 10
+  "no": 22,
+  "yes": 9
  },
  "translated_records_with_version_on_any_link": 6,
  "evidence_by_role": {
@@ -79,9 +79,9 @@
    "sample": 25
   },
   "EB": {
-   "authors": 33,
+   "authors": 31,
    "rule": 30,
-   "sample": 42
+   "sample": 43
   }
  }
 }

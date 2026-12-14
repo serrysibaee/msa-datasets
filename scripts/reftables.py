@@ -58,6 +58,7 @@ t2=table('tab:rq2_qc','Quality-control practices reported for the '+str(N)+' rec
 # RQ3 variety
 V=[('MSA named, MSA only',lambda v:v=='MSA'),('MSA named alongside other Arabic varieties',lambda v:v=='MSA+V'),('MSA named alongside non-Arabic languages',lambda v:v=='MSA+L'),
    None,("``Arabic'' only, variety not named",lambda v:v=='Ar'),('Arabic in a bilingual or trilingual set',lambda v:v=='Ar+L'),('Arabic in a multilingual set',lambda v:v.startswith('ML')),('Classical Arabic, alone or with another language',lambda v:v.startswith('CAL'))]
+V=[x for x in V if x is None or x[0]!='Classical Arabic, alone or with another language' or any(x[1](by[r]['variety']) for r in refs)]   # an empty category is not listed
 rows=[];tot=0
 for x in V:
     if x is None: rows.append(r'\midrule'); continue

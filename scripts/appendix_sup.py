@@ -58,7 +58,7 @@ for m in rows:
 headB = r"\textbf{Dataset} & \textbf{QC practices} & \textbf{Version} & \textbf{Split} & \textbf{Score} \\"
 tabB = (r"""\section{Per-record documentation codes and verified reuse links}
 \label{app:sup}
-The two tables of this appendix complement Table~\ref{tab:catalogue} with the per-record codes behind RQ2, RQ4, and RQ5: the quality-control practices, version and split codes, and the reporting-completeness score of every record (Table~\ref{tab:catalogue_sup}), and the complete list of reuse links, verified and pending (Table~\ref{tab:catalogue_reuse}). The released extraction files additionally record, for every entry, the supporting passage, the access status, licence, and version observed at the authors' release on 3, 22, or 24 November 2026, and the URL of every retrievable upstream resource.
+The two tables of this appendix complement Table~\ref{tab:catalogue} with the per-record codes behind RQ2, RQ4, and RQ5: the quality-control practices, version and split codes, and the reporting-completeness score of every record (Table~\ref{tab:catalogue_sup}), and the complete list of reuse links (Table~\ref{tab:catalogue_reuse}). The released extraction files additionally record, for every entry, the access status, licence, and version observed at the authors' release on the inspection dates (3, 22, and 24 November and 8 and 13 December 2026), for every reuse link the location of its supporting passage, and the URL of every retrievable upstream resource.
 
 {\scriptsize
 \setlength{\tabcolsep}{4pt}
@@ -87,6 +87,7 @@ The two tables of this appendix complement Table~\ref{tab:catalogue} with the pe
     "" if not n_na else f", and {n_ind - 1} to the {n_na} records with no label layer, for which the annotation-method indicator is not applicable")
 
 _np = sum(1 for e in E if e["verification"] == "pending")
+_nq = sum(1 for e in E if str(e.get("quote", "")).strip())
 _ptxt = "no link" if _np == 0 else ("one pending link that is kept from the first extraction without a passage" if _np == 1 else f"{_np} pending links without a passage")
 _nc = sum(1 for e in E if "companion paper" in str(e.get("status", "")))
 _ctxt = {0: "no links", 1: "one link", 2: "two links", 3: "three links"}.get(_nc, f"{_nc} links")
@@ -102,7 +103,7 @@ tabC = (r"""{\scriptsize
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}P{4.9cm}P{7.2cm}cP{2.4cm}@{}}
-\caption{The @@E@@ reuse links (@@V@@ verified, @@P@@ pending) of the @@R@@ records that name at least one upstream dataset whose content enters the released data (RQ4), in the order of Table~\ref{tab:catalogue}. The links were verified against the full text or dataset card by two independent checks, with a third check on disputed items, and carry a supporting passage in the released extraction files, except @@PTXT@@; @@CTXT@@ rest on a companion paper by the same author. Mode: T translation or adaptation into Arabic, A new annotation layer on or extension of existing data, F filtering, sampling, or recombination. Version: the version of the reused resource as stated by the paper; NR: no version, release, or edition is stated.@@PMARK@@}
+\caption{The @@E@@ reuse links@@VP@@ of the @@R@@ records that name at least one upstream dataset whose content enters the released data (RQ4), in the order of Table~\ref{tab:catalogue}. The links were verified against the full text or dataset card by two independent checks, with a third check on disputed items, and carry the location of the supporting passage (section, table, or dataset card) in the released extraction files, with the passage itself quoted for @@Q@@ of them@@PTXT2@@; @@CTXT@@ rest on a companion paper by the same author. Mode: T translation or adaptation into Arabic, A new annotation layer on or extension of existing data, F filtering, sampling, or recombination. Version: the version of the reused resource as stated by the paper; NR: no version, release, or edition is stated.@@PMARK@@}
 \label{tab:catalogue_reuse}\\
 \toprule
 """ + headC + r"""
@@ -121,7 +122,7 @@ tabC = (r"""{\scriptsize
 """ + "\n".join(linesC) + r"""
 \end{longtable}
 }
-""").replace("@@E@@", str(len(E))).replace("@@R@@", str(len({e["ref"] for e in E}))).replace("@@V@@", str(sum(1 for e in E if e["verification"] == "verified"))).replace("@@P@@", str(sum(1 for e in E if e["verification"] == "pending"))).replace("@@PTXT@@", _ptxt).replace("@@CTXT@@", _ctxt).replace("@@PMARK@@", " Pending links are marked $^{p}$." if _np else "")
+""").replace("@@E@@", str(len(E))).replace("@@R@@", str(len({e["ref"] for e in E}))).replace("@@V@@", str(sum(1 for e in E if e["verification"] == "verified"))).replace("@@P@@", str(sum(1 for e in E if e["verification"] == "pending"))).replace("@@PTXT2@@", "" if _np == 0 else f", except {_ptxt}").replace("@@Q@@", str(_nq)).replace("@@VP@@", "" if _np == 0 else f" ({sum(1 for e in E if e['verification'] == 'verified')} verified, {_np} pending)").replace("@@CTXT@@", _ctxt).replace("@@PMARK@@", " Pending links are marked $^{p}$." if _np else "")
 
 open("outputs/appendix_sup.tex", "w", encoding="utf-8").write(
     "% Auto-generated by appendix_sup.py; do not edit by hand.\n" + tabB + "\n" + tabC)

@@ -182,7 +182,7 @@ for j, m in enumerate(MODES):
         if v: c.text(i + (j - (len(MODES) - 1) / 2) * width, v + 0.6, str(v), ha="center", fontsize=6.2, color=INK2)
 c.set_xticks(range(nR)); c.set_xticklabels([RN[r] for r in RO], fontsize=6.6)
 c.set_ylabel("Reuse links"); c.legend(frameon=False, fontsize=6.4, loc="upper left")
-c.set_title(f"(c) Reuse links by mode and downstream role\n({len(EV)} verified, {len(EP)} pending; multi-role counted per role)", loc="left", fontsize=8, color=INK)
+c.set_title(f"(c) Reuse links by mode and downstream role\n({len(EV)} verified" + (f", {len(EP)} pending" if EP else "") + "; multi-role counted per role)", loc="left", fontsize=8, color=INK)
 
 # (d) reuse among the reviewed datasets themselves
 d = ax[1, 1]; d.axis("off")

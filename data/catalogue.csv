@@ -125,7 +125,7 @@ ref,name,year,role,task,domain,constr,annot,variety,access,lic,split_kind,reason
 166,AraNPCC,2022,PT,GP,News,Nat,Auto,MSA,Repo,Vague,none,none,statement,,yes,yes,restricted licence only,data files present,2034666405,token
 170,"Arabic GED labels and GEC outputs (Alhafni et al., 2023)",2023,TS,SL,"Web, Edu",Der,Auto,MSA,Repo,Std*,multi,none,statement+sample,,yes,yes,open,data files present,23152,line (sentence)
 171,AraFacts,2021,TS,TC,News,Nat,Man,Ar,Repo,Std*,none,none,rule+sample,,no,yes,open,data files present,6222,claim
-172,AuSTR,2023,EB,TC,Soc,Nat,Man,Ar,Repo,NR,single,none,statement+sample,,no,yes,open,data files present,409,rumor-authority tweet pair
+172,AuSTR,2023,EB,TC,Soc,Nat,Man,Ar,Repo,NR,single,none,sample,,no,yes,open,data files present,409,rumor-authority tweet pair
 175,Belebele,2024,EB,QA,"Wiki, Oth",Tr,Man,ML (122),Repo,Std,single,none,statement+sample,,yes,yes,open,data files present,900,question
 176,SIB-200,2024,TS/EB,TC,"Wiki, Oth",Der,Man,ML (205),Repo,Std,multi,none,statement+sample,,yes,yes,open,data files present,1004,sentence
 177,FinePDFs (Arabic section),2025,PT,GP,Web,Nat,Auto,ML (1733),Repo,Std,multi,none,sample,,no,yes,open,data files present,29790000000,token
@@ -150,7 +150,6 @@ ref,name,year,role,task,domain,constr,annot,variety,access,lic,split_kind,reason
 196,FLORES-101,2022,EB,MT,"Wiki, Oth",Tr,Man,ML (101),Proj,NR,multi,none,rule,,no,yes,open,data files present,3001,sentence
 197,AuFIN,2023,TS/EB,QA,Soc,Nat,Man,Ar,Repo,NR,cv,none,sample,,no,yes,open,data files present,150,rumor
 198,SpokenNativQA,2025,EB,QA,"Web, Cult, Oth",Der,Man,Ar+L,Repo,Std*,single,none,sample,,no,yes,open,data files present,9877,sample
-199,FLORES-200,2024,EB,MT,"Wiki, Oth",Tr,Man,ML (204),Repo,Std*,multi,none,statement+rule,yes,yes,yes,open,data files present,3001,sentences
 200,Arabic Punctuation Dataset,2024,TS,SL,"Lit, Oth",Mix,Man,MSA,Repo,Std*,none,none,statement+rule,no,yes,yes,open,data files present,312696238,words
 201,Alkhalil Corpus,2026,TS,TC,"News, Lit",Nat,NR,MSA,Repo,NR,none,none,statement+rule+sample,no,yes,yes,open,data files present,76259036,words
 202,AQAD,2020,TS/EB,QA,Wiki,Mix,Auto,Ar,Repo,NR,none,none,rule+sample,no,no,yes,open,data files present,17911,questions

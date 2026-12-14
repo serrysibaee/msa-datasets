@@ -1,44 +1,44 @@
 {
- "records_with_reuse": 96,
- "edges": 246,
- "distinct_upstream": 201,
+ "records_with_reuse": 91,
+ "edges": 239,
+ "distinct_upstream": 194,
  "upstream_reused_by_2plus": 24,
- "versions_stated": 26,
+ "versions_stated": 24,
  "modes": {
-  "F": 100,
-  "T": 76,
-  "A": 70
+  "F": 97,
+  "T": 73,
+  "A": 69
  },
  "mode_by_role_links": {
   "T": {
-   "TS": 16,
-   "EB": 50,
+   "TS": 14,
+   "EB": 47,
    "PT": 1,
    "IT": 24
   },
   "A": {
    "TS": 54,
-   "EB": 44,
+   "EB": 43,
    "IT": 1
   },
   "F": {
-   "EB": 51,
-   "TS": 27,
+   "EB": 49,
+   "TS": 25,
    "IT": 27,
-   "PT": 15
+   "PT": 14
   }
  },
  "reuse_records_by_role": {
   "TS": [
-   47,
+   45,
    92
   ],
   "EB": [
-   61,
-   105
+   57,
+   104
   ],
   "PT": [
-   6,
+   5,
    19
   ],
   "IT": [
@@ -46,15 +46,11 @@
    10
   ]
  },
- "in_catalogue_links": 58,
+ "in_catalogue_links": 57,
  "in_catalogue_pairs": [
   [
    2,
    66
-  ],
-  [
-   2,
-   220
   ],
   [
    9,
@@ -214,6 +210,10 @@
   ],
   [
    182,
+   157
+  ],
+  [
+   182,
    206
   ],
   [
@@ -269,69 +269,36 @@
    95
   ],
   [
-   196,
-   199
-  ],
-  [
    197,
    93
   ]
  ],
  "origin_counts": {
-  "EXIST": 93,
+  "EXIST": 91,
   "WEB": 41,
-  "WIKI": 25,
+  "WIKI": 24,
   "SOC": 7,
   "BOOK": 10,
   "INST": 20,
-  "WRIT": 22,
+  "WRIT": 21,
   "LLM": 13,
   "NR": 3
  },
- "verified_links": 242,
- "pending_links": 4,
- "pending_edges": [
-  {
-   "edge_id": "E349",
-   "ref": 206,
-   "record": "GeniL",
-   "upstream": "Multilingual SeeGULL (SGM) stereotype associations"
-  },
-  {
-   "edge_id": "E357",
-   "ref": 213,
-   "record": "Global PIQA (Modern Standard Arabic section)",
-   "upstream": "PIQA (Bisk et al., 2020)"
-  },
-  {
-   "edge_id": "E367",
-   "ref": 216,
-   "record": "MegaWika 2 (Arabic section)",
-   "upstream": "MegaWika (v1, Barham et al., 2023)"
-  },
-  {
-   "edge_id": "E371",
-   "ref": 220,
-   "record": "AraSafe",
-   "upstream": "ArabicQA (Abdallah et al., 2024)"
-  }
- ],
- "records_with_verified_link": 93,
+ "verified_links": 239,
+ "pending_links": 0,
+ "pending_edges": [],
+ "records_with_verified_link": 91,
  "records_with_verified_link_share": {
-  "count": 93,
-  "n": 175,
-  "share": 0.5314285714285715,
-  "ci95_low": 0.4576155356436917,
-  "ci95_high": 0.6038914553668691
+  "count": 91,
+  "n": 174,
+  "share": 0.5229885057471264,
+  "ci95_low": 0.44908248570555415,
+  "ci95_high": 0.5959014008024048
  },
- "records_with_only_pending_links": [
-  213,
-  216,
-  220
- ],
- "distinct_pairs": 242,
- "distinct_pairs_verified": 238,
- "distinct_upstream_verified": 197,
+ "records_with_only_pending_links": [],
+ "distinct_pairs": 235,
+ "distinct_pairs_verified": 235,
+ "distinct_upstream_verified": 194,
  "upstream_reused_by_2plus_verified": 24,
  "upstream_reused_by_2plus_list": [
   "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
@@ -359,99 +326,99 @@
   "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus",
   "mC4 (multilingual C4)"
  ],
- "versions_stated_verified": 25,
+ "versions_stated_verified": 24,
  "modes_verified": {
   "F": 97,
-  "T": 75,
-  "A": 70
+  "T": 73,
+  "A": 69
  },
- "in_catalogue_distinct_pairs": 57,
+ "in_catalogue_distinct_pairs": 56,
  "in_catalogue_links_verified": 57,
- "in_catalogue_records_involved": 75,
- "translation_links": 76,
+ "in_catalogue_records_involved": 72,
+ "translation_links": 73,
  "translation_source_language": {
   "Chinese": 2,
-  "English": 68,
+  "English": 65,
   "multilingual including English": 6
  },
- "translation_english_or_multilingual": 74,
+ "translation_english_or_multilingual": 71,
  "translation_source_evidence_type": {
   "stored quote": 21,
   "downstream paper, read 2026-11-23": 34,
   "upstream resource's own description (not stated in the downstream passage)": 6,
-  "": 15
+  "": 12
  },
  "exist_check": {
   "EXIST_without_verified_link": [],
   "verified_link_records_not_in_EXIST": []
  },
- "n_records": 175,
+ "n_records": 174,
  "unit": "records",
  "records_with_reuse_share": {
-  "count": 96,
-  "n": 175,
-  "share": 0.5485714285714286,
-  "ci95_low": 0.4745874956123045,
-  "ci95_high": 0.6204687632221985
+  "count": 91,
+  "n": 174,
+  "share": 0.5229885057471264,
+  "ci95_low": 0.44908248570555415,
+  "ci95_high": 0.5959014008024048
  },
- "records_without_reuse": 79,
+ "records_without_reuse": 83,
  "versions_stated_share": {
-  "count": 26,
-  "n": 246,
-  "share": 0.10569105691056911,
-  "ci95_low": 0.0731524392280695,
-  "ci95_high": 0.15035513667337588
+  "count": 24,
+  "n": 239,
+  "share": 0.100418410041841,
+  "ci95_low": 0.06841258981376278,
+  "ci95_high": 0.1450660273566772
  },
  "links_per_record_with_reuse": {
   "max": 23,
-  "mean": 2.5625
+  "mean": 2.6263736263736264
  },
  "period_binning": "2020-2023 | 2024 | 2025 | 2026 (one binning for every trend)",
  "trends": {
   "records_with_reuse_share": {
    "2020-2023": {
-    "count": 20,
+    "count": 19,
     "n": 47,
-    "share": 0.425531914893617,
-    "ci95_low": 0.2951362834367996,
-    "ci95_high": 0.5671808065450721
+    "share": 0.40425531914893614,
+    "ci95_low": 0.27640034519208756,
+    "ci95_high": 0.5465787704988904
    },
    "2024": {
-    "count": 26,
-    "n": 41,
-    "share": 0.6341463414634146,
-    "ci95_low": 0.4812070108791201,
-    "ci95_high": 0.7641016898031056
+    "count": 25,
+    "n": 40,
+    "share": 0.625,
+    "ci95_low": 0.47032439137301096,
+    "ci95_high": 0.7577702083276673
    },
    "2025": {
-    "count": 37,
+    "count": 35,
     "n": 62,
-    "share": 0.5967741935483871,
-    "ci95_low": 0.4725046770040024,
-    "ci95_high": 0.7097513090408933
+    "share": 0.5645161290322581,
+    "ci95_low": 0.44092987972148767,
+    "ci95_high": 0.6805741109751094
    },
    "2026": {
-    "count": 13,
+    "count": 12,
     "n": 25,
-    "share": 0.52,
-    "ci95_low": 0.3349851695035678,
-    "ci95_high": 0.6996871404588704
+    "share": 0.48,
+    "ci95_low": 0.30031285954112974,
+    "ci95_high": 0.6650148304964322
    }
   },
   "origin_existing_datasets_share": {
    "2020-2023": {
-    "count": 20,
+    "count": 19,
     "n": 47,
-    "share": 0.425531914893617,
-    "ci95_low": 0.2951362834367996,
-    "ci95_high": 0.5671808065450721
+    "share": 0.40425531914893614,
+    "ci95_low": 0.27640034519208756,
+    "ci95_high": 0.5465787704988904
    },
    "2024": {
-    "count": 26,
-    "n": 41,
-    "share": 0.6341463414634146,
-    "ci95_low": 0.4812070108791201,
-    "ci95_high": 0.7641016898031056
+    "count": 25,
+    "n": 40,
+    "share": 0.625,
+    "ci95_low": 0.47032439137301096,
+    "ci95_high": 0.7577702083276673
    },
    "2025": {
     "count": 35,
@@ -471,11 +438,11 @@
  },
  "reuse_records_by_role_ci": {
   "PT": {
-   "count": 6,
+   "count": 5,
    "n": 19,
-   "share": 0.3157894736842105,
-   "ci95_low": 0.1536437908779228,
-   "ci95_high": 0.5398959232467253
+   "share": 0.2631578947368421,
+   "ci95_low": 0.11806412346782508,
+   "ci95_high": 0.487915508978151
   },
   "IT": {
    "count": 8,
@@ -485,18 +452,18 @@
    "ci95_high": 0.9433178485456247
   },
   "TS": {
-   "count": 47,
+   "count": 45,
    "n": 92,
-   "share": 0.5108695652173914,
-   "ci95_low": 0.4103549210616722,
-   "ci95_high": 0.6105128748234231
+   "share": 0.4891304347826087,
+   "ci95_low": 0.3894871251765769,
+   "ci95_high": 0.5896450789383278
   },
   "EB": {
-   "count": 61,
-   "n": 105,
-   "share": 0.580952380952381,
-   "ci95_low": 0.4853569524888766,
-   "ci95_high": 0.6708335302940296
+   "count": 57,
+   "n": 104,
+   "share": 0.5480769230769231,
+   "ci95_low": 0.4524179018768031,
+   "ci95_high": 0.6403108140489229
   }
  },
  "origin_by_role": {
@@ -504,7 +471,7 @@
    "n": 92,
    "WIKI": 14,
    "INST": 12,
-   "EXIST": 46,
+   "EXIST": 45,
    "WRIT": 6,
    "WEB": 22,
    "BOOK": 7,
@@ -513,13 +480,13 @@
    "SOC": 6
   },
   "EB": {
-   "n": 105,
-   "WIKI": 21,
-   "EXIST": 59,
+   "n": 104,
+   "WIKI": 20,
+   "EXIST": 57,
    "INST": 13,
    "LLM": 8,
    "WEB": 13,
-   "WRIT": 19,
+   "WRIT": 18,
    "BOOK": 3,
    "NR": 3,
    "SOC": 4

@@ -1,13 +1,13 @@
 ok
-location_identified {'yes': '157 (89.7%)', 'no': '17 (9.7%)', 'not established': '1 (0.6%)'}
-access_conditions {'open': '136 (77.7%)', 'gated (automatic)': '8 (4.6%)', 'registration or form': '10 (5.7%)', 'on request': '3 (1.7%)', 'restricted licence only': '4 (2.3%)', 'not stated': '14 (8.0%)'}
-observed_availability {'data files present': '147 (84.0%)', 'location reachable, no data files': '7 (4.0%)', 'location unreachable': '3 (1.7%)', 'not observed': '18 (10.3%)'}
-access_code {'Repo': '127 (72.6%)', 'Proj': '12 (6.9%)', 'Restr': '21 (12.0%)', 'Paper': '0 (0.0%)', 'Claim': '12 (6.9%)', 'NR': '3 (1.7%)'}
-licence_class {'Std': '29 (16.6%)', 'Std*': '67 (38.3%)', 'Vague': '21 (12.0%)', 'NR': '58 (33.1%)'}
-version_class {'Version number': '38 (21.7%)', 'Edition year or dated release': '7 (4.0%)', 'Continuously updated, no identifier': '5 (2.9%)', 'No version information': '125 (71.4%)'}
-split_kind {'multi': '77 (44.0%)', 'single': '16 (9.1%)', 'cv': '5 (2.9%)', 'none': '77 (44.0%)'}
-location identified x observed availability {'yes': {'data files present': 136, 'location reachable, no data files': 6, 'location unreachable': 3, 'not observed': 12}, 'no': {'data files present': 11, 'location reachable, no data files': 1, 'location unreachable': 0, 'not observed': 5}, 'not established': {'data files present': 0, 'location reachable, no data files': 0, 'location unreachable': 0, 'not observed': 1}}
-funnel new_rule {'all records': '175 (100.0%)', 'location': '136 (77.7%)', 'and standard licence': '92 (52.6%)', 'and split information': '61 (34.9%)', 'and version identifier': '20 (11.4%)'}
-funnel observed_only {'all records': '157 (100.0%)', 'location': '136 (86.6%)', 'and standard licence': '92 (58.6%)', 'and split information': '61 (38.9%)', 'and version identifier': '20 (12.7%)'}
-funnel location_identified_only {'all records': '175 (100.0%)', 'location': '157 (89.7%)', 'and standard licence': '95 (54.3%)', 'and split information': '62 (35.4%)', 'and version identifier': '20 (11.4%)'}
+location_identified {'yes': '156 (89.7%)', 'no': '17 (9.8%)', 'not established': '1 (0.6%)'}
+access_conditions {'open': '135 (77.6%)', 'gated (automatic)': '8 (4.6%)', 'registration or form': '10 (5.7%)', 'on request': '3 (1.7%)', 'restricted licence only': '4 (2.3%)', 'not stated': '14 (8.0%)'}
+observed_availability {'data files present': '146 (83.9%)', 'location reachable, no data files': '7 (4.0%)', 'location unreachable': '3 (1.7%)', 'not observed': '18 (10.3%)'}
+access_code {'Repo': '126 (72.4%)', 'Proj': '12 (6.9%)', 'Restr': '21 (12.1%)', 'Paper': '0 (0.0%)', 'Claim': '12 (6.9%)', 'NR': '3 (1.7%)'}
+licence_class {'Std': '29 (16.7%)', 'Std*': '66 (37.9%)', 'Vague': '21 (12.1%)', 'NR': '58 (33.3%)'}
+version_class {'Version number': '38 (21.8%)', 'Edition year or dated release': '7 (4.0%)', 'Continuously updated, no identifier': '5 (2.9%)', 'No version information': '124 (71.3%)'}
+split_kind {'multi': '76 (43.7%)', 'single': '16 (9.2%)', 'cv': '5 (2.9%)', 'none': '77 (44.3%)'}
+location identified x observed availability {'yes': {'data files present': 135, 'location reachable, no data files': 6, 'location unreachable': 3, 'not observed': 12}, 'no': {'data files present': 11, 'location reachable, no data files': 1, 'location unreachable': 0, 'not observed': 5}, 'not established': {'data files present': 0, 'location reachable, no data files': 0, 'location unreachable': 0, 'not observed': 1}}
+funnel new_rule {'all records': '174 (100.0%)', 'location': '135 (77.6%)', 'and standard licence': '91 (52.3%)', 'and split information': '60 (34.5%)', 'and version identifier': '20 (11.5%)'}
+funnel observed_only {'all records': '156 (100.0%)', 'location': '135 (86.5%)', 'and standard licence': '91 (58.3%)', 'and split information': '60 (38.5%)', 'and version identifier': '20 (12.8%)'}
+funnel location_identified_only {'all records': '174 (100.0%)', 'location': '156 (89.7%)', 'and standard licence': '94 (54.0%)', 'and split information': '61 (35.1%)', 'and version identifier': '20 (11.5%)'}
 persistent identifiers: 17 records; {'Zenodo': 7, 'Hugging Face': 6, 'Mendeley Data': 3, 'Kaggle': 1, 'LINDAT/CLARIAH-CZ': 1}

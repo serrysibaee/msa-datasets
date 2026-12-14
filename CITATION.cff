@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this catalogue or code, please cite the paper below."
 title: "Modern Standard Arabic Datasets in the Foundation-Model Era: Catalogue, Screening Ledger, and Analysis Code"
 type: dataset
-version: "3.0"
-date-released: "2026-12-13"
+version: "3.1"
+date-released: "2026-12-14"
 authors:
   - family-names: Sibaee
     orcid: "https://orcid.org/0009-0009-5649-4111"
@@ -12,6 +12,10 @@ authors:
   - family-names: Akhras
     orcid: "https://orcid.org/0009-0005-6775-547X"
     given-names: Hasan
+    affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
+  - family-names: Alhabashi
+    orcid: "https://orcid.org/0000-0001-7738-9489"
+    given-names: Yasser
     affiliation: "Robotics and Internet of Things Laboratory, Prince Sultan University"
   - family-names: Ammar
     orcid: "https://orcid.org/0000-0003-0795-132X"
@@ -26,6 +30,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25166391"
     description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25185350"
+    description: "Zenodo DOI of version 3.1"
   - type: doi
     value: "10.5281/zenodo.25166392"
     description: "Zenodo DOI of version 3.0"
@@ -46,6 +53,8 @@ preferred-citation:
       given-names: Serry
     - family-names: Akhras
       given-names: Hasan
+    - family-names: Alhabashi
+      given-names: Yasser
     - family-names: Ammar
       given-names: Adel
     - family-names: Boulila
