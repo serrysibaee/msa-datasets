@@ -21,7 +21,7 @@
     36
    ]
   ],
-  "preprint-only": "21 (12.1%)",
+  "preprint-only": "19 (10.9%)",
   "repository-only": "3 (1.7%)",
   "native constr": "69 (39.7%)",
   "gen/transl 2025": "35/62",
@@ -36,15 +36,15 @@
   "IAA": "48 (27.6%)",
   "IAA among manual or semi-automatic": "39 (39.4%)",
   "reasoning flag": "29 (16.7%)",
-  "data location": "156 (89.7%)",
-  "location and data files present": "135 (77.6%)",
-  "std licence": "95 (54.6%)",
+  "data location": "155 (89.1%)",
+  "location and data files present": "134 (77.0%)",
+  "std licence": "94 (54.0%)",
   "splits": "97 (55.7%)",
   "version identifier": "45 (25.9%)",
   "funnel": [
    174,
-   135,
-   91,
+   134,
+   90,
    60,
    20
   ],
@@ -56,7 +56,7 @@
   ],
   "varieties distinguishable (q3 yes)": "2 (1.1%)",
   "multilingual": "59 (33.9%)",
-  "completeness mean %": 78.8,
+  "completeness mean %": 78.7,
   "all applicable indicators met": 17
  },
  "authors": {
@@ -201,7 +201,7 @@
     32
    ]
   ],
-  "preprint-only": "18 (13.1%)",
+  "preprint-only": "16 (11.7%)",
   "repository-only": "3 (2.2%)",
   "native constr": "53 (38.7%)",
   "gen/transl 2025": "31/51",
@@ -216,15 +216,15 @@
   "IAA": "32 (23.4%)",
   "IAA among manual or semi-automatic": "25 (32.9%)",
   "reasoning flag": "26 (19.0%)",
-  "data location": "125 (91.2%)",
-  "location and data files present": "118 (86.1%)",
-  "std licence": "82 (59.9%)",
+  "data location": "124 (90.5%)",
+  "location and data files present": "117 (85.4%)",
+  "std licence": "81 (59.1%)",
   "splits": "77 (56.2%)",
   "version identifier": "35 (25.5%)",
   "funnel": [
    137,
-   118,
-   79,
+   117,
+   78,
    51,
    17
   ],
@@ -236,7 +236,7 @@
   ],
   "varieties distinguishable (q3 yes)": "0 (0.0%)",
   "multilingual": "55 (40.1%)",
-  "completeness mean %": 78.5,
+  "completeness mean %": 78.3,
   "all applicable indicators met": 12
  },
  "noML": {
@@ -276,15 +276,15 @@
   "IAA": "30 (26.1%)",
   "IAA among manual or semi-automatic": "26 (37.7%)",
   "reasoning flag": "19 (16.5%)",
-  "data location": "100 (87.0%)",
-  "location and data files present": "84 (73.0%)",
-  "std licence": "51 (44.3%)",
+  "data location": "99 (86.1%)",
+  "location and data files present": "83 (72.2%)",
+  "std licence": "50 (43.5%)",
   "splits": "64 (55.7%)",
   "version identifier": "24 (20.9%)",
   "funnel": [
    115,
-   84,
-   49,
+   83,
+   48,
    32,
    8
   ],
@@ -296,7 +296,7 @@
   ],
   "varieties distinguishable (q3 yes)": "2 (1.7%)",
   "multilingual": "0 (0.0%)",
-  "completeness mean %": 78.1,
+  "completeness mean %": 77.9,
   "all applicable indicators met": 11
  },
  "single_language": {
@@ -336,15 +336,15 @@
   "IAA": "26 (25.5%)",
   "IAA among manual or semi-automatic": "23 (39.0%)",
   "reasoning flag": "17 (16.7%)",
-  "data location": "88 (86.3%)",
-  "location and data files present": "75 (73.5%)",
-  "std licence": "43 (42.2%)",
+  "data location": "87 (85.3%)",
+  "location and data files present": "74 (72.5%)",
+  "std licence": "42 (41.2%)",
   "splits": "57 (55.9%)",
   "version identifier": "19 (18.6%)",
   "funnel": [
    102,
-   75,
-   42,
+   74,
+   41,
    27,
    7
   ],
@@ -356,7 +356,7 @@
   ],
   "varieties distinguishable (q3 yes)": "2 (2.0%)",
   "multilingual": "0 (0.0%)",
-  "completeness mean %": 78.1,
+  "completeness mean %": 77.9,
   "all applicable indicators met": 11
  },
  "_meta": {

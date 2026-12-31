@@ -2,12 +2,12 @@
 sensitivity, catalogue, appendix_sup). Everything here is data-driven: no value is
 tied to a record count.
 
-DEFINITIONS (fixed by the authors' decisions on review notes 6, 7, 8, 13, 15, 17)
+DEFINITIONS (the authors' coding decisions; the codebook gives the rules in full)
 
 Counting unit
     The unit is the RECORD (one catalogue row), not the paper.
 
-Roles (spec item 8)
+Roles
     A record's role string is split on '/'; every component found in the data is
     accepted. The canonical order is PT, IT, TS, EB; any other component present in
     the data is appended in alphabetical order. A multi-role record is counted under
@@ -156,7 +156,8 @@ def with_shares(cnt, n):
 # out of the IAA set in the script logic (qc_sup.json is not edited) and reported as
 # 'other reliability statistic'.
 #   ref 52, CASAD: Cronbach's alpha 0.804 is an internal-consistency statistic, not
-#   agreement between annotators.
+#   agreement between annotators. (This record is not in the present catalogue, so the list
+#   moves no record now; it is kept so that the rule stays written down.)
 IAA_NOT_BETWEEN_ANNOTATORS = {52: ("CASAD", "Cronbach's alpha 0.804 (internal consistency, not agreement between annotators)")}
 IAA_ELIGIBLE_ANNOT = ("Man", "Semi")
 QC_PRACTICES = ["HUM", "IAA", "FILT", "AUTO", "GUID"]
@@ -229,7 +230,7 @@ def access_sets(A_raw, cat):
 
 
 FUNNEL_DEFS = [("new_rule", "LOC_FILES", "location identified AND data files present"),
-               ("observed_only", "LOC_FILES_OBS", "location identified AND data files present, over the records whose availability was observed (records with 'not observed' leave the denominator instead of counting as absent; review v3 note 5)"),
+               ("observed_only", "LOC_FILES_OBS", "location identified AND data files present, over the records whose availability was observed (records with 'not observed' leave the denominator instead of counting as absent)"),
                ("location_identified_only", "LOC_ID", "location identified (acc3.location_identified == 'yes')")]
 
 

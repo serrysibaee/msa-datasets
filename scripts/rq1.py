@@ -19,8 +19,6 @@ Scale
     is a whole-resource figure because no Arabic figure is stated (scope == 'total' with
     a non-null value) are included, are listed under 'scale_scope_total_included', and
     the medians without them are given under 'scale_excl_scope_total'.
-    The previous result (first number parsed from the workbook Size string, family
-    guessed from the Unit and Size strings, cells with n >= 3 only) is kept under
 Trends
     One period binning: 2020-2023, 2024, 2025, 2026. Every trend share is given as
     count, n, share and a 95% Wilson interval per bin under 'trends'.
@@ -41,7 +39,7 @@ chan = {int(k): v for k, v in json.load(open("data/channel.json")).items()}
 N = len(cat)
 assert {m["ref"] for m in cat} <= set(chan), "channel.json does not cover every record"
 
-# ---------- palette (validated, dataviz reference slots 1-5) ----------
+# ---------- palette ----------
 C = {"PT": "#2a78d6", "IT": "#eb6834", "TS": "#1baf7a", "EB": "#eda100", "MR": "#e87ba4"}
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 ROLES = K.role_list(cat)          # the four canonical roles plus any other role present in the data
@@ -87,7 +85,7 @@ assert sum(v["count"] for v in S["channel_summary"].values()) == N
 S["channel_summary_text"] = (f"{N} included records: {peer} peer-reviewed publications, {cc[PRE]} preprint-only records, "
                              f"and {cc[REPO_ONLY]} repository-only releases")
 acl = cc["Arabic-NLP venues"] + cc["Main *ACL conferences"] + cc["LREC"] + cc["Other *ACL workshops"]
-S["acl_anthology"] = acl
+S["nlp_venue_channels"] = acl   # the four channels of NLP conferences and workshops (not everything the ACL Anthology hosts)
 pre_e = [m for m in cat if int(m["year"]) <= 2023]; pre_l = [m for m in cat if int(m["year"]) >= 2024]
 S["preprint_share_2020_23"] = fr(sum(chan[m["ref"]] == PRE for m in pre_e), len(pre_e))
 S["preprint_share_2024_26"] = fr(sum(chan[m["ref"]] == PRE for m in pre_l), len(pre_l))
@@ -96,7 +94,7 @@ S["eb_preprint"] = sum(chan[m["ref"]] == PRE for m in ebs)
 S["preprint_by_role"] = K.by_role(cat, lambda m: chan[m["ref"]] == PRE, ROLES)
 S["repository_only_roles"] = [m["role"] for m in cat if chan[m["ref"]] == REPO_ONLY]
 TASK = {"QA": "Question answering", "TC": "Text classification", "GP": "General-purpose", "SL": "Sequence labelling / IE",
-        "SEM": "Semantic analysis", "MT": "Machine translation", "SUM": "Summarization", "RSN": "Reasoning", "-": "Not coded"}
+        "SEM": "Semantic analysis", "MT": "Machine translation", "SUM": "Summarisation", "RSN": "Reasoning", "-": "Not coded"}
 tc = Counter(m["task"] for m in cat); S["tasks"] = dict(tc)
 assert sum(tc.values()) == N
 tr = defaultdict(Counter)
@@ -174,7 +172,7 @@ S["scale_definition"] = ("size_rec.value with size_rec.unit_family; value null e
 
 json.dump(S, open("outputs/rq1_stats.json", "w"), indent=1, default=str)
 
-# ---------- Figure A: 2x2 overview (Hajjaji-style) ----------
+# ---------- Figure A: 2x2 overview ----------
 fig, ax = plt.subplots(2, 2, figsize=(6.6, 5.0), gridspec_kw={"hspace": 0.55, "wspace": 0.62})
 # (a) cumulative records per lifecycle role
 a = ax[0, 0]
@@ -258,7 +256,7 @@ zero = [(DOM.get(k, k), RNAME[r]) for k in rows_ for r in ROLES if dr[k].get(r, 
 S["empty_cells"] = len(zero); S["empty_list"] = zero
 json.dump(S, open("outputs/rq1_stats.json", "w"), indent=1, default=str)
 print(json.dumps({k: S[k] for k in ["n_records", "year", "since2024", "role_counts", "multi_role", "eb_2025_26", "peer_reviewed",
-      "acl_anthology", "eb_preprint", "tasks", "specialised", "n_with_size", "empty_cells"]}, default=str))
+      "nlp_venue_channels", "eb_preprint", "tasks", "specialised", "n_with_size", "empty_cells"]}, default=str))
 print(S["channel_summary_text"])
 def _f(d): return f"{d['count']}/{d['n']}" + (f" = {100*d['share']:.1f}% [{100*d['ci95_low']:.1f}, {100*d['ci95_high']:.1f}]" if d["n"] else "")
 for r in ROLES: print("trend role", r, {p: _f(v) for p, v in S["trends"]["role_share"][r].items()})

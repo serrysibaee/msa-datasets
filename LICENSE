@@ -1,11 +1,15 @@
-Code in scripts/ and paper/make_tables.py: MIT License
+This repository holds three kinds of material under different terms.
 
-Copyright (c) 2026 the survey authors (Serry Sibaee, Hasan Akhras, Adel Ammar, Wadii Boulila)
+1. Code (scripts/ and run_all.sh): MIT License
+
+Copyright (c) 2026 the authors of the review (Serry Sibaee, Hasan Akhras, Adel Ammar, Yasser Alhabashi, Wadii Boulila)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Data, codebook, logs, and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+2. Data, codebook, logs, documentation, generated tables and figures, and the manuscript sources written by the authors (data/, provenance/, logs/, codebook/, outputs/, README.md, and in paper/ the .tex and .bib files, the tables and the figures): Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
 
-The supporting passages stored in provenance/ and data/ are short quotations from the cited papers and remain under their authors' copyright.
+Copyright (c) 2026 the authors of the review (Serry Sibaee, Hasan Akhras, Adel Ammar, Yasser Alhabashi, Wadii Boulila)
 
-paper/acmart.cls and paper/ACM-Reference-Format.bst are the ACM article template, distributed under the LaTeX Project Public License (LPPL) version 1.3c; they are included unchanged so that the manuscript builds.
+Third-party text. The supporting passages stored in provenance/ and data/ are short quotations from the cited papers and dataset cards, and the reference entries in data/ (the BibTeX cells of the catalogue and of the workbook) and in paper/*.bib include, for part of the papers, the abstract as distributed by the publisher. These texts remain under the copyright of their authors and publishers and are not covered by the licence above.
+
+3. Template files in paper/: paper/elsarticle.cls and paper/elsarticle-num-msa.bst come from the elsarticle bundle (Copyright 2007-2020 Elsevier Ltd), distributed under the LaTeX Project Public License (LPPL), version 1.2 or later. elsarticle.cls is included unchanged. elsarticle-num-msa.bst is a modified copy of elsarticle-num.bst (Version 2.1) under a new name; its header states the one change made. The unmodified files are available at https://ctan.org/pkg/elsarticle

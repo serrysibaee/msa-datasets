@@ -1,5 +1,5 @@
 """Compact versions of the generated tables for the main text: the References column
-is removed (the full tables with references are printed in the online supplement).
+is removed (the full tables with references are printed in Appendix C of the paper).
 Input: outputs/tab_*.tex written by rq2.py, rq3.py, rq4.py, rq5.py.
 Output: outputs/compact/tab_*.tex with the same labels and numbers."""
 import re, os, glob

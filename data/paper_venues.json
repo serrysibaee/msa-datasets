@@ -1,6 +1,6 @@
 {
  "2": "SIGIR",
- "4": "OpenReview",
+ "4": "ICLR",
  "11": "Expert Systems with Applications",
  "14": "Int. J. Educ. Technol. High. Educ.",
  "18": "PLOS ONE",
@@ -31,8 +31,8 @@
  "117": "Data (MDPI)",
  "119": "Language Resources and Evaluation",
  "120": "Cognitive Computation",
- "134": "OpenReview",
- "135": "OpenReview",
+ "134": "ICLR",
+ "135": "COLM",
  "137": "AAAI",
  "141": "LREC",
  "143": "ICLR",
@@ -53,9 +53,15 @@
  "200": "Data in Brief",
  "202": "IEEE",
  "205": "Hugging Face (dataset card)",
- "206": "OpenReview",
+ "206": "COLM",
  "210": "Springer",
  "221": "IEEE",
  "223": "Language Resources and Evaluation",
- "224": "HAL"
+ "224": "HAL",
+ "159": "COLM",
+ "217": "COLM",
+ "74": "ACL",
+ "100": "EMNLP Industry",
+ "153": "Findings of EMNLP",
+ "213": "NeurIPS"
 }

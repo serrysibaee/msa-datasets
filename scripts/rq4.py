@@ -153,7 +153,7 @@ a = ax[0, 0]
 cats = [("Names the upstream datasets it builds on\n(at least one verified link)", len(vrefs), "#4a4a4a")]
 if len(netrefs) > len(vrefs):
     cats.append(("Only a pending link\n(not verified)", len(netrefs) - len(vrefs), "#c9c9c9"))
-cats.append(("No recorded reuse link (original collection, or\nupstream data that does not enter the release)", len(cat) - len(netrefs), "#9aa5b1"))
+cats.append(("No reuse link recorded (the paper names no upstream\ndataset whose content enters the release)", len(cat) - len(netrefs), "#9aa5b1"))
 y = range(len(cats))[::-1]
 a.barh(list(y), [c[1] for c in cats], color=[c[2] for c in cats], height=0.58)
 for yi, c in zip(y, cats):
@@ -182,6 +182,7 @@ for j, m in enumerate(MODES):
         if v: c.text(i + (j - (len(MODES) - 1) / 2) * width, v + 0.6, str(v), ha="center", fontsize=6.2, color=INK2)
 c.set_xticks(range(nR)); c.set_xticklabels([RN[r] for r in RO], fontsize=6.6)
 c.set_ylabel("Reuse links"); c.legend(frameon=False, fontsize=6.4, loc="upper left")
+c.set_ylim(0, 1.14 * max(max(S["mode_by_role_links"][m].get(r, 0) for r in RO) for m in MODES))   # room for the label of the tallest bar
 c.set_title(f"(c) Reuse links by mode and downstream role\n({len(EV)} verified" + (f", {len(EP)} pending" if EP else "") + "; multi-role counted per role)", loc="left", fontsize=8, color=INK)
 
 # (d) reuse among the reviewed datasets themselves
@@ -192,10 +193,16 @@ upsL = sorted({p[0] for p in pairs}, key=lambda r: (roles(byref[r])[0], byref[r]
 dsR = sorted({p[1] for p in pairs}, key=lambda r: (roles(byref[r])[0], byref[r]["name"]))
 yl = {r: 1 - (i + 0.5) / max(1, len(upsL)) for i, r in enumerate(upsL)}
 yr = {r: 1 - (i + 0.5) / max(1, len(dsR)) for i, r in enumerate(dsR)}
-def short(r):
+def _short(r):
     n = byref[r]["name"].split(" (")[0].split(":")[0]
     n = n.replace(" Veri\ufb01cation", "").replace(" Verification", "")
     return n if len(n) <= 24 else n[:22] + "…"
+_seen = {}
+for _r in set(upsL) | set(dsR): _seen.setdefault(_short(_r).lower(), set()).add(_r)
+def short(r):
+    """Short name of a record; two records whose short names would differ only by case keep their full names."""
+    n = byref[r]["name"]
+    return _short(r) if len(_seen[_short(r).lower()]) == 1 else (n if len(n) <= 24 else n[:22] + "…")
 for r, yy in yl.items():
     d.text(0.295, yy, short(r), ha="right", va="center", fontsize=6.4, color=INK)
     d.scatter([0.33], [yy], s=14, color=C[roles(byref[r])[0]], zorder=3)

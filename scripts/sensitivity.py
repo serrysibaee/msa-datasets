@@ -1,12 +1,13 @@
 """Regenerates sensitivity_msa.json: every headline composition finding recomputed on
-  (a) 'all'             all catalogue records
-  (b) 'VI'              MSA tier Verified or Inferred
-  (c) 'VIM'             MSA tier Verified, Inferred or Mixed
-  (d) 'noML'            excluding multilingual records (variety code starting with 'ML';
-                        bilingual and trilingual sets 'Ar+L', 'MSA+L', 'CAL+L' stay in)
-  plus 'single_language' (extra): only records whose size_rec.scope is
-                        'single-language resource' (excludes multilingual AND bilingual sets).
-Subsets are defined by the MSA evidence (msa_evidence_code). Run from the repository root:  python3 scripts/sensitivity.py
+  'all'              all catalogue records
+  'authors'          the MSA evidence includes the authors' statement or counts
+  'authors_or_rule'  the authors' statement or counts, or a documented source rule
+  'sample_present'   the evidence includes a sample of the release
+  'noML'             excluding multilingual records (variety code starting with 'ML';
+                     bilingual and trilingual sets 'Ar+L', 'MSA+L' stay in)
+  'single_language'  only records whose size_rec.scope is 'single-language resource'
+                     (excludes multilingual AND bilingual sets).
+The first three subsets are defined by the MSA evidence (msa_evidence_code). Run from the repository root:  python3 scripts/sensitivity.py
 
 DEFINITIONS
 data location            acc3.location_identified == 'yes'
@@ -23,8 +24,7 @@ IAA                      agreement between annotators only (exclusion list in ms
 names MSA                var3.q1 in ('yes','partly')
 gen/transl               constr in ('Tr','Syn','Mix'), per period (2020-2023, 2024, 2025, 2026)
 completeness             mean of 100 * met / applicable
-Existing keys keep their 'count (share%)' string format. Keys whose definition changed
-'_meta' holds subset sizes.
+Values are 'count (share%)' strings. '_meta' holds the subset sizes and definitions.
 """
 import json, os, sys, statistics as st
 from collections import Counter

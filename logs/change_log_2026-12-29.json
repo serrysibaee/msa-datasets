@@ -1,0 +1,1343 @@
+[
+ {
+  "ref": "206",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Notes",
+  "old": "Preprint only (COLM 2024 acceptance claimed in the authors' README, not confirmed). Arabic annotators from Saudi Arabia. Included after a second reading of the excluded records.",
+  "new": "[2026-12-29] Published at COLM 2024 (First Annual Conference on Language Modeling), pp. 3534 to 3550, DOI 10.52202/087200-0144; the first page of arXiv 2404.05866 v2 carries the notice (extraction sheet: Preprint only (COLM 2024 acceptance claimed in the authors' README, not confirmed)). Arabic annotators from Saudi Arabia. Included after a second reading of the excluded records.",
+  "basis": "Publication status read on 2026-12-29 from two sources: the first page of arXiv 2404.05866 v2 (9 August 2024) says 'Published as a conference paper at COLM 2024'; the proceedings record gives DOI 10.52202/087200-0144, pp. 3534 to 3550. The channel code (ML/AI & IR conferences) already said so; only the note was out of date.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "134",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, new link",
+  "old": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DzCYXhSy9UH",
+  "new": "https://openreview.net/forum?id=zCYXhSy9UH",
+  "basis": "The stored address was a redirect address; the permanent forum address is the one inside it (same forum id), and it is the address of the reference entry.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "114",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, new link",
+  "old": "",
+  "new": "https://doi.org/10.1007/s10579-025-09895-4",
+  "basis": "The extraction-sheet link is a ResearchGate page (not a permanent paper address). The DOI is that of the journal article (Language Resources and Evaluation; title and seven authors matched on 2026-12-29) and is the DOI of the reference entry.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "4",
+  "file": "data/paper_venues.json",
+  "field": "venue label",
+  "old": "OpenReview",
+  "new": "ICLR",
+  "basis": "MedAraBench: the label names the venue, as for the other records, not the hosting site. ICLR 2026 (proceedings.iclr.cc, read 2026-12-29).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "134",
+  "file": "data/paper_venues.json",
+  "field": "venue label",
+  "old": "OpenReview",
+  "new": "ICLR",
+  "basis": "Kaleidoscope: the label names the venue, as for the other records, not the hosting site. ICLR 2026 (proceedings.iclr.cc, read 2026-12-29).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "135",
+  "file": "data/paper_venues.json",
+  "field": "venue label",
+  "old": "OpenReview",
+  "new": "COLM",
+  "basis": "Fleurs-SLU: the label names the venue, as for the other records, not the hosting site. COLM 2025 (list of accepted papers and proceedings record, read 2026-12-29).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "206",
+  "file": "data/paper_venues.json",
+  "field": "venue label",
+  "old": "OpenReview",
+  "new": "COLM",
+  "basis": "GeniL: the label names the venue, as for the other records, not the hosting site. COLM 2024 (proceedings record and arXiv v2, read 2026-12-29).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/channel.json",
+  "field": "channel",
+  "old": "Preprint only",
+  "new": "ML/AI & IR conferences",
+  "basis": "Publication read on 2026-12-29 from three sources: the list of accepted papers of COLM 2025 (spotlight, ten authors); the OpenReview forum jnRBe6zatP, marked COLM 2025 (published 8 July 2025); the proceedings record, DOI 10.52202/087201-0391, pp. 10333 to 10393. The conference was held in October 2025, before the status date of the paper (8 December 2026). Peers: GeniL (206, COLM 2024) and Fleurs-SLU (135, COLM 2025), both coded ML/AI & IR conferences.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/channel.json",
+  "field": "channel",
+  "old": "Preprint only",
+  "new": "ML/AI & IR conferences",
+  "basis": "Publication read on 2026-12-29 from three sources: the list of accepted papers of COLM 2025 (seven authors); the first page of arXiv 2504.04377 v2 ('Published as a conference paper at COLM 2025'); the proceedings record, DOI 10.52202/087201-0057, pp. 1542 to 1564. The conference was held in October 2025, before the status date of the paper (8 December 2026). Peers: GeniL (206, COLM 2024) and Fleurs-SLU (135, COLM 2025), both coded ML/AI & IR conferences.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "note",
+  "old": "Year 2025 by the preprint rule (arXiv 2506.20920 v1, 2025-06-26); the dataset itself was released on HF on 2024-12-08. Arabic section arb_Arab: 61,977,525 docs, 32.8B words. Split coded multi on 2026-11-24: the arb_Arab release has train and test splits, as FinePDFs (177) and mC4 (182).",
+  "new": "[2026-12-29] Year 2025: published at COLM 2025 (Second Annual Conference on Language Modeling), pp. 10333 to 10393, DOI 10.52202/087201-0391; arXiv 2506.20920 v1 is dated 2025-06-26 (earlier note: Year 2025 by the preprint rule); the dataset itself was released on HF on 2024-12-08. Arabic section arb_Arab: 61,977,525 docs, 32.8B words. Split coded multi on 2026-11-24: the arb_Arab release has train and test splits, as FinePDFs (177) and mC4 (182).",
+  "basis": "Publication read on 2026-12-29 from three sources: the list of accepted papers of COLM 2025 (spotlight, ten authors); the OpenReview forum jnRBe6zatP, marked COLM 2025 (published 8 July 2025); the proceedings record, DOI 10.52202/087201-0391, pp. 10333 to 10393. The conference was held in October 2025, before the status date of the paper (8 December 2026).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "note",
+  "old": "Prior note found wrong: (1) it calls the Arabic source 'LLM translation of English safety prompts'; the release marks Arabic WildGuardMix rows as NLLB-3.3B machine translation (an MT model), and GPT-4o translation applies only to the test split; (2) it omits the naturally occurring in-the-wild Arabic rows (source itw) which are part of the Arabic section; (3) the stated 'human validation score 80.99' is confirmed (Table 10). Its small-sample flag remains valid: 9 new rows plus the prior 13. Conflicts: 1) Licence: ODC-BY (paper) versus CC-BY-4.0 (HF cards and tags). 2) Language count: 17 (paper, YAML) versus 16 rows in the card table (French missing). 3) Arabic translation model not named in the paper; the release source field shows NLLB for Arabic. 4) Annotation code LLM versus Semi (decision flagged). Publication: Preprint only: arXiv 2504.04377 (v1 2025-04-06, v2 2025-08-07); no venue, DOI or journal reference found (arXiv listing and web search, 2026-12-08).",
+  "new": "Prior note found wrong: (1) it calls the Arabic source 'LLM translation of English safety prompts'; the release marks Arabic WildGuardMix rows as NLLB-3.3B machine translation (an MT model), and GPT-4o translation applies only to the test split; (2) it omits the naturally occurring in-the-wild Arabic rows (source itw) which are part of the Arabic section; (3) the stated 'human validation score 80.99' is confirmed (Table 10). Its small-sample flag remains valid: 9 new rows plus the prior 13. Conflicts: 1) Licence: ODC-BY (paper) versus CC-BY-4.0 (HF cards and tags). 2) Language count: 17 (paper, YAML) versus 16 rows in the card table (French missing). 3) Arabic translation model not named in the paper; the release source field shows NLLB for Arabic. 4) Annotation code LLM versus Semi (decision flagged). Publication: [2026-12-29] formally published at COLM 2025 (Second Annual Conference on Language Modeling), pp. 1542 to 1564, DOI 10.52202/087201-0057; the list of accepted papers of the conference and the first page of arXiv v2 (2025-08-07) say so (earlier note: Preprint only: arXiv 2504.04377 (v1 2025-04-06, v2 2025-08-07); no venue, DOI or journal reference found on 2026-12-08).",
+  "basis": "Publication read on 2026-12-29 from three sources: the list of accepted papers of COLM 2025 (seven authors); the first page of arXiv 2504.04377 v2 ('Published as a conference paper at COLM 2025'); the proceedings record, DOI 10.52202/087201-0057, pp. 1542 to 1564. The conference was held in October 2025, before the status date of the paper (8 December 2026).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Notes",
+  "old": "Preprint only (arXiv v2 2025-08-07). Arabic size not derivable: no per-language counts and the HF filter endpoint failed; Arabic rows were about 7.5 percent of 120 sampled rows (not a size). Prior note's 'LLM translation' is wrong for Arabic (NLLB-3.3B MT; GPT-4o only for the test split) and it missed the natural in-the-wild Arabic part. No catalogue overlap (WildGuardMix is an external upstream of MM-Eval ref 143 only).",
+  "new": "[2026-12-29] Published at COLM 2025 (Second Annual Conference on Language Modeling), pp. 1542 to 1564, DOI 10.52202/087201-0057; the first page of arXiv v2 (2025-08-07) carries the notice (extraction sheet: Preprint only (arXiv v2 2025-08-07)). Arabic size not derivable: no per-language counts and the HF filter endpoint failed; Arabic rows were about 7.5 percent of 120 sampled rows (not a size). Prior note's 'LLM translation' is wrong for Arabic (NLLB-3.3B MT; GPT-4o only for the test split) and it missed the natural in-the-wild Arabic part. No catalogue overlap (WildGuardMix is an external upstream of MM-Eval ref 143 only).",
+  "basis": "Publication read on 2026-12-29 from three sources: the list of accepted papers of COLM 2025 (seven authors); the first page of arXiv 2504.04377 v2 ('Published as a conference paper at COLM 2025'); the proceedings record, DOI 10.52202/087201-0057, pp. 1542 to 1564. The conference was held in October 2025, before the status date of the paper (8 December 2026).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "206",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, cite (bibtex)",
+  "old": "@misc{davani2024genil,\n title = {{GeniL}: A Multilingual Dataset on Generalizing Language},\n author = {Mostafazadeh Davani, Aida and Gubbi, Sagar and Dev, Sunipa and Dave, Shachi and Prabhakaran, Vinodkumar},\n year = {2024},\n eprint = {2404.05866},\n archivePrefix = {arXiv},\n primaryClass = {cs.CL},\n url = {https://arxiv.org/abs/2404.05866}\n}",
+  "new": "@inproceedings{davani2024genil,\n title = {{GeniL}: A Multilingual Dataset on Generalizing Language},\n author = {Mostafazadeh Davani, Aida and Gubbi, Sagar and Dev, Sunipa and Dave, Shachi and Prabhakaran, Vinodkumar},\n booktitle = {Conference on Language Modeling (COLM)},\n year = {2024},\n pages = {3534 to 3550},\n doi = {10.52202/087200-0144},\n url = {https://arxiv.org/abs/2404.05866}\n}",
+  "basis": "The stored BibTeX follows the corrected reference of the paper (the published version), as in phase R.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, cite (bibtex)",
+  "old": "@misc{penedo2025fineweb2,\n title = {{FineWeb2}: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language},\n author = {Penedo, Guilherme and Kydl{\\'i}{\\v c}ek, Hynek and Sabol{\\v c}ec, Vinko and Messmer, Bettina and Foroutan, Negar and others},\n year = {2025},\n eprint = {2506.20920},\n archivePrefix = {arXiv},\n primaryClass = {cs.CL},\n url = {https://arxiv.org/abs/2506.20920}\n}",
+  "new": "@inproceedings{penedo2025fineweb2,\n title = {{FineWeb2}: One Pipeline to Scale Them All, Adapting Pre-Training Data Processing to Every Language},\n author = {Penedo, Guilherme and Kydl{\\'i}{\\v c}ek, Hynek and Sabol{\\v c}ec, Vinko and Messmer, Bettina and Foroutan, Negar and Kargaran, Amir Hossein and Raffel, Colin and Jaggi, Martin and Von Werra, Leandro and Wolf, Thomas},\n booktitle = {Conference on Language Modeling (COLM)},\n year = {2025},\n pages = {10333 to 10393},\n doi = {10.52202/087201-0391},\n url = {https://openreview.net/forum?id=jnRBe6zatP}\n}",
+  "basis": "The stored BibTeX follows the corrected reference of the paper (the published version), as in phase R.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, cite (bibtex)",
+  "old": "@misc{kumar2025polyguard,\n title = {{PolyGuard}: A Multilingual Safety Moderation Tool for 17 Languages},\n author = {Kumar, Priyanshu and Jain, Devansh and Yerukola, Akhila and Jiang, Liwei and Beniwal, Himanshu and Hartvigsen, Thomas and Sap, Maarten},\n year = {2025},\n eprint = {2504.04377},\n archivePrefix = {arXiv},\n primaryClass = {cs.CL},\n url = {https://arxiv.org/abs/2504.04377}\n}",
+  "new": "@inproceedings{kumar2025polyguard,\n title = {{PolyGuard}: A Multilingual Safety Moderation Tool for 17 Languages},\n author = {Kumar, Priyanshu and Jain, Devansh and Yerukola, Akhila and Jiang, Liwei and Beniwal, Himanshu and Hartvigsen, Thomas and Sap, Maarten},\n booktitle = {Conference on Language Modeling (COLM)},\n year = {2025},\n pages = {1542 to 1564},\n doi = {10.52202/087201-0057},\n url = {https://arxiv.org/abs/2504.04377}\n}",
+  "basis": "The stored BibTeX follows the corrected reference of the paper (the published version), as in phase R.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/paper_links.json",
+  "field": "paper link",
+  "old": "https://arxiv.org/abs/2506.20920",
+  "new": "https://openreview.net/forum?id=jnRBe6zatP",
+  "basis": "The OpenReview page of the conference paper (COLM 2025).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/paper_links.json",
+  "field": "paper link",
+  "old": "(none; the extraction-sheet link is the arXiv page)",
+  "new": "https://doi.org/10.52202/087201-0057",
+  "basis": "The DOI of the conference paper (COLM 2025 proceedings).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/paper_venues.json",
+  "field": "venue label",
+  "old": "(none; the link was an arXiv page)",
+  "new": "COLM",
+  "basis": "Label of the paper link on the repository page.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/paper_venues.json",
+  "field": "venue label",
+  "old": "(none; the link was an arXiv page)",
+  "new": "COLM",
+  "basis": "Label of the paper link on the repository page.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "44",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Notes",
+  "old": "[2026-12-08] Unit judged for IC2 is the 40-row table set used in the benchmark (Tables(40 rows only).zip, 41 tables); the repository also ships Tables (full length).zip whose Arabic text is mostly the HARD hotel-review column (extraction sheet: Direct QA, fact verification, complex reasoning tasks)",
+  "new": "[2026-12-08] Unit judged for IC2 is the 40-row table set used in the benchmark (Tables(40 rows only).zip, 41 tables); the repository also ships Tables (full length).zip whose Arabic text is mostly the HARD hotel-review column (extraction sheet: Direct QA, fact verification, complex reasoning tasks) [2026-12-29] Publication: the paper appeared in Language Resources and Evaluation on 2026-12-11 (volume 61, article 8, DOI 10.1007/s10579-026-09957-1), three days after the status date of the review (2026-12-08); the record therefore stays Preprint only, year 2025.",
+  "basis": "Publication read on 2026-12-29 from two sources: the publisher page of the article (Language Resources and Evaluation 61, 8; published 11 December 2026) and the OpenAlex record W4414876883 (publication date 2026-12-11, DOI 10.1007/s10579-026-09957-1). The channel (Preprint only) and the year (2025) are unchanged: publication status is reported as of 2026-12-08.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "access",
+  "old": "Repo",
+  "new": "Claim",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "lic",
+  "old": "Std*",
+  "new": "NR",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.location_identified",
+  "old": "yes",
+  "new": "no",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.location_where",
+  "old": "https://huggingface.co/datasets/riotu-lab/ADMD (authors card cites arXiv 2506.01920)",
+  "new": "None named in the paper as read (Section 5, footnote 3: the data will be publicly available; Appendix A.2 links a sheet of examples). Authors' release found outside the paper: https://huggingface.co/datasets/riotu-lab/ADMD (the card cites arXiv 2506.01920).",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.observed_what",
+  "old": "The 2026-11-03 check found no release. Hugging Face metadata, read 2026-11-22: riotu-lab/ADMD exists, public, not gated, created 2025-02-13, 84 CSV and other files, tag mit; its description gives 490 questions, 10 domains and 42 topics, the same figures as the extraction sheet row. The card cites no paper and the paper does not name it.",
+  "new": "The 2026-11-03 check found no release. Hugging Face metadata, read 2026-11-22: riotu-lab/ADMD exists, public, not gated, created 2025-02-13, 84 CSV and other files, tag mit; its description gives 490 questions, 10 domains and 42 topics, the same figures as the extraction sheet row. On 2026-11-22 the card cited no paper; since 2026-11-25 it cites the paper (arXiv 2506.01920). The paper does not name the release.",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_text",
+  "old": "mit (HF tag on riotu-lab/ADMD, a release the paper does not name).",
+  "new": "mit (HF tag on riotu-lab/ADMD, a release the paper does not name); not counted (R5); the paper states no licence.",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Availability",
+  "old": "[2026-11-25] Hugging Face: https://huggingface.co/datasets/riotu-lab/ADMD (dataset card cites the paper) (extraction sheet: Not specified)",
+  "new": "[2026-12-29] Stated as to be made available, no location in the paper (Section 5, footnote 3). The authors' Hugging Face release riotu-lab/ADMD, whose card cites the paper, was found outside the paper and is not counted (extraction sheet: Not specified)",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, License",
+  "old": "[2026-11-25] MIT (dataset card) (extraction sheet: Not specified)",
+  "new": "[2026-12-29] Not stated in the paper. MIT on the authors' Hugging Face release, which the paper does not name; not counted (extraction sheet: Not specified)",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "note",
+  "old": null,
+  "new": "[2026-12-29] Availability and licence are coded as for every other record whose release was found outside its paper (R5): the paper names no location, so the release riotu-lab/ADMD is recorded as observed (data files present, MIT) and not counted. The coding of 2026-11-25 (Repo, Std*, location identified), made after the card began to cite the paper, is withdrawn.",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "size_rec.scope",
+  "old": "arabic_and_total",
+  "new": "total",
+  "basis": "The paper (Sec. 2) and the card print totals for the whole release (PolyGuardMix 1,910,372 rows; PolyGuardPrompts 29,325 rows) and no figure for the Arabic section, and the release could not be counted by language. This is the case of Gazelle (108) and SHADES (110), coded scope 'total'; the record carried scope 'arabic_and_total' with no Arabic value. The size indicator of the record is unchanged (not met: no Arabic figure).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "size_rec.reported",
+  "old": "no",
+  "new": "yes",
+  "basis": "The paper (Sec. 2) and the card print totals for the whole release (PolyGuardMix 1,910,372 rows; PolyGuardPrompts 29,325 rows) and no figure for the Arabic section, and the release could not be counted by language. This is the case of Gazelle (108) and SHADES (110), coded scope 'total'; the record carried scope 'arabic_and_total' with no Arabic value. The size indicator of the record is unchanged (not met: no Arabic figure).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "size_rec.arabic_figure_stated",
+  "old": "no: no per-language count in paper or card, and the release could not be counted by language (filter endpoint failed)",
+  "new": false,
+  "basis": "The paper (Sec. 2) and the card print totals for the whole release (PolyGuardMix 1,910,372 rows; PolyGuardPrompts 29,325 rows) and no figure for the Arabic section, and the release could not be counted by language. This is the case of Gazelle (108) and SHADES (110), coded scope 'total'; the record carried scope 'arabic_and_total' with no Arabic value. The size indicator of the record is unchanged (not met: no Arabic figure).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "217",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "size_rec.evidence_where",
+  "old": "Totals: paper Sec. 2: PGMix 1.91M (1.47M translated + 0.43M in the wild), PGPrompts 29K; card and HF API: PolyGuardMix train 1,910,372 rows; PolyGuardPrompts test 29,325 rows. Sec. 2.4 says the distribution is balanced across languages for the validation sampling, not that language sizes are equal.",
+  "new": "Totals: paper Sec. 2: PGMix 1.91M (1.47M translated + 0.43M in the wild), PGPrompts 29K; card and HF API: PolyGuardMix train 1,910,372 rows; PolyGuardPrompts test 29,325 rows. Sec. 2.4 says the distribution is balanced across languages for the validation sampling, not that language sizes are equal. No per-language count in the paper or the card, and the release could not be counted by language.",
+  "basis": "The paper (Sec. 2) and the card print totals for the whole release (PolyGuardMix 1,910,372 rows; PolyGuardPrompts 29,325 rows) and no figure for the Arabic section, and the release could not be counted by language. This is the case of Gazelle (108) and SHADES (110), coded scope 'total'; the record carried scope 'arabic_and_total' with no Arabic value. The size indicator of the record is unchanged (not met: no Arabic figure).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/access_sup.json",
+  "field": "access set",
+  "old": "REPO",
+  "new": "CLAIM",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "138",
+  "file": "data/access_sup.json",
+  "field": "licence set",
+  "old": "LIC_REPO",
+  "new": "LIC_NR",
+  "basis": "The paper (arXiv 2506.01920 v1) names no location for the dataset: Section 5, footnote 3 says that the data will be publicly available, and Appendix A.2 links a sheet of examples. The release riotu-lab/ADMD is on the authors' own account and its card cites the paper (read 2026-11-25), but the paper does not point to it. Rule R5 counts a release only when the paper, or a card that the paper points to, names it; the twelve other releases found outside their papers are recorded as observed and not counted (for example ArSRED, ref 112, whose card also cites its paper). The coding of 2026-11-25 treated this record differently and is withdrawn, so that the record is coded with the same rule as every other record. ADMD is a dataset of the authors of this review (declared in the paper). The release stays recorded as observed: data files present, MIT.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "157",
+  "file": "provenance/reuse_edges.json",
+  "field": "E060.resource_key",
+  "old": "mc4",
+  "new": "mc4multilingualc4",
+  "basis": "The link is mapped to mC4 (ref 182) since 2026-12-14: AraMix matches 27.6 billion Arabic tokens to C4 (Table 8), and the English C4 holds no Arabic, so the Arabic part is the multilingual mC4. Its resource key and name are now those of the two other links to mC4 (E235, E348), so that mC4 counts as one upstream resource, and the decision note says what the data say.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "157",
+  "file": "provenance/reuse_edges.json",
+  "field": "E060.canonical",
+  "old": "mC4 (the multilingual C4)",
+  "new": "mC4 (multilingual C4)",
+  "basis": "The link is mapped to mC4 (ref 182) since 2026-12-14: AraMix matches 27.6 billion Arabic tokens to C4 (Table 8), and the English C4 holds no Arabic, so the Arabic part is the multilingual mC4. Its resource key and name are now those of the two other links to mC4 (E235, E348), so that mC4 counts as one upstream resource, and the decision note says what the data say.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "157",
+  "file": "provenance/reuse_edges.json",
+  "field": "E060.mapping_decision",
+  "old": "2026-12-08: kept external (review v3 note 11 considered): the paper names C4 and cites Raffel et al. (2020); no multilingual variant or Arabic configuration is named, so it is not mapped to mC4 (182).",
+  "new": "2026-12-14: mapped to mC4 (ref 182). The paper names C4 and matches 27.6 billion Arabic tokens to it (Table 8); the English C4 holds no Arabic, so the Arabic part can only come from the multilingual mC4. This replaces the decision of 2026-12-08, which kept the link external because the paper names no multilingual variant.",
+  "basis": "The link is mapped to mC4 (ref 182) since 2026-12-14: AraMix matches 27.6 billion Arabic tokens to C4 (Table 8), and the English C4 holds no Arabic, so the Arabic part is the multilingual mC4. Its resource key and name are now those of the two other links to mC4 (E235, E348), so that mC4 counts as one upstream resource, and the decision note says what the data say.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "66",
+  "file": "provenance/reuse_edges.json",
+  "field": "E163.in_catalogue_upstream_ref",
+  "old": null,
+  "new": 202,
+  "basis": "The paper names AQAD and cites Atef et al. (2020) (Table 1, 17,322 samples). Record 202 is AQAD, Atef et al. (2020), the same paper and resource, so the link joins two reviewed records under the matching rule of the codebook (the paper names the record's resource).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "66",
+  "file": "provenance/reuse_edges.json",
+  "field": "E163.mapping_decision",
+  "old": null,
+  "new": "2026-12-29: mapped to AQAD (ref 202): the paper names AQAD and cites Atef et al. (2020), the paper of that record.",
+  "basis": "The paper names AQAD and cites Atef et al. (2020) (Table 1, 17,322 samples). Record 202 is AQAD, Atef et al. (2020), the same paper and resource, so the link joins two reviewed records under the matching rule of the codebook (the paper names the record's resource).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "93",
+  "file": "provenance/reuse_edges.json",
+  "field": "E070.related_catalogue_record",
+  "old": null,
+  "new": 172,
+  "basis": "Codebook, provenance rule: a link whose paper names another release than the one a catalogue record describes stays external, and the record is listed as related. The field was filled for one such link only (E139); it is now filled for all six. No count or table uses this field.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "95",
+  "file": "provenance/reuse_edges.json",
+  "field": "E134.related_catalogue_record",
+  "old": null,
+  "new": 196,
+  "basis": "Codebook, provenance rule: a link whose paper names another release than the one a catalogue record describes stays external, and the record is listed as related. The field was filled for one such link only (E139); it is now filled for all six. No count or table uses this field.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "135",
+  "file": "provenance/reuse_edges.json",
+  "field": "E194.related_catalogue_record",
+  "old": null,
+  "new": 196,
+  "basis": "Codebook, provenance rule: a link whose paper names another release than the one a catalogue record describes stays external, and the record is listed as related. The field was filled for one such link only (E139); it is now filled for all six. No count or table uses this field.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "175",
+  "file": "provenance/reuse_edges.json",
+  "field": "E325.related_catalogue_record",
+  "old": null,
+  "new": 196,
+  "basis": "Codebook, provenance rule: a link whose paper names another release than the one a catalogue record describes stays external, and the record is listed as related. The field was filled for one such link only (E139); it is now filled for all six. No count or table uses this field.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "176",
+  "file": "provenance/reuse_edges.json",
+  "field": "E326.related_catalogue_record",
+  "old": null,
+  "new": 196,
+  "basis": "Codebook, provenance rule: a link whose paper names another release than the one a catalogue record describes stays external, and the record is listed as related. The field was filled for one such link only (E139); it is now filled for all six. No count or table uses this field.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "43",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.location_identified",
+  "old": "not established",
+  "new": "no",
+  "basis": "The location was coded 'not established', which the codebook keeps for a record whose paper and release could not be matched. The full text was read on 2026-12-12: it says that the dataset is freely available online and gives no address. The value is 'no', as for the other papers that state availability without a location.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "206",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.access_conditions",
+  "old": "not stated",
+  "new": "open",
+  "basis": "The paper names no location and states no condition; the repository found by the reviewers (GitHub google-research-datasets/GeniL) is public and its files were read on 2026-12-08. The eleven other records whose release was found by the reviewers carry the observed condition 'open'; GeniL carried 'not stated' from the paper-only reading.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "100",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "lic",
+  "old": "Std",
+  "new": "Std*",
+  "basis": "The paper (arXiv 2607.20510 v2; full text with Appendices A to D, read 2026-11-03 and re-read 2026-12-29) states no licence for the Telco-GAIA data; the only licence sentence concerns another resource. Footnote 1 of the paper names the release (Hugging Face kaust-generative-ai/telco-gaia), which carries the tag cc-by-nc-4.0. A standard licence found only at the release named by the paper is Std* (rule R5); the record carried Std (stated in the paper).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "100",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_stated_where",
+  "old": "paper",
+  "new": "release named by the paper",
+  "basis": "The paper (arXiv 2607.20510 v2; full text with Appendices A to D, read 2026-11-03 and re-read 2026-12-29) states no licence for the Telco-GAIA data; the only licence sentence concerns another resource. Footnote 1 of the paper names the release (Hugging Face kaust-generative-ai/telco-gaia), which carries the tag cc-by-nc-4.0. A standard licence found only at the release named by the paper is Std* (rule R5); the record carried Std (stated in the paper).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "100",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_text",
+  "old": "HF tag: cc-by-nc-4.0. Extraction sheet: CC BY-NC-SA 4.0.",
+  "new": "Paper (arXiv 2607.20510 v2, full text with Appendices A to D): no licence stated for the dataset. Release named by the paper (footnote 1, Hugging Face kaust-generative-ai/telco-gaia): tag cc-by-nc-4.0.",
+  "basis": "The paper (arXiv 2607.20510 v2; full text with Appendices A to D, read 2026-11-03 and re-read 2026-12-29) states no licence for the Telco-GAIA data; the only licence sentence concerns another resource. Footnote 1 of the paper names the release (Hugging Face kaust-generative-ai/telco-gaia), which carries the tag cc-by-nc-4.0. A standard licence found only at the release named by the paper is Std* (rule R5); the record carried Std (stated in the paper).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "100",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, License",
+  "old": "CC BY-NC-SA 4.0",
+  "new": "[2026-12-29] CC BY-NC 4.0 at the Hugging Face release named by the paper (tag cc-by-nc-4.0); the paper states no licence (extraction sheet: CC BY-NC-SA 4.0)",
+  "basis": "The paper (arXiv 2607.20510 v2; full text with Appendices A to D, read 2026-11-03 and re-read 2026-12-29) states no licence for the Telco-GAIA data; the only licence sentence concerns another resource. Footnote 1 of the paper names the release (Hugging Face kaust-generative-ai/telco-gaia), which carries the tag cc-by-nc-4.0. A standard licence found only at the release named by the paper is Std* (rule R5); the record carried Std (stated in the paper).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "12",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_text",
+  "old": "CC-BY-SA-4.0 (README; no LICENSE file visible)",
+  "new": "CC BY-SA 4.0, stated in the abstract of the paper (arXiv 2012.10251); the README of the repository says the same (no LICENSE file visible).",
+  "basis": "The recorded passage named only the README. The paper states the licence in its abstract (arXiv 2012.10251: distributed under the Creative Commons CC-BY-SA 4.0 licence). Code unchanged (Std).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "143",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_text",
+  "old": "cc-by-sa-4.0 (HF card); GitHub code Apache-2.0",
+  "new": "CC BY-SA, stated in the paper (Appendix A.1, License); Hugging Face card: cc-by-sa-4.0; GitHub code: Apache-2.0.",
+  "basis": "The recorded passage named only the Hugging Face card. The paper states the licence in Appendix A.1, License (arXiv 2410.17578 v2: MM-Eval is licensed under CC-BY-SA). Code unchanged (Std).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "143",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, License",
+  "old": "Not specified",
+  "new": "[2026-12-29] CC BY-SA (paper, Appendix A.1; Hugging Face card: cc-by-sa-4.0) (extraction sheet: Not specified)",
+  "basis": "The recorded passage named only the Hugging Face card. The paper states the licence in Appendix A.1, License (arXiv 2410.17578 v2: MM-Eval is licensed under CC-BY-SA). Code unchanged (Std).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "156",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_stated_where",
+  "old": "paper",
+  "new": "release named by the paper (card-only corpus: the card stands for the paper)",
+  "basis": "Card-only corpus: there is no paper and the card stands in for it (rule R5). The field now reads as for the Hindawi Books Dataset (205). Code unchanged (Std).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "177",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "acc3.licence_stated_where",
+  "old": "paper",
+  "new": "release named by the paper (card-only corpus: the card stands for the paper)",
+  "basis": "Card-only corpus: there is no paper and the card stands in for it (rule R5). The field now reads as for the Hindawi Books Dataset (205). Code unchanged (Std).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "66",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "no, stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2 and Ruling 1: Classical content in the source list is evident Classical content. Table 1 of the paper lists ClassicalArabic_Poetry (42,650 samples) and Sahih_Al_Bukhari (2,000 samples) among the sources (reuse links E170 and E178). The sentence in the Limitations concerns dialects only, so 'no, stated' described one of the two other varieties.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "66",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "Limitations says the dataset lacks dialectal variations",
+  "new": "Classical Arabic in the source list: ClassicalArabic_Poetry (42,650 samples) and Sahih_Al_Bukhari (2,000 samples) in Table 1 of the paper. The Limitations say that the dataset lacks dialectal variations.",
+  "basis": "Codebook, var3.q2 and Ruling 1: Classical content in the source list is evident Classical content. Table 1 of the paper lists ClassicalArabic_Poetry (42,650 samples) and Sahih_Al_Bukhari (2,000 samples) among the sources (reuse links E170 and E178). The sentence in the Limitations concerns dialects only, so 'no, stated' described one of the two other varieties.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "66",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "not determined",
+  "basis": "Codebook, var3.q2 and Ruling 1: Classical content in the source list is evident Classical content. Table 1 of the paper lists ClassicalArabic_Poetry (42,650 samples) and Sahih_Al_Bukhari (2,000 samples) among the sources (reuse links E170 and E178). The sentence in the Limitations concerns dialects only, so 'no, stated' described one of the two other varieties.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "66",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "Whether the release marks the source dataset of each instruction was not established.",
+  "basis": "Codebook, var3.q2 and Ruling 1: Classical content in the source list is evident Classical content. Table 1 of the paper lists ClassicalArabic_Poetry (42,650 samples) and Sahih_Al_Bukhari (2,000 samples) among the sources (reuse links E170 and E178). The sentence in the Limitations concerns dialects only, so 'no, stated' described one of the two other varieties.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "67",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "67",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "",
+  "new": "Dialect observed in the sample: 6 dialect lines and 15 lines mixed with dialect among 144 lines (one block is a single Gulf forum thread). No statement by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "67",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "67",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "The Arabic file is plain text without variety labels.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "75",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "75",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "Sec. 4.1 lists poetry (APCD), Gigaword news, Hindawi novels and children's books, UN corpus and ChatGPT output; the variety of the poetry is not stated",
+  "new": "Classical Arabic observed in the sample: 5 poetry lines among 40 rows. Sec. 4.1 lists poetry (APCD) among the sources; the variety of the poetry is not stated by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "75",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "not determined",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "75",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "Whether the release marks the source of each line was not established.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "81",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "81",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "",
+  "new": "Dialect and Classical Arabic observed in the sample: 5 dialect texts (jokes) and 3 Classical texts (poetry) among 77 texts. No statement by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "81",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "81",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "The release labels functional text dimensions, not varieties.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "118",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "118",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "",
+  "new": "Classical Arabic observed in the sample: 2 hadith fragments among 60 rows. No statement by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "118",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "118",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "The Arabic part carries no variety labels.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "144",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "144",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "",
+  "new": "Dialect observed in the sample: 1 dialect row among 100 rows. No statement by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "144",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "144",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "The release carries subjectivity labels only.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "Checked (2026-11-22): the record is the arb_Arab section; sibling dialect subsets of the release are not varieties present in it. Card limitation note: the classifier sometimes confuses Standard Arabic and Arabic dialects (possible contamination). A first reading noted: Sibling Arabic dialect subsets in the same release, assigned by the same identifier: the card's table names ary_Arab (Moroccan Arabic) and arz_Arab (Egyptian Arabic) and the viewer also lists aeb_Arab, acm_Arab, apc_Arab, ars_Arab. The card's limitations say the classifier can mistake closely related languages, giving Standard Arabic and Arabic dialects as the example",
+  "new": "Classical Arabic observed in the sample: 2 Classical rows among 66 rows. Checked (2026-11-22): the record is the arb_Arab section; sibling dialect subsets of the release are not varieties present in it. Card limitation note: the classifier sometimes confuses Standard Arabic and Arabic dialects (possible contamination). A first reading noted: Sibling Arabic dialect subsets in the same release, assigned by the same identifier: the card's table names ary_Arab (Moroccan Arabic) and arz_Arab (Egyptian Arabic) and the viewer also lists aeb_Arab, acm_Arab, apc_Arab, ars_Arab. The card's limitations say the classifier can mistake closely related languages, giving Standard Arabic and Arabic dialects as the example",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "159",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "182",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "182",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "",
+  "new": "Dialect and Classical Arabic observed in the sample: 4 dialect rows and 1 Classical row among 90 rows. No statement by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "182",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "182",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "The Arabic part carries no variety labels.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "190",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2",
+  "old": "not stated",
+  "new": "yes, evident",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "190",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q2_varieties",
+  "old": "",
+  "new": "Dialect observed in the sample: 1 short answer in Egyptian Arabic among 18 Arabic rows. No statement by the authors.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "190",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3",
+  "old": "not applicable",
+  "new": "no",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "190",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "var3.q3_how",
+  "old": "",
+  "new": "The files are organised by country, not by variety.",
+  "basis": "Codebook, var3.q2: other varieties are 'evident' when they are observed in the data or in a source list of the data (Rulings 1 and 2). The recorded sample of this record contains rows classed as dialect or Classical Arabic, so the value is 'yes, evident', as for GeniL (206), which is coded on one sampled row. The value 'not stated' was coded before the sample was read.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "100",
+  "file": "data/access_sup.json",
+  "field": "licence set",
+  "old": "LIC_STD",
+  "new": "LIC_REPO",
+  "basis": "The paper (arXiv 2607.20510 v2; full text with Appendices A to D, read 2026-11-03 and re-read 2026-12-29) states no licence for the Telco-GAIA data; the only licence sentence concerns another resource. Footnote 1 of the paper names the release (Hugging Face kaust-generative-ai/telco-gaia), which carries the tag cc-by-nc-4.0. A standard licence found only at the release named by the paper is Std* (rule R5); the record carried Std (stated in the paper).",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "9",
+  "file": "provenance/reuse_edges.json",
+  "field": "E078.version_stated",
+  "old": true,
+  "new": false,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The text cites the corpus as 'the Arabic Gigaword corpus (Parker et al., 2011)'; the edition appears only in the reference entry.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "11",
+  "file": "provenance/reuse_edges.json",
+  "field": "E152.version_stated",
+  "old": true,
+  "new": false,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The version appears only in the title of the cited reference ('BRAD 1.0'); the body gives none.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "222",
+  "file": "provenance/reuse_edges.json",
+  "field": "E379.version_stated",
+  "old": true,
+  "new": false,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The version appears only in the title of the cited reference ('BRAD 1.0'); the body gives none.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "223",
+  "file": "provenance/reuse_edges.json",
+  "field": "E382.version_stated",
+  "old": true,
+  "new": false,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The paper names the balanced variant of HARD (94,052 reviews) and no version.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "12",
+  "file": "provenance/reuse_edges.json",
+  "field": "E206.version_stated",
+  "old": false,
+  "new": true,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The paper names the shared-task edition in its text (the dataset provided by SemEval-2020, Wang et al., 2020), as TAQEEM 2025 (E354) and SemEval-2016 Task 5 (E361) are named by their papers.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "170",
+  "file": "provenance/reuse_edges.json",
+  "field": "E313.version_stated",
+  "old": false,
+  "new": true,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The paper names the shared-task editions (QALB-2014 and QALB-2015), as TAQEEM 2025 (E354) and SemEval-2016 Task 5 (E361) are named by their papers.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "71",
+  "file": "provenance/reuse_edges.json",
+  "field": "E068.version_stated",
+  "old": false,
+  "new": true,
+  "basis": "One rule for all links (codebook, provenance links): a version counts when the citing paper itself, in its text, tables, footnotes, appendices or card, names a version number, an edition (including an edition year in the name by which the paper cites the resource), a dated or specifically attributed release, or a versioned address or revision; a number that appears only in the title of the cited reference does not count, and neither does a subset, split, or variant. The paper names the shared-task edition (FIGNEWS 2024), as TAQEEM 2025 (E354) and SemEval-2016 Task 5 (E361) are named by their papers.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "all",
+  "file": "provenance/reuse_edges.json",
+  "field": "version_label (the 23 links with a stated version)",
+  "old": null,
+  "new": "short label of the stated version (added field)",
+  "basis": "The printed table gives the version as a short label; the note of the reviewers stays in the field version.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "222",
+  "file": "provenance/reuse_edges.json",
+  "field": "E377.canonical",
+  "old": "MASC (224,514,954 Arabic tweets in MSA and DA; paper cites it as [37] 'Masc: Massive arabic speech corpus', which does not match a tweet corpus)",
+  "new": "MASC (Arabic tweet corpus named by ALHD)",
+  "basis": "The name of the resource carried a remark of the reviewers; the remark is kept in the field caveat.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "40",
+  "file": "provenance/reuse_edges.json",
+  "field": "E372.canonical",
+  "old": "A7'ta corpus (Madi and Al-Khalifa, 2019): 466 sentence pairs used as guide sentences that ChatGPT expanded",
+  "new": "A7'ta corpus (Madi and Al-Khalifa, 2019)",
+  "basis": "The name of the resource carried a remark of the reviewers; the remark is kept in the field caveat.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "101",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "name",
+  "old": "Arabic Stance & Claim Veriﬁcation Corpus",
+  "new": "Arabic Stance & Claim Verification Corpus",
+  "basis": "The name carried the single character U+FB01 (a typographic ligature copied from a PDF) in place of the letters f and i.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "101",
+  "file": "provenance/reuse_edges.json",
+  "field": "E096.dataset",
+  "old": "Arabic Stance & Claim Veriﬁcation Corpus",
+  "new": "Arabic Stance & Claim Verification Corpus",
+  "basis": "The name carried the single character U+FB01 (a typographic ligature copied from a PDF) in place of the letters f and i.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "ledger U055",
+  "file": "data/MSA_Survey_Workbook.xlsx",
+  "field": "sheet Datasets: paper title, Year, link, reference entry and key",
+  "old": "The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation; 2022; https://aclanthology.org/2022.tacl-1.30/; goyal-etal-2022-flores",
+  "new": "FLORES-200 (NLLB): Scaling neural machine translation to 200 languages; 2024; https://doi.org/10.1038/s41586-024-07335-x; nllb2024scaling",
+  "basis": "The row is the ledger record U055, FLORES-200 (NLLB), excluded at full text under EC4; it carried the cells of the FLORES-101 paper, which has its own row (ledger U055b, catalogue record 196). The screening outcome of the row is unchanged.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "74",
+  "file": "data/paper_venues.json",
+  "field": "venue label of the README",
+  "old": "",
+  "new": "ACL",
+  "basis": "The paper is formally published (Main *ACL conferences; reference entry: Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)) and its recorded link leads to the arXiv copy; the README printed arXiv as its venue.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "100",
+  "file": "data/paper_venues.json",
+  "field": "venue label of the README",
+  "old": "",
+  "new": "EMNLP Industry",
+  "basis": "The paper is formally published (Main *ACL conferences; reference entry: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track) and its recorded link leads to the arXiv copy; the README printed arXiv as its venue.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "153",
+  "file": "data/paper_venues.json",
+  "field": "venue label of the README",
+  "old": "",
+  "new": "Findings of EMNLP",
+  "basis": "The paper is formally published (Main *ACL conferences; reference entry: Findings of the Association for Computational Linguistics: EMNLP 2026) and its recorded link leads to the arXiv copy; the README printed arXiv as its venue.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "213",
+  "file": "data/paper_venues.json",
+  "field": "venue label of the README",
+  "old": "",
+  "new": "NeurIPS",
+  "basis": "The paper is formally published (ML/AI & IR conferences; reference entry: Advances in Neural Information Processing Systems (NeurIPS 2026)) and its recorded link leads to the arXiv copy; the README printed arXiv as its venue.",
+  "date": "2026-12-29"
+ },
+ {
+  "ref": "71",
+  "file": "provenance/reuse_edges.json",
+  "field": "E068.version",
+  "old": "not stated (Sec. 2: '15 batches, each containing 1000 posts'; Sec. 3.1: '12 batches, comprising 10, 800 posts from the Main sheet, and 1200 posts from the IAA sheet')",
+  "new": "2024 edition, named by the paper (the FigNews 2024 shared task); no version number (Sec. 2: '15 batches, each containing 1000 posts'; Sec. 3.1: '12 batches, comprising 10, 800 posts from the Main sheet, and 1200 posts from the IAA sheet')",
+  "basis": "W6 counts an edition named by its year in the name under which the paper cites the resource as a stated version (version_stated true, with version_label). The note field still said 'not stated'; it now says what the paper states, and keeps the earlier remark.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "170",
+  "file": "provenance/reuse_edges.json",
+  "field": "E313.version",
+  "old": "not stated",
+  "new": "2014 and 2015 editions, named by the paper (QALB-2014 and QALB-2015); no version number",
+  "basis": "W6 counts an edition named by its year in the name under which the paper cites the resource as a stated version (version_stated true, with version_label). The note field still said 'not stated'; it now says what the paper states, and keeps the earlier remark.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "170",
+  "file": "provenance/reuse_edges.json",
+  "field": "E313.where",
+  "old": "Sec. 3.2; Table 1; Table 9. No version in the paper. Observed in the release only: folder data/gec/QALB-0.9.1-Dec03-2021-SharedTasks (release 0.9.1, 3 Dec 2021). ; Sec. 3.2; Table 1; Table 9. No version in the paper. Same bundled QALB 0.9.1 folder at the release.",
+  "new": "Sec. 3.2; Table 1; Table 9. The paper names the editions (QALB-2014, QALB-2015) and no version number. Observed in the release only: folder data/gec/QALB-0.9.1-Dec03-2021-SharedTasks (release 0.9.1, 3 Dec 2021). ; Sec. 3.2; Table 1; Table 9. The paper names the editions (QALB-2014, QALB-2015) and no version number. Same bundled QALB 0.9.1 folder at the release.",
+  "basis": "W6 counts an edition named by its year in the name under which the paper cites the resource as a stated version (version_stated true, with version_label). The note field still said 'not stated'; it now says what the paper states, and keeps the earlier remark.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "117",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "name",
+  "old": "AraLexSubD Fin",
+  "new": "AraLexSubD",
+  "basis": "The paper and the Dataset Name cell of the extraction sheet name the dataset AraLexSubD (title: 'Arabic Lexical Substitution: AraLexSubD Dataset and AraLexSub Pipeline'). 'Fin' is the last code of the domain list of the record and had run into the name.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "117",
+  "file": "provenance/reuse_edges.json",
+  "field": "E190.dataset",
+  "old": "AraLexSubD Fin",
+  "new": "AraLexSubD",
+  "basis": "The paper and the Dataset Name cell of the extraction sheet name the dataset AraLexSubD (title: 'Arabic Lexical Substitution: AraLexSubD Dataset and AraLexSub Pipeline'). 'Fin' is the last code of the domain list of the record and had run into the name.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "117",
+  "file": "provenance/reuse_edges.json",
+  "field": "E191.dataset",
+  "old": "AraLexSubD Fin",
+  "new": "AraLexSubD",
+  "basis": "The paper and the Dataset Name cell of the extraction sheet name the dataset AraLexSubD (title: 'Arabic Lexical Substitution: AraLexSubD Dataset and AraLexSub Pipeline'). 'Fin' is the last code of the domain list of the record and had run into the name.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "3",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Dataset Name",
+  "old": "NeoAraBERT",
+  "new": "[2026-12-30] Muradif (extraction sheet: NeoAraBERT)",
+  "basis": "The dataset that the paper introduces is Muradif (the catalogue name of the record since the first coding); the cell held the name of the model that the paper presents.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "19",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Dataset Name",
+  "old": "ArBoNeClass / ArGTClass",
+  "new": "[2026-12-30] ArBNTopic (extraction sheet: ArBoNeClass / ArGTClass)",
+  "basis": "The dataset that the paper introduces is ArBNTopic (the catalogue name of the record since the first coding); the cell held the names of the two classifiers that the paper presents.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "66",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Dataset Name",
+  "old": "GemmAr",
+  "new": "[2026-12-30] InstAr-500k (extraction sheet: GemmAr)",
+  "basis": "The dataset that the paper introduces is InstAr-500k (the catalogue name of the record since the first coding); the cell held the name of the model family that the paper presents.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "112",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Dataset Name",
+  "old": "AREEj",
+  "new": "[2026-12-30] ArSRED (extraction sheet: AREEj)",
+  "basis": "The dataset that the paper introduces is ArSRED (the catalogue name of the record since the first coding); the cell held the name of the model that the paper presents.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "142",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Dataset Name",
+  "old": "Linguistic Generalizability of Test-Time Scaling",
+  "new": "[2026-12-30] MCLM (extraction sheet: Linguistic Generalizability of Test-Time Scaling)",
+  "basis": "The dataset that the paper introduces is MCLM (the catalogue name of the record since the first coding); the cell held the short title of the paper.",
+  "date": "2026-12-30"
+ },
+ {
+  "ref": "43",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "msa_evidence_third_party_copy",
+  "old": "no",
+  "new": "yes: HF arbml/SNAD (public copy; the paper names no location)",
+  "basis": "The sample of 2026-12-06 was read from HF arbml/SNAD, a public copy that is not the release of the authors (field msa_evidence.sample_file); the mark is brought in line with that field.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "119",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "msa_evidence_third_party_copy",
+  "old": "no",
+  "new": "yes: HF arbml/ArEntail (public copy; the address in the paper was unreachable)",
+  "basis": "The sample of 2026-12-06 was read from HF arbml/ArEntail, a public copy that is not the release of the authors (field msa_evidence.sample_file); the mark is brought in line with that field.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "71",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "msa_evidence_third_party_copy",
+  "old": "no",
+  "new": "yes: GitHub CAMeL-Lab/FIGNEWS-2024 (the shared-task release whose posts the record annotates; the project page holds no data files)",
+  "basis": "The sample was read from github CAMeL-Lab/FIGNEWS-2024, which is not the release of the authors of the record (field msa_evidence.sample_file); the mark is brought in line with that field.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "182",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "msa_evidence_third_party_copy",
+  "old": "no",
+  "new": "yes: HF allenai/c4 (public copy; the repository named by the paper holds no data files)",
+  "basis": "The sample was read from allenai/c4, which is not the release of the authors of the record (field msa_evidence.sample_file); the mark is brought in line with that field.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R016",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R054",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R061",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R069",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R143",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R167",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R175",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R202",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "X05",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "X06",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "N165",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R127",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text and in the released files; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R314",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "read at full text and in the released files; IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R008",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "dataset card read (the record has no paper); IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R062",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "data page read (the record has no paper); IC2 not met",
+  "basis": "Log of the re-screening of 2026-12-06 (source and place of the passage read).",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R176",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "full text read by H. Akhras (reported 2026-12-31); IC2 not met",
+  "basis": "Statement of H. Akhras, 2026-12-31.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R117",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "full text read by H. Akhras (reported 2026-12-31); IC2 not met",
+  "basis": "Statement of H. Akhras, 2026-12-31.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R080",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "full text read by H. Akhras (reported 2026-12-31); IC2 not met",
+  "basis": "Statement of H. Akhras, 2026-12-31.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R078",
+  "file": "logs/ledger_records.csv",
+  "field": "reading",
+  "old": "title and abstract re-read; decision confirmed",
+  "new": "full text read by H. Akhras (reported 2026-12-31); IC2 not met",
+  "basis": "Statement of H. Akhras, 2026-12-31.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "U055",
+  "file": "logs/ledger_records.csv",
+  "field": "evidence",
+  "old": "FLORES-200 itemised as its own record (arb_Arab labelled MSA)",
+  "new": "its MSA section (arb_Arab) is that of FLORES-101, which is included",
+  "basis": "The note described the listing before the exclusion under EC4 of 2026-12-14.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "R192",
+  "file": "logs/ledger_records.csv",
+  "field": "title",
+  "old": "Morphemes Without Borders: Evaluating Root to Pattern Morphology in Arabic Tokenizers and LLMs",
+  "new": "Morphemes Without Borders: Evaluating Root-Pattern Morphology in Arabic Tokenizers and LLMs",
+  "basis": "Title of the paper.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "Datasets C195",
+  "file": "data/MSA_Survey_Workbook.xlsx",
+  "field": "link",
+  "old": "a signed download address with an access token (expired)",
+  "new": "https://doi.org/10.1016/j.dib.2026.112844",
+  "basis": "Note A2-16: DOI of the same paper instead of a signed address.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "Models C6",
+  "file": "data/MSA_Survey_Workbook.xlsx",
+  "field": "link",
+  "old": "a signed download address with an access token (expired)",
+  "new": "https://doi.org/10.18653/v1/2025.acl-long.100",
+  "basis": "Note A2-16: DOI of the same paper instead of a signed address.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "63",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, Availability",
+  "old": "[2026-12-08] GitLab nlpresearcher/mawarith: code and the 500 test questions inside prediction files; raw train and test data intentionally not committed (README, checked 2026-12-07) (extraction sheet: arXiv/GitLab)",
+  "new": "[2026-12-08] GitLab nlpresearcher/mawarith: code and the 500 test questions inside prediction files; raw train and test data intentionally not committed (README, checked 2026-12-07)",
+  "basis": "The cell states the present value only; the earlier value is kept in this log.",
+  "date": "2026-12-31"
+ },
+ {
+  "ref": "34",
+  "file": "data/catalogue.json, data/MSA_Survey_Workbook.xlsx",
+  "field": "extraction sheet, License",
+  "old": "[2026-12-08] CC BY 4.0 (Mendeley release 10.17632/7jhycpbdpw.4, read 2026-12-07) (extraction sheet: CC License)",
+  "new": "[2026-12-08] CC BY 4.0 (Mendeley release 10.17632/7jhycpbdpw.4, read 2026-12-07)",
+  "basis": "The cell states the present value only; the earlier value is kept in this log.",
+  "date": "2026-12-31"
+ }
+]

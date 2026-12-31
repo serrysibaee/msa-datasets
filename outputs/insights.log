@@ -12,5 +12,5 @@ all_translated 31
 translated_by_evidence {'sample': 18, 'authors': 9, 'rule': 4}
 translated_by_period {'2020-2023': 7, '2024': 6, '2025': 13, '2026': 5}
 translated_q1 {'no': 22, 'yes': 9}
-translated_records_with_version_on_any_link 6
+translated_records_with_version_on_any_link 7
 evidence_by_role {'PT': {'sample': 12, 'authors': 4, 'rule': 3}, 'IT': {'sample': 3, 'authors': 7}, 'TS': {'authors': 34, 'rule': 33, 'sample': 25}, 'EB': {'authors': 31, 'rule': 30, 'sample': 43}}

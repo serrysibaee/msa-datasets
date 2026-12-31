@@ -30,16 +30,16 @@
    "share": 0.05747126436781609
   },
   "yes, evident": {
-   "count": 8,
-   "share": 0.04597701149425287
+   "count": 17,
+   "share": 0.09770114942528736
   },
   "no, stated": {
-   "count": 10,
-   "share": 0.05747126436781609
+   "count": 9,
+   "share": 0.05172413793103448
   },
   "not stated": {
-   "count": 146,
-   "share": 0.8390804597701149
+   "count": 138,
+   "share": 0.7931034482758621
   }
  },
  "q3": {
@@ -48,16 +48,16 @@
    "share": 0.011494252873563218
   },
   "no": {
-   "count": 13,
-   "share": 0.07471264367816093
+   "count": 20,
+   "share": 0.11494252873563218
   },
   "not determined": {
-   "count": 4,
-   "share": 0.022988505747126436
+   "count": 6,
+   "share": 0.034482758620689655
   },
   "not applicable": {
-   "count": 155,
-   "share": 0.8908045977011494
+   "count": 146,
+   "share": 0.8390804597701149
   }
  },
  "names_msa": {
@@ -201,16 +201,16 @@
     "share": 0.011494252873563218
    },
    "no": {
-    "count": 13,
-    "share": 0.07471264367816093
+    "count": 20,
+    "share": 0.11494252873563218
    },
    "not determined": {
-    "count": 4,
-    "share": 0.022988505747126436
+    "count": 6,
+    "share": 0.034482758620689655
    },
    "not applicable": {
-    "count": 155,
-    "share": 0.8908045977011494
+    "count": 146,
+    "share": 0.8390804597701149
    }
   },
   "q3_yes": {
@@ -221,18 +221,18 @@
    "ci95_high": 0.04093459251830017
   },
   "other_varieties_present": {
-   "count": 18,
+   "count": 27,
    "n": 174,
-   "share": 0.10344827586206896,
-   "ci95_low": 0.06644267117224241,
-   "ci95_high": 0.15758528656546178
+   "share": 0.15517241379310345,
+   "ci95_low": 0.10888846203868338,
+   "ci95_high": 0.21635324034192896
   },
   "q3_yes_among_other_varieties_present": {
    "count": 2,
-   "n": 18,
-   "share": 0.1111111111111111,
-   "ci95_low": 0.03101952264561239,
-   "ci95_high": 0.32799765130178804
+   "n": 27,
+   "share": 0.07407407407407407,
+   "ci95_low": 0.020554654060988622,
+   "ci95_high": 0.23369592683023144
   }
  },
  "q2_by_q3": {
@@ -244,28 +244,28 @@
   },
   "yes, evident": {
    "yes": 0,
-   "no": 7,
-   "not determined": 1,
+   "no": 14,
+   "not determined": 3,
    "not applicable": 0
   },
   "no, stated": {
    "yes": 0,
    "no": 0,
    "not determined": 0,
-   "not applicable": 10
+   "not applicable": 9
   },
   "not stated": {
    "yes": 0,
    "no": 0,
    "not determined": 1,
-   "not applicable": 145
+   "not applicable": 137
   }
  },
  "q1_by_q2": {
   "yes": {
    "yes, stated": 3,
-   "yes, evident": 0,
-   "no, stated": 8,
+   "yes, evident": 1,
+   "no, stated": 7,
    "not stated": 44
   },
   "partly": {
@@ -276,17 +276,17 @@
   },
   "no": {
    "yes, stated": 2,
-   "yes, evident": 8,
+   "yes, evident": 16,
    "no, stated": 2,
-   "not stated": 101
+   "not stated": 93
   }
  },
  "q1_by_q3": {
   "yes": {
    "yes": 0,
    "no": 3,
-   "not determined": 0,
-   "not applicable": 52
+   "not determined": 1,
+   "not applicable": 51
   },
   "partly": {
    "yes": 2,
@@ -296,61 +296,61 @@
   },
   "no": {
    "yes": 0,
-   "no": 9,
-   "not determined": 2,
-   "not applicable": 102
+   "no": 16,
+   "not determined": 3,
+   "not applicable": 94
   }
  },
  "q3_by_role": {
   "PT": {
    "yes": 0,
-   "no": 2,
+   "no": 6,
    "not determined": 0,
-   "not applicable": 17
+   "not applicable": 13
   },
   "IT": {
    "yes": 1,
    "no": 0,
-   "not determined": 0,
-   "not applicable": 9
+   "not determined": 1,
+   "not applicable": 8
   },
   "TS": {
    "yes": 0,
-   "no": 9,
+   "no": 11,
    "not determined": 4,
-   "not applicable": 79
+   "not applicable": 77
   },
   "EB": {
    "yes": 2,
-   "no": 9,
-   "not determined": 2,
-   "not applicable": 91
+   "no": 12,
+   "not determined": 3,
+   "not applicable": 87
   }
  },
  "q2_by_role": {
   "PT": {
    "yes, stated": 2,
-   "yes, evident": 0,
+   "yes, evident": 4,
    "no, stated": 0,
-   "not stated": 17
+   "not stated": 13
   },
   "IT": {
    "yes, stated": 1,
-   "yes, evident": 0,
-   "no, stated": 2,
+   "yes, evident": 1,
+   "no, stated": 1,
    "not stated": 7
   },
   "TS": {
    "yes, stated": 7,
-   "yes, evident": 5,
+   "yes, evident": 7,
    "no, stated": 4,
-   "not stated": 76
+   "not stated": 74
   },
   "EB": {
    "yes, stated": 5,
-   "yes, evident": 7,
+   "yes, evident": 11,
    "no, stated": 7,
-   "not stated": 85
+   "not stated": 81
   }
  },
  "evidence_codes": {
@@ -466,11 +466,11 @@
   }
  },
  "evidence_third_party_copy": {
-  "count": 10,
+  "count": 14,
   "n": 174,
-  "share": 0.05747126436781609,
-  "ci95_low": 0.031513445001219616,
-  "ci95_high": 0.10254673972056624
+  "share": 0.08045977011494253,
+  "ci95_low": 0.0485310998138549,
+  "ci95_high": 0.13051297141589013
  },
  "evidence_group_by_variety": {
   "authors": {
@@ -563,25 +563,25 @@
   },
   "other_varieties_present_share": {
    "2020-2023": {
-    "count": 4,
+    "count": 6,
     "n": 47,
-    "share": 0.0851063829787234,
-    "ci95_low": 0.03359412345792552,
-    "ci95_high": 0.19931537786964587
+    "share": 0.1276595744680851,
+    "ci95_low": 0.05984604198143388,
+    "ci95_high": 0.25173940792792504
    },
    "2024": {
-    "count": 5,
+    "count": 10,
     "n": 40,
-    "share": 0.125,
-    "ci95_low": 0.05459500250945401,
-    "ci95_high": 0.261121198388511
+    "share": 0.25,
+    "ci95_low": 0.14187118639096302,
+    "ci95_high": 0.40193961420768026
    },
    "2025": {
-    "count": 8,
+    "count": 10,
     "n": 62,
-    "share": 0.12903225806451613,
-    "ci95_low": 0.06685878059283037,
-    "ci95_high": 0.2344932729017363
+    "share": 0.16129032258064516,
+    "ci95_low": 0.09004068870309086,
+    "ci95_high": 0.2720633601397744
    },
    "2026": {
     "count": 1,

@@ -57,18 +57,18 @@
    "share_of_all_records": 86.8
   },
   "Data location given": {
-   "met": 156,
+   "met": 155,
    "eligible": 174,
    "not_applicable": 0,
-   "share": 89.7,
-   "share_of_all_records": 89.7
+   "share": 89.1,
+   "share_of_all_records": 89.1
   },
   "Standard licence": {
-   "met": 95,
+   "met": 94,
    "eligible": 174,
    "not_applicable": 0,
-   "share": 54.6,
-   "share_of_all_records": 54.6
+   "share": 54.0,
+   "share_of_all_records": 54.0
   },
   "Split information given": {
    "met": 97,
@@ -85,13 +85,13 @@
   "QC practice named": 92.0,
   "Source identifies MSA (Q1)": 35.1,
   "Source named": 86.8,
-  "Data location given": 89.7,
-  "Standard licence": 54.6,
+  "Data location given": 89.1,
+  "Standard licence": 54.0,
   "Split information given": 55.7
  },
  "size_indicator": {
   "used: reported and Arabic figure stated where needed": 171,
-  "alternative: reported only": 173,
+  "alternative: reported only": 174,
   "alternative: printed total": 148,
   "n": 174,
   "not met under the rule used": [
@@ -161,27 +161,27 @@
    205
   ]
  },
- "mean": 7.03,
+ "mean": 7.02,
  "median": 7.0,
  "dist": {
-  "4": 8,
+  "4": 9,
   "5": 11,
-  "6": 36,
+  "6": 35,
   "7": 49,
   "8": 53,
   "9": 17
  },
  "mean_applicable": 8.91,
- "mean_pct": 78.8,
+ "mean_pct": 78.7,
  "median_pct": 77.8,
  "dist_met_of_applicable": {
   "4/8": 2,
   "5/8": 3,
   "6/8": 6,
   "7/8": 4,
-  "4/9": 6,
+  "4/9": 7,
   "5/9": 8,
-  "6/9": 30,
+  "6/9": 29,
   "7/9": 45,
   "8/9": 53,
   "9/9": 17
@@ -190,9 +190,9 @@
   "0": 17,
   "1": 57,
   "2": 51,
-  "3": 33,
+  "3": 32,
   "4": 10,
-  "5": 6
+  "5": 7
  },
  "all9": 17,
  "all_applicable": 17,
@@ -212,7 +212,7 @@
   },
   {
    "ref": 101,
-   "name": "Arabic Stance & Claim Veri\ufb01cation Corpus",
+   "name": "Arabic Stance & Claim Verification Corpus",
    "met": 9,
    "applicable": 9
   },
@@ -302,14 +302,14 @@
   }
  ],
  "ge7": 119,
- "le4": 8,
+ "le4": 9,
  "max": 9,
  "at_max": [
   "ArabicaQA",
   "AraFinNews",
   "Jordanian Laws QA",
   "PARSEME-AR",
-  "Arabic Stance & Claim Veri\ufb01cation Corpus",
+  "Arabic Stance & Claim Verification Corpus",
   "Nahw",
   "Fleurs-SLU",
   "Aya Dataset",
@@ -327,13 +327,13 @@
   "PT": 6.21,
   "IT": 7.3,
   "TS": 7.21,
-  "EB": 7.24
+  "EB": 7.22
  },
  "mean_pct_by_role": {
   "PT": 73.2,
   "IT": 82.1,
   "TS": 80.2,
-  "EB": 80.7
+  "EB": 80.4
  },
  "median_pct_by_role": {
   "PT": 75.0,
@@ -382,8 +382,8 @@
    "QC practice named": 96.2,
    "Source identifies MSA (Q1)": 29.8,
    "Source named": 83.7,
-   "Data location given": 91.3,
-   "Standard licence": 62.5,
+   "Data location given": 90.4,
+   "Standard licence": 61.5,
    "Split information given": 66.3
   }
  },
@@ -627,18 +627,18 @@
     "share_of_all_records": 83.7
    },
    "Data location given": {
-    "met": 95,
+    "met": 94,
     "eligible": 104,
     "not_applicable": 0,
-    "share": 91.3,
-    "share_of_all_records": 91.3
+    "share": 90.4,
+    "share_of_all_records": 90.4
    },
    "Standard licence": {
-    "met": 65,
+    "met": 64,
     "eligible": 104,
     "not_applicable": 0,
-    "share": 62.5,
-    "share_of_all_records": 62.5
+    "share": 61.5,
+    "share_of_all_records": 61.5
    },
    "Split information given": {
     "met": 69,
@@ -658,13 +658,13 @@
  "mean_by_period": {
   "2020-23": 6.66,
   "2024": 6.92,
-  "2025": 7.32,
+  "2025": 7.29,
   "2026": 7.16
  },
  "mean_pct_by_period": {
   "2020-2023": 74.7,
   "2024": 78.2,
-  "2025": 81.8,
+  "2025": 81.5,
   "2026": 79.9
  },
  "median_pct_by_period": {
@@ -1057,11 +1057,11 @@
   "EB": {
    "n": 104,
    "annotation_not_applicable": 3,
-   "new_definitions_none_gets_point_mean_pct": 80.8,
-   "new_definitions_none_gets_no_point_mean_pct": 80.4,
-   "new_rule_mean_met": 7.24,
+   "new_definitions_none_gets_point_mean_pct": 80.6,
+   "new_definitions_none_gets_no_point_mean_pct": 80.2,
+   "new_rule_mean_met": 7.22,
    "new_rule_mean_applicable": 8.97,
-   "new_rule_mean_pct": 80.7,
+   "new_rule_mean_pct": 80.4,
    "effect_of_not_applicable_rule_pct_points": -0.1
   }
  },

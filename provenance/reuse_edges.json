@@ -26,7 +26,7 @@
   "where": "Sec. 5.1 Data Selection; bibliography (Parker et al., 2011, 'Arabic gigaword fifth edition ldc2011t11')",
   "status": "confirmed by two checks",
   "canonical": "Arabic Gigaword Fifth Edition (LDC2011T11)",
-  "version_stated": true,
+  "version_stated": false,
   "verification": "verified",
   "resource_key": "arabicgigawordfiftheditionldc2011t11",
   "pending": false
@@ -42,7 +42,7 @@
   "where": "Sec. 3.2 Social Media Reviews Dataset; ref [34]",
   "status": "confirmed by two checks",
   "canonical": "BRAD 1.0: Books Reviews in Arabic Dataset",
-  "version_stated": true,
+  "version_stated": false,
   "verification": "verified",
   "resource_key": "brad10booksreviewsinarabicdataset",
   "pending": false
@@ -74,13 +74,14 @@
   "where": "Section 2 Dataset Collection and Translation",
   "status": "confirmed by two checks",
   "canonical": "SemEval-2020 Task 4: Commonsense Validation and Explanation (ComVE)",
-  "version_stated": false,
+  "version_stated": true,
   "verification": "verified",
   "resource_key": "semeval2020task4commonsensevalidationandexplanationcomve",
   "source_language": "English",
   "source_language_evidence_type": "stored quote",
   "source_language_evidence": "Stored quote: 'The original dataset for English language provides by SemEval-2020'.",
-  "pending": false
+  "pending": false,
+  "version_label": "2020 edition"
  },
  {
   "edge_id": "E001",
@@ -217,7 +218,8 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "arabicparallelgendercorpusv10",
-  "pending": false
+  "pending": false,
+  "version_label": "v1.0"
  },
  {
   "edge_id": "E114",
@@ -233,7 +235,8 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "opensubtitles2018opusenglisharabic",
-  "pending": false
+  "pending": false,
+  "version_label": "2018 edition"
  },
  {
   "edge_id": "E154",
@@ -628,7 +631,9 @@
   "version_stated": false,
   "verification": "verified",
   "resource_key": "aqad17000arabicquestionsformachinecomprehensionoftext",
-  "pending": false
+  "pending": false,
+  "in_catalogue_upstream_ref": 202,
+  "mapping_decision": "2026-12-29: mapped to AQAD (ref 202): the paper names AQAD and cites Atef et al. (2020), the paper of that record."
  },
  {
   "edge_id": "E164",
@@ -960,17 +965,18 @@
   "ref": 71,
   "dataset": "FigNews 2024 (Sina)",
   "upstream": "FigNews 2024 shared-task data (15k Facebook posts provided by organisers)",
-  "version": "not stated (Sec. 2: '15 batches, each containing 1000 posts'; Sec. 3.1: '12 batches, comprising 10, 800 posts from the Main sheet, and 1200 posts from the IAA sheet')",
+  "version": "2024 edition, named by the paper (the FigNews 2024 shared task); no version number (Sec. 2: '15 batches, each containing 1000 posts'; Sec. 3.1: '12 batches, comprising 10, 800 posts from the Main sheet, and 1200 posts from the IAA sheet')",
   "mode": "A",
   "quote": "The task organizers provided participants with 15k posts from verified Facebook accounts,",
   "where": "Sec. 2 Annotation Methodology; overview cited in Sec. 1 as Zaghouani et al., 2024",
   "status": "confirmed by two checks",
   "canonical": "FIGNEWS 2024 Shared Task corpus (News Media Narratives / Israel War on Gaza)",
-  "version_stated": false,
+  "version_stated": true,
   "in_catalogue_upstream_ref": 193,
   "verification": "verified",
   "resource_key": "fignews2024sharedtaskcorpusnewsmedianarrativesisraelwarongaza",
-  "pending": false
+  "pending": false,
+  "version_label": "2024 edition"
  },
  {
   "edge_id": "E210",
@@ -1186,7 +1192,8 @@
   "source_language": "English",
   "source_language_evidence_type": "downstream paper, read 2026-11-23",
   "source_language_evidence": "MultiMUC Sec. 1: 'MUC-4 is English-only'; Sec. 3.2: 'Given the preprocessed English text, we obtain automatic translations'.",
-  "pending": false
+  "pending": false,
+  "version_label": "preprocessed release of Du et al. (2021)"
  },
  {
   "edge_id": "E216",
@@ -1534,7 +1541,8 @@
   "source_language": "English",
   "source_language_evidence_type": "stored quote",
   "source_language_evidence": "As E032 (stored quote of E034: 'four well-established English resources').",
-  "pending": false
+  "pending": false,
+  "version_label": "2021 release"
  },
  {
   "edge_id": "E069",
@@ -1569,7 +1577,9 @@
   "resource_key": "austrauthoritystancetowardsrumorsarabictweets",
   "cited_release": "AuSTR, cited as Haouari and Elsayed (2024), the journal extension in Social Network Analysis and Mining (811 pairs, 292 rumours per the catalogue record)",
   "release_match": "later, extended release cited",
-  "pending": false
+  "pending": false,
+  "related_catalogue_record": 172,
+  "related_note": "[2026-12-29] AuRED cites the 2024 journal extension of AuSTR (811 pairs over 292 rumours); record 172 is the ECIR 2023 release (409 pairs over 171 rumours); link external, record 172 related."
  },
  {
   "edge_id": "E123",
@@ -1643,7 +1653,8 @@
   "source_language": "English",
   "source_language_evidence_type": "stored quote",
   "source_language_evidence": "Stored quote: 'as the original English dataset'.",
-  "pending": false
+  "pending": false,
+  "version_label": "v4"
  },
  {
   "edge_id": "E128",
@@ -1770,7 +1781,9 @@
   "resource_key": "flores200nllb",
   "cited_release": "Flores-200, cited as Costa-jussa et al. (2022)",
   "release_match": "different release",
-  "pending": false
+  "pending": false,
+  "related_catalogue_record": 196,
+  "related_note": "[2026-12-29] BenchMAX names FLORES-200; record 196 is FLORES-101, an earlier release of the same line; link external, record 196 related."
  },
  {
   "edge_id": "E135",
@@ -1840,7 +1853,7 @@
  {
   "edge_id": "E096",
   "ref": 101,
-  "dataset": "Arabic Stance & Claim Veriﬁcation Corpus",
+  "dataset": "Arabic Stance & Claim Verification Corpus",
   "upstream": "ANT corpus (Chouigui et al., 2017)",
   "version": "v2.1 (Appendix A.3); Sec. 3.1 says 'the most recent version'",
   "mode": "A",
@@ -1854,7 +1867,8 @@
   "resource_key": "antcorpusanarabicnewstextcollectionfortextualclassification",
   "cited_release": "ANT corpus, cited as Chouigui et al. (2017), the AICCSA 2017 paper; release named in the appendix: v2.1",
   "release_match": "same release, earlier paper cited",
-  "pending": false
+  "pending": false,
+  "version_label": "v2.1"
  },
  {
   "edge_id": "E137",
@@ -1870,7 +1884,8 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "tinyqabenchmarkoriginal52itemenglishcore",
-  "pending": false
+  "pending": false,
+  "version_label": "revision ff9143f"
  },
  {
   "edge_id": "E189",
@@ -1937,9 +1952,9 @@
   "resource_key": "parsemecorpusararabicverbalmultiwordexpressions",
   "cited_release": "PARSEME dataset, cited as (Hadj) Mohamed et al. (2022), LREC 2022: 1,062 PADT sentences, over 1,250 VMWEs (abstract of that paper)",
   "release_match": "earlier release of the same resource line cited",
-  "flag": "[2026-11-24, D26 item 7] containment of the cited earlier release not established; therefore external (O06) | Before: containment of the cited earlier release not established",
+  "flag": "[2026-11-24] containment of the cited earlier release not established; therefore external | Before: containment of the cited earlier release not established",
   "related_catalogue_record": 89,
-  "related_note": "[2026-11-24, D26 item 7] Gazelle cites the LREC 2022 PARSEME release (Mohamed et al., 2022); record 89 is PARSEME 1.3, whose Arabic corpus is described as new; link external, record 89 related (O06).",
+  "related_note": "[2026-11-24] Gazelle cites the LREC 2022 PARSEME release (Mohamed et al., 2022); record 89 is PARSEME 1.3, whose Arabic corpus is described as new; link external, record 89 related.",
   "pending": false
  },
  {
@@ -1998,7 +2013,7 @@
  {
   "edge_id": "E190",
   "ref": 117,
-  "dataset": "AraLexSubD Fin",
+  "dataset": "AraLexSubD",
   "upstream": "Arabic Ontology (Birzeit)",
   "version": "not stated",
   "mode": "F",
@@ -2014,7 +2029,7 @@
  {
   "edge_id": "E191",
   "ref": 117,
-  "dataset": "AraLexSubD Fin",
+  "dataset": "AraLexSubD",
   "upstream": "Qabas (Arabic lexicographic database)",
   "version": "not stated",
   "mode": "F",
@@ -2042,7 +2057,8 @@
   "in_catalogue_upstream_ref": 182,
   "verification": "verified",
   "resource_key": "mc4multilingualc4",
-  "pending": false
+  "pending": false,
+  "version_label": "3.1.0"
  },
  {
   "edge_id": "E236",
@@ -2061,7 +2077,8 @@
   "in_catalogue_upstream_ref": 191,
   "cited_release": "OSCAR, four distributions named: 20.19, 21.09, 22.01, 23.01",
   "release_match": "record's release named among others",
-  "pending": false
+  "pending": false,
+  "version_label": "20.19, 21.09, 22.01, 23.01"
  },
  {
   "edge_id": "E098",
@@ -2078,7 +2095,8 @@
   "in_catalogue_upstream_ref": 192,
   "verification": "verified",
   "resource_key": "hpltv2anexpandedmassivemultilingualdatasetforhighperformancelanguagetechnologies",
-  "pending": false
+  "pending": false,
+  "version_label": "version 2"
  },
  {
   "edge_id": "E192",
@@ -2335,7 +2353,9 @@
   "resource_key": "flores200nllb",
   "cited_release": "'Flores', cited as NLLB Team et al. (2022), i.e. the FLORES-200 paper",
   "release_match": "different release",
-  "pending": false
+  "pending": false,
+  "related_catalogue_record": 196,
+  "related_note": "[2026-12-29] Fleurs-SLU cites the FLORES-200 paper; record 196 is FLORES-101, an earlier release of the same line; link external, record 196 related."
  },
  {
   "edge_id": "E195",
@@ -2832,7 +2852,8 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "wmtnewsopusparallelcorpusofwmtnewstestsets",
-  "pending": false
+  "pending": false,
+  "version_label": "v2019"
  },
  {
   "edge_id": "E205",
@@ -2848,7 +2869,8 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "globalvoicesparallelcorpusopuscollection",
-  "pending": false
+  "pending": false,
+  "version_label": "v2018q4"
  },
  {
   "edge_id": "E055",
@@ -2916,7 +2938,8 @@
   "in_catalogue_upstream_ref": 192,
   "verification": "verified",
   "resource_key": "hpltv2anexpandedmassivemultilingualdatasetforhighperformancelanguagetechnologies",
-  "pending": false
+  "pending": false,
+  "version_label": "2.0"
  },
  {
   "edge_id": "E059",
@@ -2945,14 +2968,14 @@
   "quote": "Five major multilingual efforts, C4 (Raffel et al., 2020), CulturaX (Nguyen et al., 2024),",
   "where": "Sec. 1; Table 8 (C4 27,628,339,664 matched tokens)",
   "status": "confirmed by two checks",
-  "canonical": "mC4 (the multilingual C4)",
+  "canonical": "mC4 (multilingual C4)",
   "version_stated": false,
   "verification": "verified",
-  "resource_key": "mc4",
+  "resource_key": "mc4multilingualc4",
   "cited_release": "'C4', cited as Raffel et al. (2020); no variant, language configuration or repository named",
   "release_match": "resource identity not stated",
   "pending": false,
-  "mapping_decision": "2026-12-08: kept external (review v3 note 11 considered): the paper names C4 and cites Raffel et al. (2020); no multilingual variant or Arabic configuration is named, so it is not mapped to mC4 (182).",
+  "mapping_decision": "2026-12-14: mapped to mC4 (ref 182). The paper names C4 and matches 27.6 billion Arabic tokens to it (Table 8); the English C4 holds no Arabic, so the Arabic part can only come from the multilingual mC4.",
   "in_catalogue_upstream_ref": 182
  },
  {
@@ -3159,16 +3182,17 @@
   "ref": 170,
   "dataset": "Arabic GED labels and GEC outputs (Alhafni et al., 2023)",
   "upstream": "QALB-2014 and QALB-2015 shared task data (Mohit et al., 2014; Rozovskaya et al., 2015)",
-  "version": "not stated",
+  "version": "2014 and 2015 editions, named by the paper (QALB-2014 and QALB-2015); no version number",
   "mode": "A",
   "quote": "",
-  "where": "Sec. 3.2; Table 1; Table 9. No version in the paper. Observed in the release only: folder data/gec/QALB-0.9.1-Dec03-2021-SharedTasks (release 0.9.1, 3 Dec 2021). ; Sec. 3.2; Table 1; Table 9. No version in the paper. Same bundled QALB 0.9.1 folder at the release.",
+  "where": "Sec. 3.2; Table 1; Table 9. The paper names the editions (QALB-2014, QALB-2015) and no version number. Observed in the release only: folder data/gec/QALB-0.9.1-Dec03-2021-SharedTasks (release 0.9.1, 3 Dec 2021). ; Sec. 3.2; Table 1; Table 9. The paper names the editions (QALB-2014, QALB-2015) and no version number. Same bundled QALB 0.9.1 folder at the release.",
   "status": "from the re-checked extraction of 2026-11-22",
   "canonical": "QALB: Qatar Arabic Language Bank (error-correction corpus and shared tasks)",
-  "version_stated": false,
+  "version_stated": true,
   "verification": "verified",
   "resource_key": "qalbqatararabiclanguagebankerrorcorrectioncorpusandsharedtasks",
-  "pending": false
+  "pending": false,
+  "version_label": "2014 and 2015 editions"
  },
  {
   "edge_id": "E314",
@@ -3221,7 +3245,9 @@
   "resource_key": "flores200nllb",
   "cited_release": "FLORES-200",
   "release_match": "different release",
-  "pending": false
+  "pending": false,
+  "related_catalogue_record": 196,
+  "related_note": "[2026-12-29] Belebele takes its passages from FLORES-200; record 196 is FLORES-101, an earlier release of the same line; link external, record 196 related."
  },
  {
   "edge_id": "E326",
@@ -3239,7 +3265,9 @@
   "resource_key": "flores200nllb",
   "cited_release": "Flores-200",
   "release_match": "different release",
-  "pending": false
+  "pending": false,
+  "related_catalogue_record": 196,
+  "related_note": "[2026-12-29] SIB-200 annotates FLORES-200 sentences; record 196 is FLORES-101, an earlier release of the same line; link external, record 196 related."
  },
  {
   "edge_id": "E327",
@@ -3258,7 +3286,8 @@
   "source_language": "English",
   "source_language_evidence_type": "upstream resource's own description (not stated in the downstream passage)",
   "source_language_evidence": "XQuAD Sec. 4: paragraphs and questions 'from the development set of SQuAD v1.1' translated into ten languages; SQuAD is an English dataset by its own description. The word English is not in the passage read.",
-  "pending": false
+  "pending": false,
+  "version_label": "v1.1"
  },
  {
   "edge_id": "E328",
@@ -3421,7 +3450,8 @@
   "verification": "verified",
   "resource_key": "opensubtitles2016opus",
   "caveat": "Attribution to Arabic is an inference, not a statement of the paper: Appendix A.1 names no language; it rests on Table 16 and on the 27 Movie Subtitles sentences of the Arabic release. version_stated true rests on the edition name OpenSubtitles2016 printed in Table 16 (precedent E114).",
-  "pending": false
+  "pending": false,
+  "version_label": "2016 edition"
  },
  {
   "edge_id": "E338",
@@ -3539,7 +3569,8 @@
   "resource_key": "squad20rajpurkaretal2018",
   "pending": false,
   "source_language": "English",
-  "source_language_evidence": "Algorithm PDF 'Proposed Algorithm for AAQAD Automatic Generator' (for each article in SQuAD 2.0 ... translate each question with its answers using Google Translate); README abstract (articles match those of SQuAD)"
+  "source_language_evidence": "Algorithm PDF 'Proposed Algorithm for AAQAD Automatic Generator' (for each article in SQuAD 2.0 ... translate each question with its answers using Google Translate); README abstract (articles match those of SQuAD)",
+  "version_label": "2.0"
  },
  {
   "edge_id": "E346",
@@ -3670,7 +3701,8 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "taqeem2025bashendyetal2025",
-  "pending": false
+  "pending": false,
+  "version_label": "2025 edition"
  },
  {
   "edge_id": "E355",
@@ -3703,7 +3735,8 @@
   "verification": "verified",
   "resource_key": "fineweb2onepipelinetoscalethemallmultilingualpretrainingdataset",
   "pending": false,
-  "in_catalogue_upstream_ref": 159
+  "in_catalogue_upstream_ref": 159,
+  "version_label": "2.0.1"
  },
  {
   "edge_id": "E358",
@@ -3775,7 +3808,8 @@
   "resource_key": "semeval2016task5restaurantpontikietal2016",
   "pending": false,
   "source_language": "English",
-  "source_language_evidence": "Sec. 4.1"
+  "source_language_evidence": "Sec. 4.1",
+  "version_label": "2016 edition"
  },
  {
   "edge_id": "E362",
@@ -3927,11 +3961,12 @@
   "quote": "",
   "where": "PeerJ PDF, Methodology, data sources",
   "status": "extraction and audit 2026-12-08",
-  "canonical": "A7'ta corpus (Madi and Al-Khalifa, 2019): 466 sentence pairs used as guide sentences that ChatGPT expanded",
+  "canonical": "A7'ta corpus (Madi and Al-Khalifa, 2019)",
   "version_stated": false,
   "verification": "verified",
   "resource_key": "a7tacorpusmadiandalkhalifa2019466sentencepairsusedasguidesentencesthatchatgptexpanded",
-  "pending": false
+  "pending": false,
+  "caveat": "466 sentence pairs of the corpus were used as guide sentences that ChatGPT expanded."
  },
  {
   "edge_id": "E373",
@@ -4010,11 +4045,12 @@
   "quote": "",
   "where": "Sec. 4.1, Table 2, ref [37]; citation mismatch flagged",
   "status": "extraction and audit 2026-12-08",
-  "canonical": "MASC (224,514,954 Arabic tweets in MSA and DA; paper cites it as [37] 'Masc: Massive arabic speech corpus', which does not match a tweet corpus)",
+  "canonical": "MASC (Arabic tweet corpus named by ALHD)",
   "version_stated": false,
   "verification": "verified",
   "resource_key": "masc224514954arabictweetsinmsaanddapapercitesitas37mascmassivearabicspeechcorpuswhichdoesnotmatchatweetcorpus",
-  "pending": false
+  "pending": false,
+  "caveat": "ALHD describes MASC as 224,514,954 Arabic tweets in MSA and dialectal Arabic and cites it with the reference 'MASC: Massive Arabic Speech Corpus', which does not match a tweet corpus."
  },
  {
   "edge_id": "E378",
@@ -4043,7 +4079,7 @@
   "where": "Sec. 4.1, Table 2, ref [35]",
   "status": "extraction and audit 2026-12-08",
   "canonical": "BRAD 1.0: Book Reviews in Arabic Dataset (Elnagar and Einea, 2016)",
-  "version_stated": true,
+  "version_stated": false,
   "verification": "verified",
   "resource_key": "brad10booksreviewsinarabicdataset",
   "pending": false
@@ -4091,7 +4127,7 @@
   "where": "Sec. 4.1.1, footnote 3 (github.com/elnagara/HARD-Arabic-Dataset)",
   "status": "extraction and audit 2026-12-08",
   "canonical": "HARD: Hotel Arabic-Reviews Dataset, balanced version (Elnagar et al., 2018)",
-  "version_stated": true,
+  "version_stated": false,
   "verification": "verified",
   "resource_key": "hardhotelarabicreviewsdataset",
   "pending": false
@@ -4110,6 +4146,7 @@
   "version_stated": true,
   "verification": "verified",
   "resource_key": "sanadsinglelabelarabicnewsarticlesdataset",
-  "pending": false
+  "pending": false,
+  "version_label": "version 2 (versioned address)"
  }
 ]

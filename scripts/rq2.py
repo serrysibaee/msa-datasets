@@ -4,9 +4,9 @@ The counting unit is the RECORD. Nothing is tied to a record count.
 DEFINITIONS
 Inter-annotator agreement
     IAA = records in the IAA list of qc_sup.json that report agreement BETWEEN annotators.
-    Records in msa_common.IAA_NOT_BETWEEN_ANNOTATORS (ref 52, CASAD: Cronbach's alpha 0.804
-    is an internal-consistency statistic) are removed in the script logic and reported
-    under 'other_reliability_statistic'. qc_sup.json is not edited.
+    Records in msa_common.IAA_NOT_BETWEEN_ANNOTATORS (a statistic that is not agreement between
+    annotators, e.g. Cronbach's alpha) are removed in the script logic and reported under
+    'other_reliability_statistic'; no record of the present catalogue is on that list. qc_sup.json is not edited.
     Main figure: IAA share over records with manual or semi-automatic annotation
     (annot in 'Man', 'Semi'): numerator = IAA records with such annotation, denominator =
     all records with such annotation. The share over all records is kept for comparison.
@@ -184,7 +184,7 @@ for k, (a, data, order, lab, col, title) in enumerate([
             if not v: continue
             w = 100 * v / tot
             a.barh(y, w, left=left, color=col[c], height=0.62, edgecolor="white", linewidth=1.2)
-            if w >= 7: a.text(left + w / 2, y, f"{w:.0f}%", ha="center", va="center", fontsize=6.3,
+            if w >= 7: a.text(left + w / 2, y, f"{int(w + 0.5)}%", ha="center", va="center", fontsize=6.3,
                               color="white" if c in ("Nat", "Man") else INK)
             left += w
     a.set_yticks(range(len(PER)))
@@ -193,7 +193,7 @@ for k, (a, data, order, lab, col, title) in enumerate([
     a.set_title(title, loc="left", fontsize=8, color=INK)
     a.spines[["top", "right", "left"]].set_visible(False); a.tick_params(axis="y", length=0)
     a.legend(handles=[Patch(color=col[c], label=lab[c]) for c in order], frameon=False, fontsize=6.2,
-             ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.32))
+             ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.32), columnspacing=0.9, handlelength=1.5, handletextpad=0.5)   # compact legends: the two no longer overlap
 fig.savefig("outputs/fig/rq2_trends.pdf", bbox_inches="tight"); fig.savefig("outputs/fig/rq2_trends.png", dpi=170, bbox_inches="tight")
 
 # ---------- Figure 6: alluvial construction -> annotation -> QC ----------

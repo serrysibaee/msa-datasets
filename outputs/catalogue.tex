@@ -5,7 +5,7 @@
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}P{3.8cm}cccP{1.6cm}ccP{1.2cm}cccc@{}}
-\caption{Catalogue of the 174 reviewed records, ordered by lifecycle role and year; multi-role datasets are listed after the single-role datasets of their first role. Role: PT pre-training, IT instruction tuning, TS task-specific, EB evaluation benchmark. Task: MT machine translation, QA question answering, TC text classification, SL sequence labelling and information extraction, SUM summarization, SEM semantic analysis, GP general-purpose. Domain: Gen general, Web web, News news, Soc social media, Lit literature or poetry, Rel religious, Edu educational, Sci scientific or technical, Leg legal, Bio biomedical, Fin finance, Cult culture, Wiki Wikipedia, Oth other. Constr.: Nat native, Der derived, Tr translated or adapted, Syn synthetic or model-generated, Mix mixed. Annot.: Man manual, Semi semi-automatic, LLM model-assisted, Auto automatic, None no labels. Variety: MSA MSA named; MSA+V with other Arabic varieties; MSA+L with non-Arabic languages; Ar ``Arabic'' only; Ar+L Arabic with one or two other languages; ML multilingual (number of languages). Access: Repo data repository, Proj project or lab site, Paper paper or publisher page only, Claim stated as available without location, Restr restricted. Evid.: evidence that MSA is above 75\% of the Arabic text: St the authors name MSA, Co the authors print counts by variety, Ru a documented source rule applies, Sa a sample of the release was read (St and Co form evidence group A of the main text, Ru group R, and Sa alone group S). Rsn: the paper explicitly states a reasoning objective. Lic.: Std standard licence, Std* standard licence found only in the repository, Vague non-standard terms. NR: not reported.}
+\caption{Catalogue of the 174 reviewed records, ordered by lifecycle role and year; multi-role datasets are listed after the single-role datasets of their first role. Role: PT pre-training, IT instruction tuning, TS task-specific, EB evaluation benchmark. Task: MT machine translation, QA question answering, TC text classification, SL sequence labelling and information extraction, SUM summarisation, SEM semantic analysis, GP general-purpose. Domain: Gen general, Web web, News news, Soc social media, Lit literature or poetry, Rel religious, Edu educational, Sci scientific or technical, Leg legal, Bio biomedical, Fin finance, Cult culture, Wiki Wikipedia, Oth other. Constr.: Nat native, Der derived, Tr translated or adapted, Syn synthetic or model-generated, Mix mixed. Annot.: Man manual, Semi semi-automatic, LLM model-assisted, Auto automatic, None no labels. Variety: MSA MSA named; MSA+V with other Arabic varieties; MSA+L with non-Arabic languages; Ar ``Arabic'' only; Ar+L Arabic with one or two other languages; ML multilingual (number of languages). Access: Repo data repository, Proj project or lab site, Paper paper or publisher page only, Claim stated as available without location, Restr restricted. Evid.: evidence that MSA is above 75\% of the Arabic text: St the authors name MSA, Co the authors print counts by variety, Ru a documented source rule applies, Sa a sample of the release was read (St and Co form evidence group A of the main text, Ru group R, and Sa alone group S). Rsn: the paper explicitly states a reasoning objective. Lic.: Std standard licence, Std* standard licence found only in the repository, Vague non-standard terms. NR: not reported.}
 \label{tab:catalogue}\\
 \toprule
 \textbf{Dataset} & \textbf{Year} & \textbf{Role} & \textbf{Task} & \textbf{Domain} & \textbf{Constr.} & \textbf{Annot.} & \textbf{Variety} & \textbf{Evid.} & \textbf{Rsn} & \textbf{Access} & \textbf{Lic.} \\
@@ -146,7 +146,7 @@ ARCOQ~\cite{rizkallah2023arcoqarabicclosestopposite} & 2023 & EB & SEM & Gen, Ed
 AuSTR~\cite{haouari2023detecting} & 2023 & EB & TC & Soc & Nat & Man & Ar & Sa &  & Repo & NR \\
 SALMA~\cite{jarrar-etal-2023-salma} & 2023 & EB & SL & Gen, News & Der & Man & MSA & St &  & Proj & Vague \\
 ArabicMMLU~\cite{koto-etal-2024-arabicmmlu} & 2024 & EB & QA & Gen, Edu & Nat & Man & MSA & St+Sa & \cmark & Repo & Std* \\
-AraLexSubD Fin~\cite{data9080098} & 2024 & EB & SEM & Gen, Lit, Rel, Bio, Fin & Nat & Man & Ar & Sa &  & Repo & NR \\
+AraLexSubD~\cite{data9080098} & 2024 & EB & SEM & Gen, Lit, Rel, Bio, Fin & Nat & Man & Ar & Sa &  & Repo & NR \\
 AraSTEM~\cite{mustapha2024arastemnativearabicmultiple} & 2024 & EB & QA & Bio, Sci, Edu & Nat & Man & Ar & Ru+Sa &  & Claim & NR \\
 Belebele~\cite{bandarkar-etal-2024-belebele} & 2024 & EB & QA & Wiki, Oth & Tr & Man & ML~(122) & St+Sa &  & Repo & Std \\
 BLEnD~\cite{myung2024blend} & 2024 & EB & QA & Cult & Mix & Man & ML~(13) & Sa &  & Repo & Std \\
@@ -155,7 +155,7 @@ m-ArenaHard~\cite{dang2024aya} & 2024 & EB & GP & Gen & Tr & None & ML~(23) & Sa
 SemRel2024 (arb)~\cite{ousidhoum-etal-2024-semrel2024} & 2024 & EB & SEM & Oth, News & Der & Man & ML~(13) & St+Sa &  & Proj & NR \\
 Wild2MaxDiacs / WikiNewsMaxDiacs~\cite{elgamal-etal-2024-arabic} & 2024 & EB & SL & Gen, News, Lit, Leg, Oth & Der & Man & Ar & Sa &  & Repo & Std* \\
 3LM~\cite{boussaha-etal-2025-3lm} & 2025 & EB & QA & Sci, Edu, Oth & Mix & LLM & Ar & Ru+Sa & \cmark & Repo & Vague \\
-ADMD (Arabic Depth Mini Dataset)~\cite{sibaee2025guidelinespracticenewparadigm} & 2025 & EB & QA & Gen, Rel, Sci, Cult & Nat & Man & Ar & Sa &  & Repo & Std* \\
+ADMD (Arabic Depth Mini Dataset)~\cite{sibaee2025guidelinespracticenewparadigm} & 2025 & EB & QA & Gen, Rel, Sci, Cult & Nat & Man & Ar & Sa &  & Claim & NR \\
 ArabCulture Commonsense~\cite{sadallah-etal-2025-commonsense} & 2025 & EB & QA & Cult & Nat & Man & MSA & St+Sa & \cmark & Repo & Std* \\
 Arabic LLM Safeguard Dataset~\cite{ashraf-etal-2025-arabic} & 2025 & EB & GP & Cult, Oth & Mix & Man & Ar & Sa &  & Repo & NR \\
 AraHalluEval~\cite{alansari-luqman-2025-arahallueval} & 2025 & EB & QA & Gen & Der & Man & Ar & Ru+Sa &  & Repo & NR \\
@@ -191,6 +191,6 @@ Muradif~\cite{abou-chakra-etal-2026-neoarabert} & 2026 & EB & SEM & Gen & Der & 
 Nahw~\cite{mubarak-etal-2026-nahw} & 2026 & EB & SL & Edu & Nat & Man & MSA & St+Sa &  & Repo & Std* \\
 Poly-FEVER~\cite{zhang2025polyfevermultilingualfactverification} & 2026 & EB & TC & Gen, Wiki, Sci & Tr & Auto & ML~(11) & Sa &  & Repo & NR \\
 Root-Pattern Morphology Evaluation~\cite{alakeel-etal-2026-morphemes} & 2026 & EB & SL & Gen & Der & Semi & Ar & Sa &  & Repo & Std* \\
-Telco-GAIA~\cite{khizbullin2026telcogaiabilingualbenchmarkagents} & 2026 & EB & QA & Web, Oth & Mix & Semi & Ar+L & Sa & \cmark & Repo & Std \\
+Telco-GAIA~\cite{khizbullin2026telcogaiabilingualbenchmarkagents} & 2026 & EB & QA & Web, Oth & Mix & Semi & Ar+L & Sa & \cmark & Repo & Std* \\
 \end{longtable}
 }

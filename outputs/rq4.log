@@ -1,9 +1,9 @@
 {
  "records_with_reuse": 91,
  "edges": 239,
- "distinct_upstream": 194,
+ "distinct_upstream": 193,
  "upstream_reused_by_2plus": 24,
- "versions_stated": 24,
+ "versions_stated": 23,
  "modes": {
   "F": 97,
   "T": 73,
@@ -46,7 +46,7 @@
    10
   ]
  },
- "in_catalogue_links": 57,
+ "in_catalogue_links": 58,
  "in_catalogue_pairs": [
   [
    2,
@@ -271,6 +271,10 @@
   [
    197,
    93
+  ],
+  [
+   202,
+   66
   ]
  ],
  "origin_counts": {
@@ -298,7 +302,7 @@
  "records_with_only_pending_links": [],
  "distinct_pairs": 235,
  "distinct_pairs_verified": 235,
- "distinct_upstream_verified": 194,
+ "distinct_upstream_verified": 193,
  "upstream_reused_by_2plus_verified": 24,
  "upstream_reused_by_2plus_list": [
   "1.5 Billion Words Arabic Corpus (Abu El-Khair)",
@@ -326,15 +330,15 @@
   "ZAEBUC: Zayed Arabic-English Bilingual Writer Corpus",
   "mC4 (multilingual C4)"
  ],
- "versions_stated_verified": 24,
+ "versions_stated_verified": 23,
  "modes_verified": {
   "F": 97,
   "T": 73,
   "A": 69
  },
- "in_catalogue_distinct_pairs": 56,
- "in_catalogue_links_verified": 57,
- "in_catalogue_records_involved": 72,
+ "in_catalogue_distinct_pairs": 57,
+ "in_catalogue_links_verified": 58,
+ "in_catalogue_records_involved": 73,
  "translation_links": 73,
  "translation_source_language": {
   "Chinese": 2,
@@ -363,11 +367,11 @@
  },
  "records_without_reuse": 83,
  "versions_stated_share": {
-  "count": 24,
+  "count": 23,
   "n": 239,
-  "share": 0.100418410041841,
-  "ci95_low": 0.06841258981376278,
-  "ci95_high": 0.1450660273566772
+  "share": 0.09623430962343096,
+  "ci95_low": 0.06498355562157129,
+  "ci95_high": 0.14025923555065342
  },
  "links_per_record_with_reuse": {
   "max": 23,

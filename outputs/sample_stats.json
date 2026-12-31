@@ -8,132 +8,291 @@
  "max": 466,
  "most_common": [
   [
-   120,
-   23
-  ],
-  [
    20,
-   21
+   31
   ],
   [
    40,
-   20
+   26
+  ],
+  [
+   25,
+   8
+  ],
+  [
+   30,
+   8
   ]
  ],
- "fewer_than_20": 30,
+ "fewer_than_20": 31,
+ "fewer_than_20_sample_only": 5,
  "whole_file_refs": [
   100,
-  110,
   172,
   194,
   197,
   198
  ],
- "band_75_90": [
-  [
-   67,
-   "CC100-Arabic",
-   114,
-   6,
-   9,
-   0.884
+ "whole_file_count": 5,
+ "conservative_share": {
+  "records_with_a_row_share": 135,
+  "measured_by_characters": [
+   {
+    "ref": 44,
+    "name": "AraTable",
+    "recorded": "Questions 20 of 20; tables 70,673 Arabic characters of which 94.2 percent outside the three colloquial-leaning source ta"
+   },
+   {
+    "ref": 56,
+    "name": "Sacred or Synthetic?",
+    "recorded": "83,992 Arabic characters in all columns, all in the modern scholarly register (the statement column is the Kuwaiti Fiqh "
+   }
   ],
-  [
-   75,
-   "Wild2MaxDiacs / WikiNewsMaxDiacs",
-   35,
-   0,
-   5,
-   0.875
+  "at_or_below_90_count": 26,
+  "at_or_below_90_sample_only": 16,
+  "above_75_below_90_count": 17,
+  "exactly_90_count": 5,
+  "at_or_below_75_count": 4,
+  "above_90_count": 111,
+  "at_or_below_75": [
+   {
+    "ref": 191,
+    "name": "OSCAR 22.01",
+    "evidence": "sample",
+    "msa": 14,
+    "of": 21,
+    "unit": "rows read",
+    "share": 66.7
+   },
+   {
+    "ref": 108,
+    "name": "Gazelle",
+    "evidence": "counts+sample",
+    "msa": 48,
+    "of": 70,
+    "unit": "rows read",
+    "share": 68.6
+   },
+   {
+    "ref": 205,
+    "name": "Hindawi Books Dataset",
+    "evidence": "statement+sample",
+    "msa": 6,
+    "of": 8,
+    "unit": "rows read",
+    "share": 75.0
+   },
+   {
+    "ref": 223,
+    "name": "AraDhati+",
+    "evidence": "rule+sample",
+    "msa": 30,
+    "of": 40,
+    "unit": "rows read",
+    "share": 75.0
+   }
   ],
-  [
-   81,
-   "AFTD Corpus",
-   65,
-   5,
-   3,
-   0.89
+  "above_75_below_90": [
+   {
+    "ref": 217,
+    "name": "PolyGuardMix / PolyGuardPrompts (Arabic section)",
+    "evidence": "sample",
+    "msa": 7,
+    "of": 9,
+    "unit": "rows read",
+    "share": 77.8
+   },
+   {
+    "ref": 67,
+    "name": "CC100-Arabic",
+    "evidence": "sample",
+    "msa": 114,
+    "of": 144,
+    "unit": "rows read",
+    "share": 79.2
+   },
+   {
+    "ref": 139,
+    "name": "Aya Dataset",
+    "evidence": "statement+sample",
+    "msa": 16,
+    "of": 20,
+    "unit": "rows read",
+    "share": 80.0
+   },
+   {
+    "ref": 203,
+    "name": "Topic-Aligned Multilingual Wikipedia Corpus (Roy et al.)",
+    "evidence": "rule+sample",
+    "msa": 8,
+    "of": 10,
+    "unit": "rows read",
+    "share": 80.0
+   },
+   {
+    "ref": 222,
+    "name": "ALHD",
+    "evidence": "sample",
+    "msa": 42,
+    "of": 52,
+    "unit": "rows read",
+    "share": 80.8
+   },
+   {
+    "ref": 100,
+    "name": "Telco-GAIA",
+    "evidence": "sample",
+    "msa": 29,
+    "of": 35,
+    "unit": "rows read",
+    "share": 82.9
+   },
+   {
+    "ref": 138,
+    "name": "ADMD (Arabic Depth Mini Dataset)",
+    "evidence": "sample",
+    "msa": 50,
+    "of": 60,
+    "unit": "rows read",
+    "share": 83.3
+   },
+   {
+    "ref": 192,
+    "name": "HPLT v2",
+    "evidence": "sample",
+    "msa": 25,
+    "of": 30,
+    "unit": "rows read",
+    "share": 83.3
+   },
+   {
+    "ref": 187,
+    "name": "ReadMe++",
+    "evidence": "sample",
+    "msa": 21,
+    "of": 25,
+    "unit": "rows read",
+    "share": 84.0
+   },
+   {
+    "ref": 81,
+    "name": "AFTD Corpus",
+    "evidence": "sample",
+    "msa": 65,
+    "of": 77,
+    "unit": "rows read",
+    "share": 84.4
+   },
+   {
+    "ref": 201,
+    "name": "Alkhalil Corpus",
+    "evidence": "statement+rule+sample",
+    "msa": 12,
+    "of": 14,
+    "unit": "rows read",
+    "share": 85.7
+   },
+   {
+    "ref": 156,
+    "name": "ArabicWeb24",
+    "evidence": "sample",
+    "msa": 26,
+    "of": 30,
+    "unit": "rows read",
+    "share": 86.7
+   },
+   {
+    "ref": 197,
+    "name": "AuFIN",
+    "evidence": "sample",
+    "msa": 130,
+    "of": 150,
+    "unit": "rows read",
+    "share": 86.7
+   },
+   {
+    "ref": 75,
+    "name": "Wild2MaxDiacs / WikiNewsMaxDiacs",
+    "evidence": "sample",
+    "msa": 35,
+    "of": 40,
+    "unit": "rows read",
+    "share": 87.5
+   },
+   {
+    "ref": 157,
+    "name": "AraMix",
+    "evidence": "sample",
+    "msa": 35,
+    "of": 40,
+    "unit": "rows read",
+    "share": 87.5
+   },
+   {
+    "ref": 206,
+    "name": "GeniL",
+    "evidence": "sample",
+    "msa": 35,
+    "of": 40,
+    "unit": "rows read",
+    "share": 87.5
+   },
+   {
+    "ref": 172,
+    "name": "AuSTR",
+    "evidence": "sample",
+    "msa": 153,
+    "of": 171,
+    "unit": "rows read",
+    "share": 89.5
+   }
   ],
-  [
-   100,
-   "Telco-GAIA",
-   29,
-   0,
-   6,
-   0.829
-  ],
-  [
-   139,
-   "Aya Dataset",
-   16,
-   0,
-   4,
-   0.8
-  ],
-  [
-   156,
-   "ArabicWeb24",
-   26,
-   0,
-   4,
-   0.867
-  ],
-  [
-   157,
-   "AraMix",
-   35,
-   0,
-   5,
-   0.875
-  ],
-  [
-   172,
-   "AuSTR",
-   153,
-   18,
-   0,
-   0.895
-  ],
-  [
-   187,
-   "ReadMe++",
-   21,
-   2,
-   1,
-   0.875
-  ],
-  [
-   192,
-   "HPLT v2",
-   25,
-   2,
-   3,
-   0.833
-  ],
-  [
-   197,
-   "AuFIN",
-   130,
-   20,
-   0,
-   0.867
-  ],
-  [
-   222,
-   "ALHD",
-   42,
-   9,
-   0,
-   0.824
-  ],
-  [
-   223,
-   "AraDhati+",
-   30,
-   8,
-   0,
-   0.789
+  "exactly_90": [
+   {
+    "ref": 66,
+    "name": "InstAr-500k",
+    "evidence": "statement+sample",
+    "msa": 18,
+    "of": 20,
+    "unit": "rows read",
+    "share": 90.0
+   },
+   {
+    "ref": 114,
+    "name": "Ma’aks",
+    "evidence": "statement+sample",
+    "msa": 18,
+    "of": 20,
+    "unit": "rows read",
+    "share": 90.0
+   },
+   {
+    "ref": 158,
+    "name": "ArabicWeb-Edu (seed set)",
+    "evidence": "sample",
+    "msa": 36,
+    "of": 40,
+    "unit": "rows read",
+    "share": 90.0
+   },
+   {
+    "ref": 161,
+    "name": "CIDAR",
+    "evidence": "statement+sample",
+    "msa": 18,
+    "of": 20,
+    "unit": "rows read",
+    "share": 90.0
+   },
+   {
+    "ref": 220,
+    "name": "AraSafe",
+    "evidence": "statement+counts+sample",
+    "msa": 18,
+    "of": 20,
+    "unit": "rows read",
+    "share": 90.0
+   }
   ]
- ],
- "band_75_90_count": 13
+ }
 }

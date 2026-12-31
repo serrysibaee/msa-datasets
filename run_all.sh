@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Regenerates from data/ and provenance/ the statistics behind the numbers of the paper, the LaTeX
-# tables and figures that the paper takes from generated files, the online-supplement tables, and the
-# README list; then checks the numbers printed in the paper sources (paper/*.tex) against the
-# regenerated statistics. The PRISMA counts are recomputed from logs/ledger_records.csv.
+# Regenerates from data/, provenance/ and logs/ the statistics behind the numbers of the paper, the LaTeX
+# tables and figures that the paper takes from generated files, the tables of the appendices and of the
+# supplementary material, and the README list; then checks the numbers printed in the paper sources
+# (paper/*.tex) against the regenerated statistics. The PRISMA counts are recomputed from logs/ledger_records.csv.
 # Run from the repository root:  bash run_all.sh
 set -euo pipefail
 cd "$(dirname "$0")"

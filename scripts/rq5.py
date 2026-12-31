@@ -3,7 +3,7 @@ Run from the repository root:  python3 scripts/rq5.py
 Writes rq5_stats.json (new), fig/rq5_readiness.(pdf|png), fig/rq5_wheel.(pdf|png).
 The counting unit is the RECORD. Nothing is tied to a record count.
 
-DEFINITIONS (note 7: three separate fields, recorded in acc3)
+DEFINITIONS (three separate fields, recorded in acc3)
 location identified   : acc3.location_identified  ('yes' | 'no' | 'not established')
 access conditions     : acc3.access_conditions    (open, gated (automatic), registration or
                         form, on request, restricted licence only, not stated)
@@ -102,7 +102,6 @@ S["persistent_identifiers"] = {
     "records": [{"ref": m["ref"], "name": m["name"], "hosts": acc(m)["pid_host"], "identifier": acc(m)["persistent_identifier"]} for m in pidrec],
     "identifier_text_without_host": sorted(m["ref"] for m in cat if acc(m).get("persistent_identifier") and not acc(m).get("pid_host")),
 }
-av = [(str(m.get("xl", {}).get("Availability", "")) + " " + str(m.get("xl", {}).get("new link", "")) + " " + str(m.get("xl", {}).get("link", ""))).lower() for m in cat]
 # funnel, three definitions side by side
 S["funnel"] = {}; S["funnel_final_records"] = {}
 for name, key, text in K.FUNNEL_DEFS:

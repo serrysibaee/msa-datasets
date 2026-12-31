@@ -71,31 +71,31 @@
  "ts_share_late": 0.4367816091954023,
  "eb_share_late": 0.7126436781609196,
  "channels": {
-  "ML/AI & IR conferences": 16,
+  "ML/AI & IR conferences": 18,
   "Main *ACL conferences": 50,
   "Arabic-NLP venues": 27,
   "LREC": 13,
   "Journals": 27,
-  "Preprint only": 21,
+  "Preprint only": 19,
   "Other conferences": 11,
   "Other *ACL workshops": 6,
   "Data repository only": 3
  },
- "peer_reviewed": 150,
+ "peer_reviewed": 152,
  "channel_summary": {
   "peer-reviewed publications": {
-   "count": 150,
+   "count": 152,
    "n": 174,
-   "share": 0.8620689655172413,
-   "ci95_low": 0.8029685535184531,
-   "ci95_high": 0.9055276589819038
+   "share": 0.8735632183908046,
+   "ci95_low": 0.8159875728330918,
+   "ci95_high": 0.915000582921245
   },
   "preprint-only records": {
-   "count": 21,
+   "count": 19,
    "n": 174,
-   "share": 0.1206896551724138,
-   "ci95_low": 0.08030875926592192,
-   "ci95_high": 0.17745711335275172
+   "share": 0.10919540229885058,
+   "ci95_low": 0.0710282133882503,
+   "ci95_high": 0.16424571597644372
   },
   "repository-only releases": {
    "count": 3,
@@ -105,18 +105,18 @@
    "ci95_high": 0.049457722449207556
   }
  },
- "channel_summary_text": "174 included records: 150 peer-reviewed publications, 21 preprint-only records, and 3 repository-only releases",
- "acl_anthology": 96,
+ "channel_summary_text": "174 included records: 152 peer-reviewed publications, 19 preprint-only records, and 3 repository-only releases",
+ "nlp_venue_channels": 96,
  "preprint_share_2020_23": 0.0425531914893617,
- "preprint_share_2024_26": 0.14960629921259844,
- "eb_preprint": 14,
+ "preprint_share_2024_26": 0.13385826771653545,
+ "eb_preprint": 13,
  "preprint_by_role": {
   "PT": {
-   "count": 5,
+   "count": 4,
    "n": 19,
-   "share": 0.2631578947368421,
-   "ci95_low": 0.11806412346782508,
-   "ci95_high": 0.487915508978151
+   "share": 0.21052631578947367,
+   "ci95_low": 0.08507676632916253,
+   "ci95_high": 0.43334278443814167
   },
   "IT": {
    "count": 2,
@@ -126,18 +126,18 @@
    "ci95_high": 0.5098375284633583
   },
   "TS": {
-   "count": 6,
+   "count": 5,
    "n": 92,
-   "share": 0.06521739130434782,
-   "ci95_low": 0.030230203323134093,
-   "ci95_high": 0.13505796127305872
+   "share": 0.05434782608695652,
+   "ci95_low": 0.023435063948632366,
+   "ci95_high": 0.12098530476246525
   },
   "EB": {
-   "count": 14,
+   "count": 13,
    "n": 104,
-   "share": 0.1346153846153846,
-   "ci95_low": 0.08191117076579206,
-   "ci95_high": 0.21335058819869201
+   "share": 0.125,
+   "ci95_low": 0.07452602523780914,
+   "ci95_high": 0.2021899905415298
   }
  },
  "repository_only_roles": [
@@ -424,11 +424,11 @@
     "ci95_high": 0.2907232436648971
    },
    "2025": {
-    "count": 12,
+    "count": 10,
     "n": 62,
-    "share": 0.1935483870967742,
-    "ci95_low": 0.11433808240290248,
-    "ci95_high": 0.3085179617882613
+    "share": 0.16129032258064516,
+    "ci95_low": 0.09004068870309086,
+    "ci95_high": 0.2720633601397744
    },
    "2026": {
     "count": 1,
@@ -484,11 +484,11 @@
     "ci95_high": 0.9125458625396408
    },
    "2025": {
-    "count": 49,
+    "count": 51,
     "n": 62,
-    "share": 0.7903225806451613,
-    "ci95_low": 0.6736078510298068,
-    "ci95_high": 0.8731601071048801
+    "share": 0.8225806451612904,
+    "ci95_low": 0.7095843311430364,
+    "ci95_high": 0.8979356223399492
    },
    "2026": {
     "count": 24,
@@ -820,7 +820,7 @@
    "name": "PolyGuardMix / PolyGuardPrompts (Arabic section)",
    "role": "TS/EB",
    "unit_family": "items",
-   "scope": "arabic_and_total",
+   "scope": "total",
    "value_total": 1910372,
    "reason": "size_rec.value is null"
   }

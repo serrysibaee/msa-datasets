@@ -1,5 +1,5 @@
-"""Record-level cross-tabulations for the Connected insights section
-(review v3, issue 6: test the 'two gaps at once' claim on the same records).
+"""Record-level cross-tabulations for the Discussion (Section 9): each claim that joins two findings
+is tested on the same records.
 Reads data/catalogue.json and provenance/reuse_edges.json; writes outputs/insights_stats.json."""
 import json, collections
 D = "."

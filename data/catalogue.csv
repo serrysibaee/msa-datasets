@@ -1,162 +1,162 @@
 ref,name,year,role,task,domain,constr,annot,variety,access,lic,split_kind,reasoning,msa_evidence_code,multilingual,q1,location_identified,access_conditions,observed_availability,size_value,size_unit
-2,ArabicaQA,2024,TS/EB,QA,Wiki,Nat,Man,MSA,Repo,Std*,multi,none,statement+rule,,yes,yes,open,data files present,92796,question
-3,Muradif,2026,EB,SEM,Gen,Der,Auto,MSA,Repo,Std*,single,none,statement,,yes,yes,open,data files present,38554,instance
-4,MedAraBench,2026,TS/EB,QA,"Bio, Edu",Nat,Man,MSA,Repo,NR,multi,none,statement+sample,,yes,yes,open,data files present,24883,question
-5,ALARB,2025,TS/EB,QA,Leg,Nat,LLM,Ar,Repo,Std*,multi,legal/inheritance,rule+sample,,no,yes,open,data files present,13344,court case
-9,Arabic Readability Lexicon,2020,TS,TC,"Gen, News, Lit",Der,Man,MSA,Restr,Vague,none,none,statement,,yes,yes,registration or form,not observed,26578,lemma
-11,Arabic AI Fingerprint (Detection Dataset),2025,TS,TC,"Soc, Sci",Mix,LLM,MSA,Repo,NR,multi,none,statement+sample,,yes,yes,open,data files present,11700,sample
-12,Arabic Commonsense Explanation,2020,TS/EB,QA,Gen,Tr,Auto,Ar,Repo,Std,multi,none,sample,,no,yes,open,data files present,12000,row
-13,CAraNER,2022,TS,SL,News,Nat,Man,MSA,Repo,NR,multi,none,statement+sample,,yes,yes,open,data files present,55389,token
-14,JUPlag,2020,EB,TC,"Sci, Edu",Nat,None,Ar,Restr,NR,none,none,rule,,no,no,on request,not observed,2312,dissertation
-15,Root-Pattern Morphology Evaluation,2026,EB,SL,Gen,Der,Semi,Ar,Repo,Std*,none,none,sample,,no,yes,open,data files present,,word form (root-pattern item)
-16,AraHalluEval,2025,EB,QA,Gen,Der,Man,Ar,Repo,NR,none,none,rule+sample,,no,yes,open,data files present,5600,model output
-18,GATmath & GATLc,2025,EB,QA,Edu,Nat,Man,Ar,Restr,Std*,none,mathematical,rule+sample,,no,yes,registration or form,data files present,16052,question
-19,ArBNTopic,2023,TS,TC,"News, Lit",Der,Auto,Ar,Repo,NR,multi,none,rule+sample,,no,yes,open,data files present,19784,sample
-21,AraEventCoref,2025,TS/EB,SL,News,Der,Man,Ar,Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,1381,event mention
-22,ArMATH,2022,TS,QA,Edu,Mix,Man,MSA,Repo,NR,cv,none,statement+sample,,yes,yes,open,data files present,6000,problem
-23,APGC v2.0,2022,TS,SL,Oth,Der,Man,MSA+L,Restr,Vague,multi,none,statement,,yes,yes,registration or form,not observed,596799,word
-24,SAMER Corpus,2024,TS,SL,Lit,Nat,Man,MSA,Restr,Vague,multi,none,statement,,yes,yes,registration or form,not observed,159265,word
-25,LANS,2023,TS,SUM,News,Nat,Auto,MSA,Restr,NR,none,none,statement,,yes,no,on request,not observed,8443484,article
-26,ArabiCCR,2026,TS,TC,Leg,Nat,Auto,Ar,Repo,Std*,none,none,rule+sample,,no,yes,open,data files present,12806,court case
-29,Event-Arguments Corpus,2024,TS/EB,SL,"Gen, News",Der,Man,MSA,Restr,NR,none,none,statement,,yes,yes,registration or form,not observed,3069,argument relation
-34,MirathQA,2026,TS/EB,QA,"Rel, Leg, Edu",Mix,Auto,Ar,Repo,Std*,multi,legal/inheritance,sample,,no,yes,open,data files present,1394,question
-35,Ar-APT,2026,EB,TC,"Gen, News, Web",Mix,Auto,Ar,Repo,NR,none,none,sample,,no,yes,open,data files present,16400,sample
-36,101 Billion Arabic Words Dataset,2024,PT,GP,Web,Nat,None,MSA+V,Repo,Std,none,none,sample,,yes,yes,open,data files present,101000000000,word
-38,FineWeb-Edu-Ar,2024,PT,GP,"Web, Edu",Tr,None,MSA,Restr,Std,none,none,statement+sample,,yes,yes,gated (automatic),data files present,202379768558,token
-39,SmolKalam,2025,IT,GP,"Gen, Sci",Tr,LLM,Ar,Restr,NR,none,other: reasoning traces in SFT data,sample,,no,yes,gated (automatic),data files present,1790478,conversation example
+2,ArabicaQA,2024,TS/EB,QA,Wiki,Nat,Man,MSA,Repo,Std*,multi,none,statement+rule,no,yes,yes,open,data files present,92796,question
+3,Muradif,2026,EB,SEM,Gen,Der,Auto,MSA,Repo,Std*,single,none,statement,no,yes,yes,open,data files present,38554,instance
+4,MedAraBench,2026,TS/EB,QA,"Bio, Edu",Nat,Man,MSA,Repo,NR,multi,none,statement+sample,no,yes,yes,open,data files present,24883,question
+5,ALARB,2025,TS/EB,QA,Leg,Nat,LLM,Ar,Repo,Std*,multi,legal/inheritance,rule+sample,no,no,yes,open,data files present,13344,court case
+9,Arabic Readability Lexicon,2020,TS,TC,"Gen, News, Lit",Der,Man,MSA,Restr,Vague,none,none,statement,no,yes,yes,registration or form,not observed,26578,lemma
+11,Arabic AI Fingerprint (Detection Dataset),2025,TS,TC,"Soc, Sci",Mix,LLM,MSA,Repo,NR,multi,none,statement+sample,no,yes,yes,open,data files present,11700,sample
+12,Arabic Commonsense Explanation,2020,TS/EB,QA,Gen,Tr,Auto,Ar,Repo,Std,multi,none,sample,no,no,yes,open,data files present,12000,row
+13,CAraNER,2022,TS,SL,News,Nat,Man,MSA,Repo,NR,multi,none,statement+sample,no,yes,yes,open,data files present,55389,token
+14,JUPlag,2020,EB,TC,"Sci, Edu",Nat,None,Ar,Restr,NR,none,none,rule,no,no,no,on request,not observed,2312,dissertation
+15,Root-Pattern Morphology Evaluation,2026,EB,SL,Gen,Der,Semi,Ar,Repo,Std*,none,none,sample,no,no,yes,open,data files present,,word form (root-pattern item)
+16,AraHalluEval,2025,EB,QA,Gen,Der,Man,Ar,Repo,NR,none,none,rule+sample,no,no,yes,open,data files present,5600,model output
+18,GATmath & GATLc,2025,EB,QA,Edu,Nat,Man,Ar,Restr,Std*,none,mathematical,rule+sample,no,no,yes,registration or form,data files present,16052,question
+19,ArBNTopic,2023,TS,TC,"News, Lit",Der,Auto,Ar,Repo,NR,multi,none,rule+sample,no,no,yes,open,data files present,19784,sample
+21,AraEventCoref,2025,TS/EB,SL,News,Der,Man,Ar,Repo,Std*,multi,none,rule+sample,no,no,yes,open,data files present,1381,event mention
+22,ArMATH,2022,TS,QA,Edu,Mix,Man,MSA,Repo,NR,cv,none,statement+sample,no,yes,yes,open,data files present,6000,problem
+23,APGC v2.0,2022,TS,SL,Oth,Der,Man,MSA+L,Restr,Vague,multi,none,statement,no,yes,yes,registration or form,not observed,596799,word
+24,SAMER Corpus,2024,TS,SL,Lit,Nat,Man,MSA,Restr,Vague,multi,none,statement,no,yes,yes,registration or form,not observed,159265,word
+25,LANS,2023,TS,SUM,News,Nat,Auto,MSA,Restr,NR,none,none,statement,no,yes,no,on request,not observed,8443484,article
+26,ArabiCCR,2026,TS,TC,Leg,Nat,Auto,Ar,Repo,Std*,none,none,rule+sample,no,no,yes,open,data files present,12806,court case
+29,Event-Arguments Corpus,2024,TS/EB,SL,"Gen, News",Der,Man,MSA,Restr,NR,none,none,statement,no,yes,yes,registration or form,not observed,3069,argument relation
+34,MirathQA,2026,TS/EB,QA,"Rel, Leg, Edu",Mix,Auto,Ar,Repo,Std*,multi,legal/inheritance,sample,no,no,yes,open,data files present,1394,question
+35,Ar-APT,2026,EB,TC,"Gen, News, Web",Mix,Auto,Ar,Repo,NR,none,none,sample,no,no,yes,open,data files present,16400,sample
+36,101 Billion Arabic Words Dataset,2024,PT,GP,Web,Nat,None,MSA+V,Repo,Std,none,none,sample,no,yes,yes,open,data files present,101000000000,word
+38,FineWeb-Edu-Ar,2024,PT,GP,"Web, Edu",Tr,None,MSA,Restr,Std,none,none,statement+sample,no,yes,yes,gated (automatic),data files present,202379768558,token
+39,SmolKalam,2025,IT,GP,"Gen, Sci",Tr,LLM,Ar,Restr,NR,none,other: reasoning traces in SFT data,sample,no,no,yes,gated (automatic),data files present,1790478,conversation example
 40,Tibyan Corpus,2025,TS,SL,"Gen, Edu",Syn,Semi,Ar,Repo,Std*,none,none,sample,no,no,yes,open,data files present,6191,sentence pairs (lines in each of the parallel correct and incorrect files)
-41,ArabGEC synthetic data,2026,TS,SL,News,Syn,Auto,Ar,Repo,NR,none,none,rule,,no,yes,not stated,"location reachable, no data files",30219310,sentence pair
-42,ArTrivia,2023,TS,QA,"Gen, Wiki",Mix,Semi,Ar,Repo,NR,multi,none,rule+sample,,no,yes,open,data files present,10045,question-answer pair
-43,SNAD,2020,TS,TC,News,Nat,Man,Ar,Claim,NR,none,none,rule+sample,,no,not established,not stated,not observed,45000,record
-44,AraTable,2025,EB,QA,"Gen, Wiki, Oth",Mix,LLM,MSA,Repo,Std*,none,mathematical,statement+sample,,yes,yes,open,data files present,615,question-answer pair
-46,PalmX 2025,2025,TS/EB,QA,"Web, Rel, Cult",Mix,Semi,MSA,Restr,Vague,multi,none,statement,,yes,yes,gated (automatic),data files present,6400,question
-48,Fatwaset,2023,PT,GP,"Rel, Leg",Nat,Auto,Ar,Repo,NR,none,none,rule+sample,,no,yes,open,data files present,130182,fatwa
-53,CaLMQA,2025,EB,QA,"Web, Soc, Cult",Mix,None,ML (23),Repo,Std,none,none,sample,,no,yes,open,data files present,5300,question
-54,Arabic LLM Safeguard Dataset,2025,EB,GP,"Cult, Oth",Mix,Man,Ar,Repo,NR,none,none,sample,,no,yes,open,data files present,5799,question
-55,AGS,2023,TS,SUM,"News, Wiki",Mix,LLM,MSA,Claim,NR,none,none,statement,,yes,no,open,data files present,142000,article-summary pair
-56,Sacred or Synthetic?,2025,EB,QA,Rel,Mix,Semi,Ar+L,Repo,Std*,none,none,sample,,no,yes,open,data files present,480,question-answer pair
-61,Arabic-ECQA / Arabic-OMCS,2023,TS,MT,Gen,Tr,Semi,Ar,Repo,Std*,multi,commonsense,sample,,no,yes,open,data files present,,question-answer pair
-63,MAWARITH,2026,TS/EB,QA,"Rel, Leg",Mix,Semi,Ar,Repo,NR,multi,legal/inheritance,sample,,no,yes,not stated,not observed,12500,inheritance case (problem instance)
-64,3LM,2025,EB,QA,"Sci, Edu, Oth",Mix,LLM,Ar,Repo,Vague,single,other: scientific/STEM,rule+sample,,no,yes,open,data files present,3151,question / code prompt
-65,ANT Corpus v2.1,2021,TS,SUM,News,Nat,Auto,Ar,Proj,NR,none,none,rule+sample,,no,yes,open,data files present,31798,article
-66,InstAr-500k,2024,IT,GP,Gen,Mix,LLM,MSA,NR,NR,none,none,statement+sample,,yes,no,open,data files present,481281,instruction-response pair
-67,CC100-Arabic,2020,PT,GP,Web,Nat,None,ML (100),Claim,NR,none,none,sample,,no,no,open,not observed,2869000000,token
-69,MedArabiQ,2025,EB,QA,"Bio, Edu",Mix,Man,MSA+V,Repo,Vague,none,other: medical,statement+counts,,partly,yes,restricted licence only,data files present,700,question-answer instance
-71,FigNews 2024 (Sina),2024,TS,TC,Soc,Nat,Man,ML (5),Proj,Vague,none,none,sample,,no,yes,not stated,"location reachable, no data files",2400,post
-72,DEAST,2025,TS,MT,"Sci, Edu",Nat,Auto,Ar+L,Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,33000,title pair
-73,AraFinNews,2025,TS/EB,SUM,"News, Fin",Nat,Auto,MSA,Repo,Std*,multi,none,statement,,yes,yes,open,data files present,212500,article-headline pair
-74,SAHM,2026,TS/EB,QA,"Rel, Fin, Edu",Mix,Semi,Ar,Repo,Std,multi,other: financial/Shariah,rule+sample,,no,yes,open,data files present,14380,instance
-75,Wild2MaxDiacs / WikiNewsMaxDiacs,2024,EB,SL,"Gen, News, Lit, Leg, Oth",Der,Man,Ar,Repo,Std*,multi,none,sample,,no,yes,open,data files present,,word
-76,BAREC,2025,TS/EB,TC,"Gen, Lit, Edu",Nat,Man,Ar,Proj,Std*,multi,none,counts,,no,yes,open,data files present,69441,sentence
-80,Jordanian Laws QA,2025,TS,QA,Leg,Mix,Semi,MSA,Repo,Std*,multi,none,statement+rule+sample,,yes,yes,open,data files present,6000,question-answer pair
-81,AFTD Corpus,2024,TS/EB,TC,"Gen, Web",Nat,Man,Ar,Repo,Std*,multi,none,sample,,no,yes,open,data files present,3400,document
-82,MultiMUC,2024,TS/EB,SL,News,Tr,Semi,ML (5),Repo,Std*,multi,none,sample,,no,yes,open,data files present,1700,document
-83,AR-AES,2024,TS/EB,TC,Edu,Nat,Man,Ar,Repo,NR,multi,none,rule,,no,yes,not stated,not observed,2046,essay
-85,CARE,2025,IT/EB,GP,Cult,Mix,Man,Ar+L,Repo,Std*,single,none,sample,,no,yes,open,data files present,862,question
-86,M-RewardBench,2025,EB,GP,Gen,Tr,Semi,ML (23),Repo,Std,single,other: inherited from RewardBench (math/code),sample,,no,yes,open,data files present,2869,preference instance
-87,ZAEBUC,2022,TS,SL,Edu,Nat,Man,Ar+L,Restr,NR,none,none,rule,,no,yes,registration or form,not observed,214,essay
-89,PARSEME-AR,2024,TS/EB,SL,News,Der,Man,MSA,Repo,Std*,multi,none,statement+rule,,yes,yes,open,data files present,7483,sentence
-90,I3rab,2021,TS,SL,News,Der,Man,MSA,NR,NR,cv,none,statement,,yes,no,not stated,not observed,7203,token
-91,HALA,2026,IT,GP,Gen,Tr,None,MSA,Repo,Std*,none,other: instruction content,statement+sample,,yes,yes,open,data files present,4500000,instruction
-92,AraREQ,2026,EB,TC,"Sci, Oth",Tr,Semi,MSA,Proj,Vague,none,none,statement,,yes,yes,not stated,not observed,27009,requirement pair
-93,AuRED,2024,TS/EB,TC,Soc,Nat,Man,MSA+V,Repo,NR,cv,none,sample,,no,yes,open,data files present,33705,tweet
-94,Tarjama-25,2025,EB,MT,"Gen, News, Rel, Bio, Sci, Cult",Mix,Semi,Ar+L,Repo,NR,none,none,sample,,no,yes,open,data files present,5000,sentence pair
-95,BenchMAX,2025,EB,GP,"Gen, Sci, Oth",Tr,Semi,ML (17),Repo,Std*,none,mathematical,sample,,no,yes,open,data files present,,sample
-96,Wojood,2022,TS,SL,"Gen, Web, Soc, Oth",Nat,Man,MSA+V,Restr,NR,multi,none,counts,,partly,yes,registration or form,not observed,550464,token
-97,SALMA,2023,EB,SL,"Gen, News",Der,Man,MSA,Proj,Vague,none,none,statement,,yes,yes,not stated,not observed,34253,token
-98,ARAFA,2025,TS/EB,TC,Wiki,Syn,LLM,MSA,Repo,Std*,multi,none,statement,,yes,yes,open,data files present,181976,claim-evidence pair
-100,Telco-GAIA,2026,EB,QA,"Web, Oth",Mix,Semi,Ar+L,Repo,Std,single,multi-step,sample,,no,yes,open,data files present,35,task
-101,Arabic Stance & Claim Veriﬁcation Corpus,2020,TS,TC,News,Der,Man,MSA,Repo,Std*,multi,none,statement+sample,,yes,yes,open,data files present,4547,claim
-102,Tiny QA Benchmark++,2025,EB,QA,Gen,Syn,LLM,ML (11),Repo,Vague,none,none,sample,,no,yes,restricted licence only,data files present,50,question-answer item
-103,HumVI,2024,TS/EB,TC,"News, Oth",Nat,Man,Ar+L,Repo,Std*,multi,none,rule,,no,yes,open,data files present,937,article
-104,ArabicSense,2025,TS/EB,TC,"Gen, Wiki, Cult",Syn,LLM,Ar,Repo,Std*,multi,commonsense,sample,,no,yes,open,data files present,,sample (per task)
-106,BordIRLines,2025,EB,QA,"Wiki, Oth",Nat,LLM,ML (49),Repo,Std*,none,none,rule+sample,,no,yes,open,data files present,544,passage-query pair
-107,XRAG,2025,EB,QA,News,Mix,Semi,ML (5),Repo,Std*,multi,other: cross-document,rule+sample,,no,yes,open,data files present,1300,question-answer example
-108,Gazelle,2024,IT/EB,GP,"Gen, Edu",Mix,Man,Ar+L,NR,NR,none,none,counts+sample,,partly,no,open,data files present,,instruction
-110,SHADES,2025,EB,TC,Cult,Mix,Man,ML (16),Restr,Vague,none,none,sample,,no,yes,gated (automatic),data files present,,stereotype
-112,ArSRED,2024,TS,SL,"Gen, Wiki",Der,Auto,Ar,Claim,NR,multi,none,rule+sample,,no,no,open,data files present,2900000,relation
-113,Nahw,2026,EB,SL,Edu,Nat,Man,MSA,Repo,Std*,multi,none,statement+sample,,yes,yes,open,data files present,5000,question
-114,Ma’aks,2025,TS,MT,Gen,Nat,Man,MSA,Claim,NR,none,none,statement+sample,,yes,no,open,data files present,5000,sentence
-115,AraSTEM,2024,EB,QA,"Bio, Sci, Edu",Nat,Man,Ar,Claim,NR,none,none,rule+sample,,no,no,open,data files present,11637,question
-116,Arabic Empathetic Chatbot Dataset,2020,TS,GP,Gen,Tr,Auto,MSA,Repo,NR,multi,none,statement+sample,,yes,yes,open,data files present,35000,dialogue sample (utterance-response)
-117,AraLexSubD Fin,2024,EB,SEM,"Gen, Lit, Rel, Bio, Fin",Nat,Man,Ar,Repo,NR,none,none,sample,,no,yes,open,data files present,630,sentence
-118,CulturaX,2024,PT,GP,Web,Der,None,ML (167),Restr,Vague,none,none,sample,,no,yes,gated (automatic),data files present,69354335076,token
-119,ArEntail,2024,TS,SEM,News,Nat,Man,Ar,Repo,Vague,multi,none,rule+sample,,no,yes,not stated,location unreachable,6000,sentence pair
-120,ArQuAD,2024,TS/EB,QA,Wiki,Nat,Man,Ar,Repo,Vague,multi,none,rule+sample,,no,yes,restricted licence only,data files present,16020,question
-121,DocHPLT,2025,TS,MT,Web,Nat,Auto,ML (50),Repo,Std*,none,none,sample,,no,yes,open,data files present,4405876,document pair
-123,MIRACL-VISION,2025,EB,QA,Wiki,Der,Auto,ML (18),Repo,Std*,none,none,rule+sample,,no,yes,open,data files present,2127,query
-124,AR-ASAG,2020,EB,TC,"Edu, Oth",Nat,Man,Ar,Claim,NR,none,none,rule+sample,,no,no,open,data files present,2133,answer pair
-125,BiMed1.3M,2024,IT,GP,Bio,Mix,Semi,Ar+L,Repo,Std*,none,other: medical,sample,,no,yes,not stated,"location reachable, no data files",444995,interaction
-126,EverGreenQA,2025,TS/EB,TC,Gen,Mix,Man,ML (7),Repo,Std,multi,none,sample,,no,yes,open,data files present,4757,question
-127,Arabic AES Synthetic Dataset,2025,TS,TC,Edu,Syn,LLM,Ar,Repo,NR,multi,none,sample,,no,yes,open,data files present,3040,essay
-130,ARCOQ,2023,EB,SEM,"Gen, Edu",Mix,Man,Ar,Repo,NR,multi,none,sample,,no,yes,open,data files present,500,question
-131,PsiloQA,2025,TS/EB,SL,"Gen, Wiki",Mix,LLM,ML (14),Repo,Std,multi,none,sample,,no,yes,open,data files present,2072,sample
-132,ArabCulture Commonsense,2025,EB,QA,Cult,Nat,Man,MSA,Repo,Std*,single,commonsense,statement+sample,,yes,yes,open,data files present,3482,question
-133,Coptic MT Corpus,2024,TS,MT,Rel,Der,None,Ar+L,Repo,NR,multi,none,rule+sample,,no,yes,open,data files present,8000,sentence pair
-134,Kaleidoscope,2026,EB,QA,Edu,Nat,Man,ML (18),Repo,Std*,none,interpretive/cultural,rule+sample,,no,yes,open,data files present,382,question
-135,Fleurs-SLU,2025,EB,TC,"Wiki, Oth",Der,Man,ML (102),Repo,Std*,multi,none,statement+sample,,yes,yes,open,data files present,776,sample
-137,Double-Bench,2026,EB,QA,"Web, Wiki, Sci, Oth",Mix,Semi,ML (6),Proj,Std*,none,multi-step,sample,,no,yes,open,data files present,233,document
-138,ADMD (Arabic Depth Mini Dataset),2025,EB,QA,"Gen, Rel, Sci, Cult",Nat,Man,Ar,Repo,Std*,none,none,sample,,no,yes,open,data files present,490,question
-139,Aya Dataset,2024,IT,GP,"Gen, Cult",Nat,Man,ML (65),Repo,Std,multi,none,statement+sample,,yes,yes,open,data files present,5245,prompt-completion pair
-140,Global MMLU,2025,EB,QA,"Gen, Sci, Edu",Tr,Man,ML (42),Repo,Std,multi,none,statement+sample,,yes,yes,open,data files present,14042,question
-141,MultiWikiQA,2026,EB,QA,Wiki,Mix,LLM,ML (306),Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,5000,question
-142,MCLM,2025,EB,QA,Sci,Tr,Auto,ML (55),Repo,Std,single,mathematical,sample,,no,yes,open,data files present,,question
-143,MM-Eval,2026,EB,TC,"Gen, Oth",Mix,LLM,ML (140),Repo,Std,single,none,sample,,no,yes,open,data files present,278,instance
-144,ThatiAR,2025,TS/EB,TC,News,Nat,Man,Ar,Claim,NR,multi,none,rule+sample,,no,no,open,data files present,3661,sentence
-145,WikiMulti,2022,TS,SUM,Wiki,Nat,Auto,ML (15),Repo,NR,none,none,rule,,no,yes,not stated,"location reachable, no data files",7476,article-summary pair
-146,How Much Do LLMs Hallucinate across Languages?,2025,EB,SL,"Gen, Wiki",Mix,LLM,ML (30),Repo,Vague,multi,none,sample,,no,yes,open,data files present,1907,query (prompt)
-149,Legal Case Documents (ALCD),2026,TS,TC,Leg,Nat,Man,MSA,Restr,Std*,none,none,statement,,yes,yes,registration or form,data files present,3170,court case document
-150,AMINA,2024,PT/TS,GP,News,Nat,Auto,Ar,Repo,NR,none,none,rule+sample,,no,yes,open,data files present,1850000,article
-151,AraLingBench,2026,EB,QA,Gen,Nat,Man,Ar,Claim,NR,none,other: grammatical,sample,,no,no,open,data files present,150,question
-152,Arabic-Clue-Instruct,2025,TS,GP,"Wiki, Edu",Mix,LLM,Ar,Repo,Std*,multi,none,sample,,no,yes,open,data files present,54196,clue
-153,Poly-FEVER,2026,EB,TC,"Gen, Wiki, Sci",Tr,Auto,ML (11),Repo,NR,none,none,sample,,no,yes,open,data files present,77973,claim
-154,WojoodRelations,2025,TS/EB,SL,"News, Fin, Cult",Der,Man,MSA,Proj,Std,multi,none,statement,,yes,yes,not stated,not observed,14689,relation triplet
-155,PolyNews,2025,PT,GP,News,Der,None,ML (77),Repo,Std*,none,none,statement+rule,,yes,yes,open,data files present,10882,news text
-156,ArabicWeb24,2024,PT,GP,Web,Nat,None,Ar,Restr,Std,none,none,sample,,no,yes,gated (automatic),data files present,39000000000,token
-157,AraMix,2025,PT,GP,Web,Der,Auto,Ar,Repo,Vague,none,none,sample,,no,yes,open,data files present,177800000000,token
-158,ArabicWeb-Edu (seed set),2025,TS,TC,"Web, Edu",Nat,LLM,Ar,Repo,Std*,multi,none,sample,,no,yes,open,data files present,1000000,document
-159,FineWeb-2 (Arabic section),2025,PT,GP,Web,Nat,None,ML (1868),Repo,Std,multi,none,sample,,no,yes,open,data files present,32812858120,word
-160,ArabicMMLU,2024,EB,QA,"Gen, Edu",Nat,Man,MSA,Repo,Std*,multi,other: general 'reasoning and knowledge' (generic statement),statement+sample,,yes,yes,open,data files present,14575,question
-161,CIDAR,2024,IT/EB,GP,"Gen, Cult",Mix,Semi,MSA,Repo,Std,none,none,statement+sample,,yes,yes,open,data files present,10000,instruction-output pair
-162,Palm,2025,IT/EB,GP,"Gen, Cult",Nat,Man,MSA+V,Restr,Std*,multi,none,counts,,partly,yes,gated (automatic),data files present,17411,instruction-response pair
-163,AraTrust,2025,EB,QA,"Gen, Bio, Oth",Mix,Man,MSA,Repo,Std*,single,none,statement+sample,,yes,yes,open,data files present,522,question
-164,ANAD,2023,TS,TC,News,Nat,Auto,MSA,Repo,Vague,none,none,statement+rule+sample,,yes,yes,open,data files present,500725,article
-165,AraMed,2024,TS/EB,QA,Bio,Nat,Auto,MSA,Restr,Vague,multi,none,statement,,yes,no,on request,not observed,270000,question-answer pair
-166,AraNPCC,2022,PT,GP,News,Nat,Auto,MSA,Repo,Vague,none,none,statement,,yes,yes,restricted licence only,data files present,2034666405,token
-170,"Arabic GED labels and GEC outputs (Alhafni et al., 2023)",2023,TS,SL,"Web, Edu",Der,Auto,MSA,Repo,Std*,multi,none,statement+sample,,yes,yes,open,data files present,23152,line (sentence)
-171,AraFacts,2021,TS,TC,News,Nat,Man,Ar,Repo,Std*,none,none,rule+sample,,no,yes,open,data files present,6222,claim
-172,AuSTR,2023,EB,TC,Soc,Nat,Man,Ar,Repo,NR,single,none,sample,,no,yes,open,data files present,409,rumor-authority tweet pair
-175,Belebele,2024,EB,QA,"Wiki, Oth",Tr,Man,ML (122),Repo,Std,single,none,statement+sample,,yes,yes,open,data files present,900,question
-176,SIB-200,2024,TS/EB,TC,"Wiki, Oth",Der,Man,ML (205),Repo,Std,multi,none,statement+sample,,yes,yes,open,data files present,1004,sentence
-177,FinePDFs (Arabic section),2025,PT,GP,Web,Nat,Auto,ML (1733),Repo,Std,multi,none,sample,,no,yes,open,data files present,29790000000,token
-178,TyDi QA,2020,TS/EB,QA,Wiki,Nat,Man,ML (11),Repo,Std*,multi,other: document-level (reasoning over long articles; primary tasks),rule+sample,,no,yes,open,data files present,25893,question
-179,MLQA,2020,EB,QA,Wiki,Mix,Man,ML (7),Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,5852,question-answer instance
-180,XQuAD,2020,EB,QA,Wiki,Tr,Man,ML (11),Repo,Std*,single,none,rule+sample,,no,yes,open,data files present,1190,question-answer pair
-181,XL-Sum,2021,TS/EB,SUM,News,Nat,Auto,ML (44),Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,40327,article-summary pair
-182,mC4,2021,PT,GP,Web,Nat,None,ML (101),Repo,NR,multi,none,sample,,no,yes,open,"location reachable, no data files",57000000000,token
-183,MADLAD-400,2023,PT,GP,Web,Nat,None,ML (419),Claim,Std,none,none,sample,,no,no,open,data files present,12400000,document (clean)
-184,MIRACL,2023,TS/EB,QA,Wiki,Mix,Man,ML (18),Proj,Std*,multi,none,rule+sample,,no,yes,open,data files present,8732,query
-185,Mintaka,2022,TS/EB,QA,"Gen, Wiki",Tr,Man,ML (9),Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,20000,question
-186,RED-FM / SRED-FM,2023,TS/EB,SL,Wiki,Nat,Semi,ML (7),Repo,Std*,multi,none,rule+sample,,no,yes,open,data files present,1846,relation triplet
-187,ReadMe++,2024,TS/EB,TC,"Gen, Wiki, News, Soc, Lit, Leg, Edu",Nat,Man,ML (5),Repo,Std*,multi,none,sample,,no,yes,open,data files present,1945,sentence
-188,MCWC,2024,TS,MT,Leg,Mix,Auto,Ar+L,Repo,Std*,none,none,rule+sample,,no,yes,open,data files present,52177,sentence pair
-189,XLEL-WD,2022,TS/EB,SL,"Wiki, News",Nat,Auto,ML (44),Repo,Std,multi,other: temporal and spatial reasoning (stated as a requirement of the task; borderline under R3),rule+sample,,no,yes,open,data files present,28801,mention
-190,BLEnD,2024,EB,QA,Cult,Mix,Man,ML (13),Repo,Std,none,none,sample,,no,yes,open,data files present,500,question
-191,OSCAR 22.01,2022,PT,GP,Web,Nat,Auto,ML (151),Restr,Std*,none,none,sample,,no,yes,registration or form,not observed,6103711887,word
-192,HPLT v2,2025,PT/TS,GP,Web,Nat,Auto,ML (193),Proj,Std,none,none,sample,,no,yes,open,data files present,48140000000,word (whitespace token)
-193,FIGNEWS 2024,2024,TS,TC,Soc,Nat,Man,ML (5),Repo,Std*,none,none,sample,,no,yes,open,data files present,3000,post
-194,BorderLines,2024,EB,QA,"Wiki, Oth",Tr,Auto,ML (49),Repo,NR,none,none,sample,,no,yes,open,data files present,35,query
-195,m-ArenaHard,2024,EB,GP,Gen,Tr,None,ML (23),Repo,Std*,single,none,sample,,no,yes,open,data files present,500,prompt
-196,FLORES-101,2022,EB,MT,"Wiki, Oth",Tr,Man,ML (101),Proj,NR,multi,none,rule,,no,yes,open,data files present,3001,sentence
-197,AuFIN,2023,TS/EB,QA,Soc,Nat,Man,Ar,Repo,NR,cv,none,sample,,no,yes,open,data files present,150,rumor
-198,SpokenNativQA,2025,EB,QA,"Web, Cult, Oth",Der,Man,Ar+L,Repo,Std*,single,none,sample,,no,yes,open,data files present,9877,sample
+41,ArabGEC synthetic data,2026,TS,SL,News,Syn,Auto,Ar,Repo,NR,none,none,rule,no,no,yes,not stated,"location reachable, no data files",30219310,sentence pair
+42,ArTrivia,2023,TS,QA,"Gen, Wiki",Mix,Semi,Ar,Repo,NR,multi,none,rule+sample,no,no,yes,open,data files present,10045,question-answer pair
+43,SNAD,2020,TS,TC,News,Nat,Man,Ar,Claim,NR,none,none,rule+sample,no,no,no,not stated,not observed,45000,record
+44,AraTable,2025,EB,QA,"Gen, Wiki, Oth",Mix,LLM,MSA,Repo,Std*,none,mathematical,statement+sample,no,yes,yes,open,data files present,615,question-answer pair
+46,PalmX 2025,2025,TS/EB,QA,"Web, Rel, Cult",Mix,Semi,MSA,Restr,Vague,multi,none,statement,no,yes,yes,gated (automatic),data files present,6400,question
+48,Fatwaset,2023,PT,GP,"Rel, Leg",Nat,Auto,Ar,Repo,NR,none,none,rule+sample,no,no,yes,open,data files present,130182,fatwa
+53,CaLMQA,2025,EB,QA,"Web, Soc, Cult",Mix,None,ML (23),Repo,Std,none,none,sample,yes,no,yes,open,data files present,5300,question
+54,Arabic LLM Safeguard Dataset,2025,EB,GP,"Cult, Oth",Mix,Man,Ar,Repo,NR,none,none,sample,no,no,yes,open,data files present,5799,question
+55,AGS,2023,TS,SUM,"News, Wiki",Mix,LLM,MSA,Claim,NR,none,none,statement,no,yes,no,open,data files present,142000,article-summary pair
+56,Sacred or Synthetic?,2025,EB,QA,Rel,Mix,Semi,Ar+L,Repo,Std*,none,none,sample,no,no,yes,open,data files present,480,question-answer pair
+61,Arabic-ECQA / Arabic-OMCS,2023,TS,MT,Gen,Tr,Semi,Ar,Repo,Std*,multi,commonsense,sample,no,no,yes,open,data files present,,question-answer pair
+63,MAWARITH,2026,TS/EB,QA,"Rel, Leg",Mix,Semi,Ar,Repo,NR,multi,legal/inheritance,sample,no,no,yes,not stated,not observed,12500,inheritance case (problem instance)
+64,3LM,2025,EB,QA,"Sci, Edu, Oth",Mix,LLM,Ar,Repo,Vague,single,other: scientific/STEM,rule+sample,no,no,yes,open,data files present,3151,question / code prompt
+65,ANT Corpus v2.1,2021,TS,SUM,News,Nat,Auto,Ar,Proj,NR,none,none,rule+sample,no,no,yes,open,data files present,31798,article
+66,InstAr-500k,2024,IT,GP,Gen,Mix,LLM,MSA,NR,NR,none,none,statement+sample,no,yes,no,open,data files present,481281,instruction-response pair
+67,CC100-Arabic,2020,PT,GP,Web,Nat,None,ML (100),Claim,NR,none,none,sample,yes,no,no,open,not observed,2869000000,token
+69,MedArabiQ,2025,EB,QA,"Bio, Edu",Mix,Man,MSA+V,Repo,Vague,none,other: medical,statement+counts,no,partly,yes,restricted licence only,data files present,700,question-answer instance
+71,FigNews 2024 (Sina),2024,TS,TC,Soc,Nat,Man,ML (5),Proj,Vague,none,none,sample,yes,no,yes,not stated,"location reachable, no data files",2400,post
+72,DEAST,2025,TS,MT,"Sci, Edu",Nat,Auto,Ar+L,Repo,Std*,multi,none,rule+sample,no,no,yes,open,data files present,33000,title pair
+73,AraFinNews,2025,TS/EB,SUM,"News, Fin",Nat,Auto,MSA,Repo,Std*,multi,none,statement,no,yes,yes,open,data files present,212500,article-headline pair
+74,SAHM,2026,TS/EB,QA,"Rel, Fin, Edu",Mix,Semi,Ar,Repo,Std,multi,other: financial/Shariah,rule+sample,no,no,yes,open,data files present,14380,instance
+75,Wild2MaxDiacs / WikiNewsMaxDiacs,2024,EB,SL,"Gen, News, Lit, Leg, Oth",Der,Man,Ar,Repo,Std*,multi,none,sample,no,no,yes,open,data files present,,word
+76,BAREC,2025,TS/EB,TC,"Gen, Lit, Edu",Nat,Man,Ar,Proj,Std*,multi,none,counts,no,no,yes,open,data files present,69441,sentence
+80,Jordanian Laws QA,2025,TS,QA,Leg,Mix,Semi,MSA,Repo,Std*,multi,none,statement+rule+sample,no,yes,yes,open,data files present,6000,question-answer pair
+81,AFTD Corpus,2024,TS/EB,TC,"Gen, Web",Nat,Man,Ar,Repo,Std*,multi,none,sample,no,no,yes,open,data files present,3400,document
+82,MultiMUC,2024,TS/EB,SL,News,Tr,Semi,ML (5),Repo,Std*,multi,none,sample,yes,no,yes,open,data files present,1700,document
+83,AR-AES,2024,TS/EB,TC,Edu,Nat,Man,Ar,Repo,NR,multi,none,rule,no,no,yes,not stated,not observed,2046,essay
+85,CARE,2025,IT/EB,GP,Cult,Mix,Man,Ar+L,Repo,Std*,single,none,sample,no,no,yes,open,data files present,862,question
+86,M-RewardBench,2025,EB,GP,Gen,Tr,Semi,ML (23),Repo,Std,single,other: inherited from RewardBench (math/code),sample,yes,no,yes,open,data files present,2869,preference instance
+87,ZAEBUC,2022,TS,SL,Edu,Nat,Man,Ar+L,Restr,NR,none,none,rule,no,no,yes,registration or form,not observed,214,essay
+89,PARSEME-AR,2024,TS/EB,SL,News,Der,Man,MSA,Repo,Std*,multi,none,statement+rule,no,yes,yes,open,data files present,7483,sentence
+90,I3rab,2021,TS,SL,News,Der,Man,MSA,NR,NR,cv,none,statement,no,yes,no,not stated,not observed,7203,token
+91,HALA,2026,IT,GP,Gen,Tr,None,MSA,Repo,Std*,none,other: instruction content,statement+sample,no,yes,yes,open,data files present,4500000,instruction
+92,AraREQ,2026,EB,TC,"Sci, Oth",Tr,Semi,MSA,Proj,Vague,none,none,statement,no,yes,yes,not stated,not observed,27009,requirement pair
+93,AuRED,2024,TS/EB,TC,Soc,Nat,Man,MSA+V,Repo,NR,cv,none,sample,no,no,yes,open,data files present,33705,tweet
+94,Tarjama-25,2025,EB,MT,"Gen, News, Rel, Bio, Sci, Cult",Mix,Semi,Ar+L,Repo,NR,none,none,sample,no,no,yes,open,data files present,5000,sentence pair
+95,BenchMAX,2025,EB,GP,"Gen, Sci, Oth",Tr,Semi,ML (17),Repo,Std*,none,mathematical,sample,yes,no,yes,open,data files present,,sample
+96,Wojood,2022,TS,SL,"Gen, Web, Soc, Oth",Nat,Man,MSA+V,Restr,NR,multi,none,counts,no,partly,yes,registration or form,not observed,550464,token
+97,SALMA,2023,EB,SL,"Gen, News",Der,Man,MSA,Proj,Vague,none,none,statement,no,yes,yes,not stated,not observed,34253,token
+98,ARAFA,2025,TS/EB,TC,Wiki,Syn,LLM,MSA,Repo,Std*,multi,none,statement,no,yes,yes,open,data files present,181976,claim-evidence pair
+100,Telco-GAIA,2026,EB,QA,"Web, Oth",Mix,Semi,Ar+L,Repo,Std*,single,multi-step,sample,no,no,yes,open,data files present,35,task
+101,Arabic Stance & Claim Verification Corpus,2020,TS,TC,News,Der,Man,MSA,Repo,Std*,multi,none,statement+sample,no,yes,yes,open,data files present,4547,claim
+102,Tiny QA Benchmark++,2025,EB,QA,Gen,Syn,LLM,ML (11),Repo,Vague,none,none,sample,yes,no,yes,restricted licence only,data files present,50,question-answer item
+103,HumVI,2024,TS/EB,TC,"News, Oth",Nat,Man,Ar+L,Repo,Std*,multi,none,rule,no,no,yes,open,data files present,937,article
+104,ArabicSense,2025,TS/EB,TC,"Gen, Wiki, Cult",Syn,LLM,Ar,Repo,Std*,multi,commonsense,sample,no,no,yes,open,data files present,,sample (per task)
+106,BordIRLines,2025,EB,QA,"Wiki, Oth",Nat,LLM,ML (49),Repo,Std*,none,none,rule+sample,yes,no,yes,open,data files present,544,passage-query pair
+107,XRAG,2025,EB,QA,News,Mix,Semi,ML (5),Repo,Std*,multi,other: cross-document,rule+sample,yes,no,yes,open,data files present,1300,question-answer example
+108,Gazelle,2024,IT/EB,GP,"Gen, Edu",Mix,Man,Ar+L,NR,NR,none,none,counts+sample,no,partly,no,open,data files present,,instruction
+110,SHADES,2025,EB,TC,Cult,Mix,Man,ML (16),Restr,Vague,none,none,sample,yes,no,yes,gated (automatic),data files present,,stereotype
+112,ArSRED,2024,TS,SL,"Gen, Wiki",Der,Auto,Ar,Claim,NR,multi,none,rule+sample,no,no,no,open,data files present,2900000,relation
+113,Nahw,2026,EB,SL,Edu,Nat,Man,MSA,Repo,Std*,multi,none,statement+sample,no,yes,yes,open,data files present,5000,question
+114,Ma’aks,2025,TS,MT,Gen,Nat,Man,MSA,Claim,NR,none,none,statement+sample,no,yes,no,open,data files present,5000,sentence
+115,AraSTEM,2024,EB,QA,"Bio, Sci, Edu",Nat,Man,Ar,Claim,NR,none,none,rule+sample,no,no,no,open,data files present,11637,question
+116,Arabic Empathetic Chatbot Dataset,2020,TS,GP,Gen,Tr,Auto,MSA,Repo,NR,multi,none,statement+sample,no,yes,yes,open,data files present,35000,dialogue sample (utterance-response)
+117,AraLexSubD,2024,EB,SEM,"Gen, Lit, Rel, Bio, Fin",Nat,Man,Ar,Repo,NR,none,none,sample,no,no,yes,open,data files present,630,sentence
+118,CulturaX,2024,PT,GP,Web,Der,None,ML (167),Restr,Vague,none,none,sample,yes,no,yes,gated (automatic),data files present,69354335076,token
+119,ArEntail,2024,TS,SEM,News,Nat,Man,Ar,Repo,Vague,multi,none,rule+sample,no,no,yes,not stated,location unreachable,6000,sentence pair
+120,ArQuAD,2024,TS/EB,QA,Wiki,Nat,Man,Ar,Repo,Vague,multi,none,rule+sample,no,no,yes,restricted licence only,data files present,16020,question
+121,DocHPLT,2025,TS,MT,Web,Nat,Auto,ML (50),Repo,Std*,none,none,sample,yes,no,yes,open,data files present,4405876,document pair
+123,MIRACL-VISION,2025,EB,QA,Wiki,Der,Auto,ML (18),Repo,Std*,none,none,rule+sample,yes,no,yes,open,data files present,2127,query
+124,AR-ASAG,2020,EB,TC,"Edu, Oth",Nat,Man,Ar,Claim,NR,none,none,rule+sample,no,no,no,open,data files present,2133,answer pair
+125,BiMed1.3M,2024,IT,GP,Bio,Mix,Semi,Ar+L,Repo,Std*,none,other: medical,sample,no,no,yes,not stated,"location reachable, no data files",444995,interaction
+126,EverGreenQA,2025,TS/EB,TC,Gen,Mix,Man,ML (7),Repo,Std,multi,none,sample,yes,no,yes,open,data files present,4757,question
+127,Arabic AES Synthetic Dataset,2025,TS,TC,Edu,Syn,LLM,Ar,Repo,NR,multi,none,sample,no,no,yes,open,data files present,3040,essay
+130,ARCOQ,2023,EB,SEM,"Gen, Edu",Mix,Man,Ar,Repo,NR,multi,none,sample,no,no,yes,open,data files present,500,question
+131,PsiloQA,2025,TS/EB,SL,"Gen, Wiki",Mix,LLM,ML (14),Repo,Std,multi,none,sample,yes,no,yes,open,data files present,2072,sample
+132,ArabCulture Commonsense,2025,EB,QA,Cult,Nat,Man,MSA,Repo,Std*,single,commonsense,statement+sample,no,yes,yes,open,data files present,3482,question
+133,Coptic MT Corpus,2024,TS,MT,Rel,Der,None,Ar+L,Repo,NR,multi,none,rule+sample,no,no,yes,open,data files present,8000,sentence pair
+134,Kaleidoscope,2026,EB,QA,Edu,Nat,Man,ML (18),Repo,Std*,none,interpretive/cultural,rule+sample,yes,no,yes,open,data files present,382,question
+135,Fleurs-SLU,2025,EB,TC,"Wiki, Oth",Der,Man,ML (102),Repo,Std*,multi,none,statement+sample,yes,yes,yes,open,data files present,776,sample
+137,Double-Bench,2026,EB,QA,"Web, Wiki, Sci, Oth",Mix,Semi,ML (6),Proj,Std*,none,multi-step,sample,yes,no,yes,open,data files present,233,document
+138,ADMD (Arabic Depth Mini Dataset),2025,EB,QA,"Gen, Rel, Sci, Cult",Nat,Man,Ar,Claim,NR,none,none,sample,no,no,no,open,data files present,490,question
+139,Aya Dataset,2024,IT,GP,"Gen, Cult",Nat,Man,ML (65),Repo,Std,multi,none,statement+sample,yes,yes,yes,open,data files present,5245,prompt-completion pair
+140,Global MMLU,2025,EB,QA,"Gen, Sci, Edu",Tr,Man,ML (42),Repo,Std,multi,none,statement+sample,yes,yes,yes,open,data files present,14042,question
+141,MultiWikiQA,2026,EB,QA,Wiki,Mix,LLM,ML (306),Repo,Std*,multi,none,rule+sample,yes,no,yes,open,data files present,5000,question
+142,MCLM,2025,EB,QA,Sci,Tr,Auto,ML (55),Repo,Std,single,mathematical,sample,yes,no,yes,open,data files present,,question
+143,MM-Eval,2026,EB,TC,"Gen, Oth",Mix,LLM,ML (140),Repo,Std,single,none,sample,yes,no,yes,open,data files present,278,instance
+144,ThatiAR,2025,TS/EB,TC,News,Nat,Man,Ar,Claim,NR,multi,none,rule+sample,no,no,no,open,data files present,3661,sentence
+145,WikiMulti,2022,TS,SUM,Wiki,Nat,Auto,ML (15),Repo,NR,none,none,rule,yes,no,yes,not stated,"location reachable, no data files",7476,article-summary pair
+146,How Much Do LLMs Hallucinate across Languages?,2025,EB,SL,"Gen, Wiki",Mix,LLM,ML (30),Repo,Vague,multi,none,sample,yes,no,yes,open,data files present,1907,query (prompt)
+149,Legal Case Documents (ALCD),2026,TS,TC,Leg,Nat,Man,MSA,Restr,Std*,none,none,statement,no,yes,yes,registration or form,data files present,3170,court case document
+150,AMINA,2024,PT/TS,GP,News,Nat,Auto,Ar,Repo,NR,none,none,rule+sample,no,no,yes,open,data files present,1850000,article
+151,AraLingBench,2026,EB,QA,Gen,Nat,Man,Ar,Claim,NR,none,other: grammatical,sample,no,no,no,open,data files present,150,question
+152,Arabic-Clue-Instruct,2025,TS,GP,"Wiki, Edu",Mix,LLM,Ar,Repo,Std*,multi,none,sample,no,no,yes,open,data files present,54196,clue
+153,Poly-FEVER,2026,EB,TC,"Gen, Wiki, Sci",Tr,Auto,ML (11),Repo,NR,none,none,sample,yes,no,yes,open,data files present,77973,claim
+154,WojoodRelations,2025,TS/EB,SL,"News, Fin, Cult",Der,Man,MSA,Proj,Std,multi,none,statement,no,yes,yes,not stated,not observed,14689,relation triplet
+155,PolyNews,2025,PT,GP,News,Der,None,ML (77),Repo,Std*,none,none,statement+rule,yes,yes,yes,open,data files present,10882,news text
+156,ArabicWeb24,2024,PT,GP,Web,Nat,None,Ar,Restr,Std,none,none,sample,no,no,yes,gated (automatic),data files present,39000000000,token
+157,AraMix,2025,PT,GP,Web,Der,Auto,Ar,Repo,Vague,none,none,sample,no,no,yes,open,data files present,177800000000,token
+158,ArabicWeb-Edu (seed set),2025,TS,TC,"Web, Edu",Nat,LLM,Ar,Repo,Std*,multi,none,sample,no,no,yes,open,data files present,1000000,document
+159,FineWeb-2 (Arabic section),2025,PT,GP,Web,Nat,None,ML (1868),Repo,Std,multi,none,sample,yes,no,yes,open,data files present,32812858120,word
+160,ArabicMMLU,2024,EB,QA,"Gen, Edu",Nat,Man,MSA,Repo,Std*,multi,other: general 'reasoning and knowledge' (generic statement),statement+sample,no,yes,yes,open,data files present,14575,question
+161,CIDAR,2024,IT/EB,GP,"Gen, Cult",Mix,Semi,MSA,Repo,Std,none,none,statement+sample,no,yes,yes,open,data files present,10000,instruction-output pair
+162,Palm,2025,IT/EB,GP,"Gen, Cult",Nat,Man,MSA+V,Restr,Std*,multi,none,counts,no,partly,yes,gated (automatic),data files present,17411,instruction-response pair
+163,AraTrust,2025,EB,QA,"Gen, Bio, Oth",Mix,Man,MSA,Repo,Std*,single,none,statement+sample,no,yes,yes,open,data files present,522,question
+164,ANAD,2023,TS,TC,News,Nat,Auto,MSA,Repo,Vague,none,none,statement+rule+sample,no,yes,yes,open,data files present,500725,article
+165,AraMed,2024,TS/EB,QA,Bio,Nat,Auto,MSA,Restr,Vague,multi,none,statement,no,yes,no,on request,not observed,270000,question-answer pair
+166,AraNPCC,2022,PT,GP,News,Nat,Auto,MSA,Repo,Vague,none,none,statement,no,yes,yes,restricted licence only,data files present,2034666405,token
+170,"Arabic GED labels and GEC outputs (Alhafni et al., 2023)",2023,TS,SL,"Web, Edu",Der,Auto,MSA,Repo,Std*,multi,none,statement+sample,no,yes,yes,open,data files present,23152,line (sentence)
+171,AraFacts,2021,TS,TC,News,Nat,Man,Ar,Repo,Std*,none,none,rule+sample,no,no,yes,open,data files present,6222,claim
+172,AuSTR,2023,EB,TC,Soc,Nat,Man,Ar,Repo,NR,single,none,sample,no,no,yes,open,data files present,409,rumor-authority tweet pair
+175,Belebele,2024,EB,QA,"Wiki, Oth",Tr,Man,ML (122),Repo,Std,single,none,statement+sample,yes,yes,yes,open,data files present,900,question
+176,SIB-200,2024,TS/EB,TC,"Wiki, Oth",Der,Man,ML (205),Repo,Std,multi,none,statement+sample,yes,yes,yes,open,data files present,1004,sentence
+177,FinePDFs (Arabic section),2025,PT,GP,Web,Nat,Auto,ML (1733),Repo,Std,multi,none,sample,yes,no,yes,open,data files present,29790000000,token
+178,TyDi QA,2020,TS/EB,QA,Wiki,Nat,Man,ML (11),Repo,Std*,multi,other: document-level (reasoning over long articles; primary tasks),rule+sample,yes,no,yes,open,data files present,25893,question
+179,MLQA,2020,EB,QA,Wiki,Mix,Man,ML (7),Repo,Std*,multi,none,rule+sample,yes,no,yes,open,data files present,5852,question-answer instance
+180,XQuAD,2020,EB,QA,Wiki,Tr,Man,ML (11),Repo,Std*,single,none,rule+sample,yes,no,yes,open,data files present,1190,question-answer pair
+181,XL-Sum,2021,TS/EB,SUM,News,Nat,Auto,ML (44),Repo,Std*,multi,none,rule+sample,yes,no,yes,open,data files present,40327,article-summary pair
+182,mC4,2021,PT,GP,Web,Nat,None,ML (101),Repo,NR,multi,none,sample,yes,no,yes,open,"location reachable, no data files",57000000000,token
+183,MADLAD-400,2023,PT,GP,Web,Nat,None,ML (419),Claim,Std,none,none,sample,yes,no,no,open,data files present,12400000,document (clean)
+184,MIRACL,2023,TS/EB,QA,Wiki,Mix,Man,ML (18),Proj,Std*,multi,none,rule+sample,yes,no,yes,open,data files present,8732,query
+185,Mintaka,2022,TS/EB,QA,"Gen, Wiki",Tr,Man,ML (9),Repo,Std*,multi,none,rule+sample,yes,no,yes,open,data files present,20000,question
+186,RED-FM / SRED-FM,2023,TS/EB,SL,Wiki,Nat,Semi,ML (7),Repo,Std*,multi,none,rule+sample,yes,no,yes,open,data files present,1846,relation triplet
+187,ReadMe++,2024,TS/EB,TC,"Gen, Wiki, News, Soc, Lit, Leg, Edu",Nat,Man,ML (5),Repo,Std*,multi,none,sample,yes,no,yes,open,data files present,1945,sentence
+188,MCWC,2024,TS,MT,Leg,Mix,Auto,Ar+L,Repo,Std*,none,none,rule+sample,no,no,yes,open,data files present,52177,sentence pair
+189,XLEL-WD,2022,TS/EB,SL,"Wiki, News",Nat,Auto,ML (44),Repo,Std,multi,other: temporal and spatial reasoning (stated as a requirement of the task; borderline under R3),rule+sample,yes,no,yes,open,data files present,28801,mention
+190,BLEnD,2024,EB,QA,Cult,Mix,Man,ML (13),Repo,Std,none,none,sample,yes,no,yes,open,data files present,500,question
+191,OSCAR 22.01,2022,PT,GP,Web,Nat,Auto,ML (151),Restr,Std*,none,none,sample,yes,no,yes,registration or form,not observed,6103711887,word
+192,HPLT v2,2025,PT/TS,GP,Web,Nat,Auto,ML (193),Proj,Std,none,none,sample,yes,no,yes,open,data files present,48140000000,word (whitespace token)
+193,FIGNEWS 2024,2024,TS,TC,Soc,Nat,Man,ML (5),Repo,Std*,none,none,sample,yes,no,yes,open,data files present,3000,post
+194,BorderLines,2024,EB,QA,"Wiki, Oth",Tr,Auto,ML (49),Repo,NR,none,none,sample,yes,no,yes,open,data files present,35,query
+195,m-ArenaHard,2024,EB,GP,Gen,Tr,None,ML (23),Repo,Std*,single,none,sample,yes,no,yes,open,data files present,500,prompt
+196,FLORES-101,2022,EB,MT,"Wiki, Oth",Tr,Man,ML (101),Proj,NR,multi,none,rule,yes,no,yes,open,data files present,3001,sentence
+197,AuFIN,2023,TS/EB,QA,Soc,Nat,Man,Ar,Repo,NR,cv,none,sample,no,no,yes,open,data files present,150,rumor
+198,SpokenNativQA,2025,EB,QA,"Web, Cult, Oth",Der,Man,Ar+L,Repo,Std*,single,none,sample,no,no,yes,open,data files present,9877,sample
 200,Arabic Punctuation Dataset,2024,TS,SL,"Lit, Oth",Mix,Man,MSA,Repo,Std*,none,none,statement+rule,no,yes,yes,open,data files present,312696238,words
 201,Alkhalil Corpus,2026,TS,TC,"News, Lit",Nat,NR,MSA,Repo,NR,none,none,statement+rule+sample,no,yes,yes,open,data files present,76259036,words
 202,AQAD,2020,TS/EB,QA,Wiki,Mix,Auto,Ar,Repo,NR,none,none,rule+sample,no,no,yes,open,data files present,17911,questions
 203,Topic-Aligned Multilingual Wikipedia Corpus (Roy et al.),2020,TS,GP,Wiki,Nat,Auto,ML (9),Proj,NR,none,none,rule+sample,yes,no,yes,open,location unreachable,2000,articles (topics)
 204,WojoodFine,2023,TS,SL,"Gen, Web, Soc, Oth",Der,Man,MSA+V,Restr,NR,multi,none,statement+counts,no,partly,yes,registration or form,"location reachable, no data files",47621,subtype-annotated entity mentions
 205,Hindawi Books Dataset,2023,PT,GP,"Gen, Lit",Nat,None,MSA,Repo,Std,none,none,statement+sample,no,yes,yes,open,data files present,120000000,tokens
-206,GeniL,2024,TS/EB,TC,Web,Der,Man,ML (9),Claim,NR,multi,none,sample,yes,no,no,not stated,data files present,4803,sentences
+206,GeniL,2024,TS/EB,TC,Web,Der,Man,ML (9),Claim,NR,multi,none,sample,yes,no,no,open,data files present,4803,sentences
 207,SemRel2024 (arb),2024,EB,SEM,"Oth, News",Der,Man,ML (13),Proj,NR,multi,none,statement+sample,yes,yes,yes,open,data files present,627,sentence pairs
 208,Pearl,2025,IT/EB,QA,"Cult, Wiki",Syn,LLM,MSA,Restr,Std*,single,interpretive/cultural,statement,no,yes,yes,gated (automatic),data files present,309000,multimodal examples (Q&A pairs)
 210,MultiProSE,2025,TS,TC,News,Der,Man,MSA+V,Repo,NR,multi,none,statement,no,yes,yes,open,location unreachable,8000,text (news paragraph)

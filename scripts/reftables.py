@@ -1,4 +1,4 @@
-"""Per-class reference tables (Hajjaji style) from the recoded catalogue.
+"""Per-class reference tables (every row lists the references of its records) from the coded catalogue.
 Run from the repository root:  python3 scripts/reftables.py
 Writes tab_rq2_qc.tex, tab_rq3_variety.tex, tab_rq4_origins.tex, tab_rq5_access.tex (existing
 names) and two NEW tables, tab_rq3_questions.tex and tab_rq5_access3.tex.
@@ -7,8 +7,8 @@ N records. Nothing is tied to a record count.
 
 DEFINITIONS
 tab_rq2_qc         IAA = agreement between annotators only (exclusion list in msa_common:
-                   ref 52 CASAD); the excluded record is listed in the separate row 'Other
-                   reliability statistic'. 'Any QC practice' = at least one of the six
+                   no record of the present catalogue is on it); an excluded record is listed in the separate row
+                   'Other reliability statistic'. 'Any QC practice' = at least one of the six
                    practice rows .
 tab_rq3_variety    variety code.
 tab_rq3_questions  The three questions of var3: q1 (source identifies MSA in the
@@ -93,9 +93,9 @@ both_txt=('' if both==0 else f' the one dataset with both a {vid} and continuous
 t5=table('tab:rq5_access','Retrievability, licensing, and version identification of the '+str(N)+' records, coded against each paper and the release that the paper or the authors\' card points to. The retrievability block is the summary stated-availability code; location, access conditions, and observed availability are reported separately in Table~\\ref{tab:rq5_access3}. A standard licence in the repository counts only when that repository is the release named by the paper or card. Within each block the rows are exclusive and sum to '+str(N)+'.'+both_txt,
    r'\textbf{Condition} & \textbf{\textit{n}} & \textbf{\%} & \textbf{References} \\','P{4.6cm}rrP{9.4cm}',rows)
 # ---- NEW: RQ3 three questions
-def block(title,key,order,labels):
+def block(title,key,order,labels,skip_if_empty=()):
     cnt=K.counts(c,key,order); assert sum(cnt.values())==N,title
-    items=[(labels.get(v,v),{m['ref'] for m in c if key(m)==v}) for v in cnt]
+    items=[(labels.get(v,v),{m['ref'] for m in c if key(m)==v}) for v in cnt if cnt[v] or v not in skip_if_empty]   # a value listed in skip_if_empty is printed only when a record carries it
     return sec(title,items)
 rows=block('Q1. Does the source identify MSA in the released data?',lambda m:m['var3']['q1'],K.Q1_ORDER,{'yes':'Yes','partly':'Partly','no':'No'})
 rows+=[r'\midrule']+block('Q2. Are other varieties present?',lambda m:m['var3']['q2'],K.Q2_ORDER,{'yes, stated':'Yes, stated by the source','yes, evident':'Yes, evident from the data or its sources','no, stated':'No, stated by the source','not stated':'Not stated'})
@@ -104,7 +104,7 @@ t3q=table('tab:rq3_questions','Variety documentation of the '+str(N)+' records a
    r'\textbf{Question and answer} & \textbf{\textit{n}} & \textbf{\%} & \textbf{References} \\','P{4.6cm}rrP{9.4cm}',rows)
 # ---- NEW: RQ5 three access fields and persistent identifiers by host
 cap=lambda s:s[:1].upper()+s[1:]
-rows=block('Location identified',lambda m:m['acc3']['location_identified'],K.LOC_ID_ORDER,{'yes':'Yes','no':'No','not established':'Not established'})
+rows=block('Location identified',lambda m:m['acc3']['location_identified'],K.LOC_ID_ORDER,{'yes':'Yes','no':'No','not established':'Not established'},skip_if_empty=('not established',))
 rows+=[r'\midrule']+block('Access conditions',lambda m:m['acc3']['access_conditions'],K.ACC_COND_ORDER,{v:cap(v) for v in K.ACC_COND_ORDER})
 rows+=[r'\midrule']+block('Observed availability of the data files',lambda m:m['acc3']['observed_availability'],K.OBS_AVAIL_ORDER,{v:cap(v) for v in K.OBS_AVAIL_ORDER})
 hosts=Counter(h for m in c for h in (m['acc3'].get('pid_host') or []))

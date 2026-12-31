@@ -1,7 +1,7 @@
 """RQ3: documentation of language variety. Run from the repository root:  python3 scripts/rq3.py
 Writes rq3_stats.json (new) and fig/rq3_variety.(pdf|png). The counting unit is the RECORD.
 
-DEFINITIONS (note 8: three separate questions, recorded in var3)
+DEFINITIONS (three separate questions, recorded in var3)
 q1  Does the source identify MSA in the released data?  'yes' | 'partly' | 'no'
 q2  Are other varieties present?  'yes, stated' | 'yes, evident' | 'no, stated' | 'not stated'
 q3  Can users distinguish the varieties in the record (for a multilingual resource, in its Arabic section)?
@@ -85,7 +85,7 @@ S["trends"] = {
 }
 S["period_counts"] = {p: sum(1 for m in cat if K.period_of(m) == p) for p in K.PERIODS}
 assert sum(S["period_counts"].values()) == N
-# Release-level separation (D25): among multilingual records, whether the whole release keeps MSA and dialects in separate named parts
+# Release-level separation: among multilingual records, whether the whole release keeps MSA and dialects in separate named parts
 ML = [m for m in cat if str(m["variety"]).startswith("ML")]
 S["release_separation"] = {"n_multilingual": len(ML), "counts": dict(Counter(m["var3"].get("release_separation", "missing") for m in ML)),
                            "refs": {k: sorted(m["ref"] for m in ML if m["var3"].get("release_separation") == k) for k in sorted(set(m["var3"].get("release_separation", "missing") for m in ML))}}
@@ -106,7 +106,7 @@ for i, (lab, parts) in enumerate(steps):
     y = len(steps) - 1 - i; left = 0
     for v, col in parts:
         a.barh(y, v, left=left, color=col, height=0.6, edgecolor="white", linewidth=0.6); left += v
-    txt = f"{left}" if i == 0 else f"{left} ({100 * left / N:.1f}%)" + (f"\n{ny} yes, {npart} partly" if i == 1 else "")
+    txt = f"{left}" if i == 0 else (f"{left} of these {n_other}" if i == 3 else f"{left} ({100 * left / N:.1f}%)" + (f"\n{ny} yes, {npart} partly" if i == 1 else ""))   # Q3 applies only to the records with other varieties
     a.text(left + 0.015 * N, y, txt, va="center", fontsize=6.4, color=INK)
     a.text(-0.02 * N, y, lab, ha="right", va="center", fontsize=6.6, color=INK)
 a.set_xlim(0, N * 1.36); a.set_yticks([]); a.set_xlabel("Records")
@@ -122,7 +122,7 @@ def bars(axis, keys, data, labels):
         axis.bar(x, vy, color=BLUE, width=0.6); axis.bar(x, vp, bottom=vy, color=BLUE_L, width=0.6)
         lo, hi = 100 * d["ci95_low"], 100 * d["ci95_high"]
         axis.plot([x, x], [lo, hi], color=INK2, lw=0.8)
-        axis.text(x, hi + 1.5, f"{vy + vp:.0f}%\n({d['count']}/{n})", ha="center", fontsize=5.9, color=INK)
+        axis.text(x, hi + 1.5, f"{int(vy + vp + 0.5)}%\n({d['count']}/{n})", ha="center", fontsize=5.9, color=INK)
         top = max(top, hi)
     axis.set_xticks(list(xs)); axis.set_xticklabels(labels)
     axis.set_xlim(-0.8, len(keys) - 0.2); axis.set_ylim(0, min(118, top + 16))

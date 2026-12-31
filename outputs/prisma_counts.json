@@ -28,5 +28,11 @@
   "EC4": 1,
   "IC3": 2
  },
- "included": 174
+ "included": 174,
+ "multilingual_records_by_route": {
+  "both": 2,
+  "search only": 37,
+  "citation only": 20,
+  "total": 59
+ }
 }
